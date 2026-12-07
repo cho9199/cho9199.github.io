@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>뽀샤캠 (BboshaCam) — 무료 셀카·사진 필터 카메라 (Android)</title>
+  <meta name="description" content="뽀샤캠은 셀카와 여행 사진을 자연스럽게 담는 무료 Android 카메라 앱입니다. AI 얼굴 자동 보정, 밝기·색감·피부 보정·선예도 조절, 인물·사진·풍경·야간·동영상 모드. 워터마크 없음, 구독 없음, 광고 포함. 사진은 기기 안에서만 처리됩니다. / BboshaCam is a free Android camera app for selfies and travel photos: natural touch-ups, brightness, colour, skin and sharpness controls, night mode. No watermark, no subscription, contains ads.">
+  <link rel="canonical" href="https://cho9199.github.io/bbocam.html">
+  <link rel="icon" type="image/png" href="images/bbocam/icon-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="뽀샤캠 (BboshaCam) — 무료 셀카·사진 필터 카메라">
+  <meta property="og:description" content="AI 얼굴 보정과 밝기·색감·피부·선예도 조절로 셀카와 여행 사진을 자연스럽게. 인물·사진·풍경·야간·동영상 모드. 무료, 워터마크 없음, Android 전용.">
+  <meta property="og:url" content="https://cho9199.github.io/bbocam.html">
+  <meta property="og:image" content="https://cho9199.github.io/images/bbocam/bbocam_3.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#c2185b">
+  <style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#c2185b; --accent-deep:#9d1149; --accent-soft:#fdeaf2;
+  --violet:#7b4dff; --violet-soft:#efeaff; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.75; word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.92em;
+  background:#f1f4f8; border:1px solid var(--line); border-radius:6px; padding:1px 6px}
+.wrap{max-width:940px; margin:0 auto; padding:20px 20px 72px}
+
+/* top bar */
+.bar{display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between;
+  font-size:14px; color:var(--muted); padding:6px 2px 16px}
+.bar .left{display:flex; flex-wrap:wrap; gap:14px; align-items:center}
+.bar a.home{font-weight:700; color:var(--ink)}
+.bar a.lang{font-weight:700; color:var(--muted); border:1px solid var(--line); background:#fff;
+  border-radius:999px; padding:3px 10px; font-size:12.5px}
+.bar .bar-cta{display:inline-flex; align-items:center; gap:7px; font-weight:700; font-size:13.5px;
+  color:#fff; background:var(--accent); border-radius:999px; padding:7px 14px}
+.bar .bar-cta:hover{background:var(--accent-deep); text-decoration:none}
+
+/* hero */
+.hero{position:relative; overflow:hidden;
+  background:linear-gradient(150deg,#fdeef6 0%,#f6efff 46%,#ffffff 78%);
+  border:1px solid var(--line); border-radius:22px; padding:40px 36px 34px;
+  box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 40px -28px rgba(194,24,91,.45)}
+.hero .grid{display:grid; grid-template-columns:1.3fr 1fr; gap:32px; align-items:center}
+.eyebrow{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.09em; text-transform:uppercase;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:4px 11px}
+h1{margin:14px 0 0; font-size:clamp(30px,4.6vw,42px); line-height:1.15; letter-spacing:-.02em}
+h1 .en{display:block; font-size:clamp(15px,2vw,18px); font-weight:600; color:var(--muted); letter-spacing:0; margin-top:6px}
+.subtitle{margin:10px 0 0; font-size:clamp(17px,2.3vw,20px); font-weight:700; color:var(--accent)}
+.tagline{margin:14px 0 0; font-size:16.5px; color:#37414d; max-width:36em}
+.cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+.btn{display:inline-flex; align-items:center; gap:9px; font-size:15px; font-weight:700; padding:12px 20px;
+  border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer}
+.btn:hover{text-decoration:none; border-color:#c9d4e3; background:#fafcff}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:#fff;
+  box-shadow:0 8px 18px -12px rgba(194,24,91,.9)}
+.btn.primary:hover{background:var(--accent-deep); border-color:var(--accent-deep)}
+.btn svg{width:18px; height:18px; flex:0 0 auto}
+.free-line{margin:12px 0 0; font-size:13.5px; color:var(--muted)}
+.appicon{display:block; width:100%; max-width:230px; margin:0 auto; border-radius:26%;
+  box-shadow:0 18px 34px -18px rgba(16,24,40,.45)}
+
+/* chips */
+.chips{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:26px 0 0}
+.chip{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
+.chip strong{display:block; font-size:14.5px; margin-bottom:3px}
+.chip span{font-size:13px; color:var(--muted); line-height:1.55}
+
+/* banner */
+.banner{margin:16px 0 0; border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#fff}
+.banner img{display:block; width:100%; height:auto}
+
+main{margin-top:16px}
+section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 28px; margin-bottom:16px; scroll-margin-top:20px}
+h2{margin:0 0 6px; font-size:21px; line-height:1.4; letter-spacing:-.01em}
+h2 em{font-style:normal; font-weight:600; color:var(--muted); font-size:15px}
+h2 em::before{content:"· "}
+.lede{margin:0 0 18px; color:var(--muted); font-size:15px}
+h3{margin:0 0 4px; font-size:15.5px}
+p{margin:0 0 10px}
+p:last-child{margin-bottom:0}
+ul{margin:6px 0 0; padding-left:20px}
+li{margin:6px 0}
+.cols{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+.box{border:1px solid var(--line); border-radius:12px; padding:16px 18px; background:#fbfcfe}
+.box p{font-size:14.5px; color:#3d4753; margin:6px 0 0}
+.ico{display:inline-flex; width:28px; height:28px; border-radius:9px; background:var(--accent-soft);
+  color:var(--accent); align-items:center; justify-content:center; font-size:15px; font-weight:800; margin-bottom:6px}
+
+/* modes */
+.modes{display:grid; grid-template-columns:repeat(5,1fr); gap:10px}
+.mode{border:1px solid var(--line); border-radius:12px; padding:14px 14px; background:#fbfcfe}
+.mode b{display:block; font-size:14.5px; margin-bottom:3px}
+.mode span{font-size:12.8px; color:var(--muted); line-height:1.55}
+
+/* sliders */
+.split{display:grid; grid-template-columns:1.05fr 1fr; gap:24px; align-items:start}
+.sliders{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.sliders li{margin:0; border:1px solid var(--line); border-radius:10px; padding:10px 14px; background:#fbfcfe;
+  font-size:14.5px; color:#3d4753}
+.sliders b{color:var(--ink); font-size:14.5px; margin-right:8px}
+.panel{border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fbfcfe}
+.panel .cap{font-size:11.5px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+  padding:9px 14px; border-bottom:1px solid var(--line); background:#f1f5fb}
+.panel .row{padding:13px 14px; border-bottom:1px solid var(--line); font-size:14.5px; color:#3d4753}
+.panel .row:last-child{border-bottom:0}
+.panel .row small{display:block; font-size:11.5px; font-weight:700; letter-spacing:.05em; color:var(--muted);
+  text-transform:uppercase; margin-bottom:2px}
+.panel .row .track{display:block; height:6px; border-radius:999px; background:#e7ecf3; margin-top:8px; overflow:hidden}
+.panel .row .track i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,#f386b8,#b97bff)}
+
+/* screenshots */
+.shots{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:8px}
+.shots img{width:100%; height:auto; border:1px solid var(--line); border-radius:14px; display:block}
+
+/* faq */
+details{border:1px solid var(--line); border-radius:12px; padding:14px 16px; background:#fbfcfe; margin-bottom:10px}
+details[open]{background:#fff; border-color:#dcd6ea}
+summary{font-weight:700; font-size:15px; cursor:pointer; list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+"; display:inline-block; width:18px; color:var(--accent); font-weight:800}
+details[open] summary::before{content:"–"}
+details p{margin:10px 0 0 18px; font-size:14.5px; color:#3d4753}
+
+.note{background:#fff8ec; border:1px solid #f5e0bd; border-radius:12px; padding:14px 16px; font-size:14px; color:#6c4a12}
+.note b{color:#5a3d0c}
+
+/* other apps */
+.more{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.more a{display:block; border:1px solid var(--line); border-radius:14px; padding:16px 18px; background:#fbfcfe; color:var(--ink)}
+.more a:hover{text-decoration:none; border-color:#d7dfea; background:#fff}
+.more b{display:block; font-size:15px; margin-bottom:2px}
+.more span{font-size:13px; color:var(--muted); line-height:1.55}
+
+/* english */
+.en{border-left:3px solid var(--violet-soft); padding-left:18px; margin-top:6px}
+.en h3{font-size:15.5px; margin-top:14px}
+.en p,.en li{font-size:14.5px; color:#3d4753}
+.en ul{margin:6px 0 10px}
+.tag{display:inline-block; font-size:11.5px; font-weight:700; letter-spacing:.06em; color:var(--muted); text-transform:uppercase}
+
+footer{margin-top:24px; font-size:14px; color:var(--muted)}
+footer .links{display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:10px}
+footer .links a{font-weight:600}
+
+@media (max-width:860px){
+  .modes{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  .hero .grid{grid-template-columns:1fr; gap:22px}
+  .appicon{max-width:150px; order:-1}
+  .chips{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .shots{grid-template-columns:repeat(2,1fr)}
+  .more{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:14px 14px 56px}
+  .hero{padding:26px 20px; border-radius:18px}
+  section{padding:20px 18px}
+  .cols{grid-template-columns:1fr}
+  .modes{grid-template-columns:1fr}
+  .btn{width:100%; justify-content:center}
+}
+@media print{
+  body{background:#fff} .hero,section,.banner,.chip{box-shadow:none; border-color:#ddd}
+  .bar,footer .links{display:none}
+}
+</style>
+</head>
+<body id="top">
+  <div class="wrap">
+
+    <div class="bar">
+      <div class="left">
+        <a class="home" href="/">← 조봉기의 다른 앱 · All apps</a>
+        <a class="lang" href="#en">English</a>
+      </div>
+      <a class="bar-cta" href="https://play.google.com/store/apps/details?id=io.cho.bbocam" target="_blank" rel="noopener">Google Play에서 받기</a>
+    </div>
+
+    <header class="hero">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">Android 앱 · 무료 · 광고 포함</span>
+          <h1>뽀샤캠<span class="en">BboshaCam — free camera app for selfies &amp; travel photos</span></h1>
+          <p class="subtitle">사진이 더 예뻐지는, 가장 간단한 카메라</p>
+          <p class="tagline">셀카 한 장, 여행지의 바다 한 컷, 오늘의 작은 순간까지. 뽀샤캠은 복잡한 설정 없이 셔터만 누르면 AI가 얼굴을 자연스럽게 정리해 주는 무료 카메라 앱입니다. 얼굴형이나 눈 크기를 억지로 바꾸지 않고, 피부 톤과 빛을 다듬는 쪽에 집중했습니다.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=io.cho.bbocam" target="_blank" rel="noopener">
+              <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M325.3 234.3 116.7 25.7C110.9 27.9 106.7 33.4 106.7 40.6v430.8c0 7.2 4.2 12.7 10 14.9l208.6-208.6c7.4-7.4 7.4-19.3 0-26.7l.7-.7zM373.1 279.4l-52.1-52.1-72.4 72.4 72.4 72.4 52.1-52.1c14.8-8.5 14.8-32.1 0-40.6zM339.9 226.2 131.4 17.6c5.3-2.4 11.6-1.7 16.9 1.4l214.5 122.9-22.9 84.3zM131.3 494.4c-5.3 3.1-11.6 3.8-16.9 1.4l208.5-208.6 22.9 84.3-214.5 122.9z"/></svg>
+              Google Play에서 다운로드
+            </a>
+            <a class="btn" href="#what">무엇을 해 주나요?</a>
+            <a class="btn" href="#shots">스크린샷 보기</a>
+          </div>
+          <p class="free-line">무료 설치 · 회원가입 없음 · 워터마크 없음 · 구독 없음 · Android 전용</p>
+        </div>
+        <div>
+          <img class="appicon" src="images/bbocam/icon-512.png" width="512" height="512" alt="뽀샤캠 앱 아이콘: 분홍·보라 그라데이션 위의 카메라와 반짝이">
+        </div>
+      </div>
+
+      <div class="chips">
+        <div class="chip"><strong>AI 얼굴 자동 보정</strong><span>얼굴을 알아보고 피부 톤과 빛을 정리합니다.</span></div>
+        <div class="chip"><strong>5가지만 만지면 끝</strong><span>밝기 · 색감 · 피부 보정 · 선예도 · 필터.</span></div>
+        <div class="chip"><strong>5가지 촬영 모드</strong><span>인물 · 사진 · 풍경 · 야간 · 동영상.</span></div>
+        <div class="chip"><strong>무료, 워터마크 없음</strong><span>구독도 결제도 없이 찍은 그대로 저장.</span></div>
+      </div>
+    </header>
+
+    <figure class="banner">
+      <img src="images/bbocam/bbocam_3.png" width="1024" height="500" alt="뽀샤캠 소개 이미지: 사진이 더 예뻐지는 뽀샤캠, 지금 더 특별한 나만의 순간을 담아보세요">
+    </figure>
+
+    <main>
+
+      <section id="what">
+        <h2>뽀샤캠이 하는 일 <em>What it does</em></h2>
+        <p class="lede">찍고, 조금 다듬고, 저장하면 끝입니다. 순서대로 이 네 가지만 하면 됩니다.</p>
+        <div class="cols">
+          <div class="box">
+            <span class="ico">1</span>
+            <h3>얼굴을 알아보고 자동으로 보정</h3>
+            <p>셔터를 누르면 AI가 얼굴을 찾아 피부 톤을 고르게 정리합니다. 얼굴형을 바꾸거나 눈을 크게 뜯어고치는 대신, 실제로 보이는 피부와 빛을 다듬는 방식입니다.</p>
+          </div>
+          <div class="box">
+            <span class="ico">2</span>
+            <h3>다섯 개 슬라이더로 직접 조절</h3>
+            <p>자동 보정이 마음에 안 들면 밝기·색감·피부 보정·선예도를 0부터 100까지 직접 움직입니다. 마음에 드는 정도를 한 번 찾으면 그대로 쓰면 됩니다.</p>
+          </div>
+          <div class="box">
+            <span class="ico">3</span>
+            <h3>장면에 맞는 모드 선택</h3>
+            <p>인물·사진·풍경·야간·동영상 다섯 가지 모드가 있습니다. 어두운 곳에서는 야간 모드로 바꾸면 같은 자리에서도 훨씬 밝고 선명하게 담깁니다.</p>
+          </div>
+          <div class="box">
+            <span class="ico">4</span>
+            <h3>필터로 분위기만 바꾸기</h3>
+            <p>색을 크게 뒤집지 않는 필터로 사진의 분위기를 바꿉니다. 강아지·고양이 같은 귀여운 동물 필터도 함께 들어 있습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="shots">
+        <h2>스크린샷 <em>Screenshots</em></h2>
+        <p class="lede">Google Play 스토어에 올라가 있는 화면 그대로입니다.</p>
+        <div class="shots">
+          <img src="images/bbocam/bbocam_1.png" width="1080" height="1920" alt="뽀샤캠 셀카 보정 화면: 보정 전과 보정 후를 나란히 비교">
+          <img src="images/bbocam/bbocam_2.png" width="1080" height="1920" alt="뽀샤캠 보정 화면: 밝기·색감·피부 보정·선예도·필터 슬라이더">
+          <img src="images/bbocam/bbocam_4.png" width="1080" height="1920" alt="뽀샤캠 야간 촬영 화면: 어두운 도시 야경을 밝고 선명하게">
+        </div>
+      </section>
+
+      <section id="modes">
+        <h2>촬영 모드 <em>Modes</em></h2>
+        <p class="lede">찍으려는 장면에 맞춰 아래에서 하나만 고르면 됩니다.</p>
+        <div class="modes">
+          <div class="mode"><b>인물</b><span>셀카와 인물 사진. 얼굴 자동 보정이 함께 켜집니다.</span></div>
+          <div class="mode"><b>사진</b><span>일상 사진 전반을 담는 기본 모드.</span></div>
+          <div class="mode"><b>풍경</b><span>바다·하늘·여행지처럼 넓게 담는 장면.</span></div>
+          <div class="mode"><b>야간</b><span>어두운 곳에서도 밝고 선명하게.</span></div>
+          <div class="mode"><b>동영상</b><span>움직이는 순간을 영상으로.</span></div>
+        </div>
+      </section>
+
+      <section id="editing">
+        <h2>보정은 다섯 가지 슬라이더로 <em>Editing</em></h2>
+        <p class="lede">효과를 잔뜩 쌓지 않았습니다. 필요한 것만, 보이는 그대로 조절합니다.</p>
+        <div class="split">
+          <div>
+            <ul class="sliders">
+              <li><b>밝기</b>사진 전체를 밝게 하거나 어둡게 합니다.</li>
+              <li><b>색감</b>색온도를 조절합니다. 실내·카페의 노란 조명에서 누렇게 뜬 사진을 차분하게 정리할 때 씁니다.</li>
+              <li><b>피부 보정</b>피부 톤을 고르게 다듬습니다.</li>
+              <li><b>선예도</b>윤곽과 디테일을 또렷하게 살립니다.</li>
+              <li><b>필터</b>사진의 분위기를 한 번에 바꿉니다.</li>
+            </ul>
+          </div>
+          <div class="panel" aria-label="뽀샤캠 보정 슬라이더 예시">
+            <div class="cap">화면 예시 · 보정 패널</div>
+            <div class="row"><small>밝기 / Brightness</small>62<span class="track"><i style="width:62%"></i></span></div>
+            <div class="row"><small>색감 / Colour</small>45<span class="track"><i style="width:45%"></i></span></div>
+            <div class="row"><small>피부 보정 / Skin</small>30<span class="track"><i style="width:30%"></i></span></div>
+            <div class="row"><small>선예도 / Sharpness</small>50<span class="track"><i style="width:50%"></i></span></div>
+          </div>
+        </div>
+        <p style="margin-top:16px;font-size:13.5px;color:var(--muted)">위 숫자는 화면 구성을 보여 드리기 위한 예시입니다. 실제 값은 사진마다 직접 정하시면 됩니다.</p>
+      </section>
+
+      <section id="price">
+        <h2>무료입니다 <em>Free</em></h2>
+        <p>뽀샤캠은 설치도 사용도 무료입니다. 구독도, 기능을 잠그는 결제도 없습니다. 찍은 사진에 워터마크나 로고를 넣지 않습니다. 앱은 광고로 운영되며, 광고는 Google AdMob을 통해 표시됩니다.</p>
+        <p class="note" style="margin-top:16px"><b>광고가 포함되어 있습니다.</b> 무료로 계속 쓰실 수 있도록 앱 화면에 광고가 나옵니다. 광고에 관한 자세한 내용은 <a href="privacy-bbocam.html">개인정보 처리방침</a>에 적어 두었습니다.</p>
+      </section>
+
+      <section id="privacy">
+        <h2>사진은 휴대폰 안에서만 <em>Privacy</em></h2>
+        <p>찍은 사진과 보정은 기기 안에서 처리되며, 개발자 서버로 올리지 않습니다. 회원가입이나 로그인도 없습니다.</p>
+        <p>Google Play의 데이터 보안 항목에도 <b>수집하는 데이터 없음</b>, <b>제3자와 공유하는 데이터 없음</b>으로 신고되어 있습니다. 전체 내용은 <a href="privacy-bbocam.html">뽀샤캠 개인정보 처리방침</a>에서 확인하실 수 있습니다.</p>
+      </section>
+
+      <section id="faq">
+        <h2>자주 묻는 질문 <em>FAQ</em></h2>
+
+        <details>
+          <summary>사진에 워터마크가 찍히나요?</summary>
+          <p>아니요. 저장한 사진에 로고나 워터마크를 넣지 않습니다.</p>
+        </details>
+
+        <details>
+          <summary>유료 결제나 구독이 있나요?</summary>
+          <p>없습니다. 설치도 사용도 무료이고, 구독이나 기능별 결제가 없습니다. 앱 화면에 광고가 표시되는 방식으로 운영됩니다.</p>
+        </details>
+
+        <details>
+          <summary>얼굴이 많이 바뀌지 않을까요?</summary>
+          <p>뽀샤캠은 얼굴형이나 눈 크기를 과하게 변형하지 않습니다. 피부 톤, 밝기, 색감, 선예도를 다듬어 원래 얼굴에 가까운 상태로 사진을 정리합니다. 보정 강도는 슬라이더로 직접 낮출 수 있습니다.</p>
+        </details>
+
+        <details>
+          <summary>어두운 곳에서 찍은 사진도 괜찮을까요?</summary>
+          <p>야간 모드가 있습니다. 실내나 밤 거리처럼 어두운 곳에서 밝고 선명하게 담기 위한 모드이고, 찍은 뒤에는 밝기 슬라이더로 한 번 더 조절할 수 있습니다.</p>
+        </details>
+
+        <details>
+          <summary>사진이 서버로 올라가나요?</summary>
+          <p>아니요. 사진과 보정은 기기 안에서 처리됩니다. 계정을 만들 필요도 없습니다.</p>
+        </details>
+
+        <details>
+          <summary>아이폰에서도 쓸 수 있나요?</summary>
+          <p>뽀샤캠은 Android 전용 앱입니다. iPhone이나 iPad에서는 사용할 수 없습니다.</p>
+        </details>
+
+        <details>
+          <summary>동영상도 찍을 수 있나요?</summary>
+          <p>네. 동영상 모드가 들어 있습니다. 다만 아래 보정 슬라이더와 필터는 사진을 다룰 때 쓰는 기능입니다.</p>
+        </details>
+
+        <details>
+          <summary>어떤 권한이 필요한가요?</summary>
+          <p>카메라로 찍고 저장하려면 카메라와 사진(저장 공간) 접근 권한이 필요합니다. 사진을 밖으로 보내는 데는 쓰이지 않습니다.</p>
+        </details>
+      </section>
+
+      <section id="notes">
+        <h2>알아두시면 좋은 점 <em>Good to know</em></h2>
+        <div class="cols">
+          <div class="box">
+            <h3>보정은 조금씩</h3>
+            <p>피부 보정과 선예도를 끝까지 올리면 피부가 뭉개지거나 테두리가 서 보일 수 있습니다. 30~50 정도에서 시작해 보시길 권합니다.</p>
+          </div>
+          <div class="box">
+            <h3>기기에 따라 속도가 다릅니다</h3>
+            <p>얼굴 인식과 보정은 휴대폰 안에서 계산됩니다. 기기 성능에 따라 저장까지 걸리는 시간이 조금 다를 수 있습니다.</p>
+          </div>
+          <div class="box">
+            <h3>Android 전용</h3>
+            <p>Google Play에서 Android 휴대폰용으로만 배포합니다.</p>
+          </div>
+          <div class="box">
+            <h3>문의</h3>
+            <p>버그나 건의 사항은 <a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a>으로 보내 주세요. 개인이 만들고 운영하는 앱이라 답장까지 조금 걸릴 수 있습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="more">
+        <h2>다른 앱 <em>More apps</em></h2>
+        <p class="lede">같은 개발자가 만든, 카메라와 사진에 관한 다른 앱들입니다.</p>
+        <div class="more">
+          <a href="photo-read.html">
+            <b>사진 번역 및 음성 안내</b>
+            <span>사진 한 장이면 글자를 읽고, 번역하고, 소리 내어 읽어 줍니다.</span>
+          </a>
+          <a href="uploadready.html">
+            <b>사진 용량 줄이기</b>
+            <span>제출 양식이 요구하는 KB·픽셀 크기에 맞춰 사진을 줄여 줍니다.</span>
+          </a>
+          <a href="/">
+            <b>모든 앱 보기</b>
+            <span>조봉기가 만든 Android 앱과 개인정보 처리방침 모음.</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="download" style="text-align:center">
+        <h2>오늘의 순간을 담아 보세요</h2>
+        <p class="lede" style="margin-bottom:18px">Google Play에서 무료로 받으실 수 있습니다.</p>
+        <div class="cta" style="justify-content:center">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=io.cho.bbocam" target="_blank" rel="noopener">
+            <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M325.3 234.3 116.7 25.7C110.9 27.9 106.7 33.4 106.7 40.6v430.8c0 7.2 4.2 12.7 10 14.9l208.6-208.6c7.4-7.4 7.4-19.3 0-26.7l.7-.7zM373.1 279.4l-52.1-52.1-72.4 72.4 72.4 72.4 52.1-52.1c14.8-8.5 14.8-32.1 0-40.6zM339.9 226.2 131.4 17.6c5.3-2.4 11.6-1.7 16.9 1.4l214.5 122.9-22.9 84.3zM131.3 494.4c-5.3 3.1-11.6 3.8-16.9 1.4l208.5-208.6 22.9 84.3-214.5 122.9z"/></svg>
+            뽀샤캠 받으러 가기
+          </a>
+        </div>
+        <p class="free-line" style="margin-top:14px">무료 · Android · 광고 포함 · <a href="privacy-bbocam.html">개인정보 처리방침</a></p>
+      </section>
+
+      <section id="en">
+        <h2>In English <em>뽀샤캠 for Android</em></h2>
+        <div class="en">
+          <span class="tag">Summary</span>
+          <p>BboshaCam (뽀샤캠) is a free Android camera app for selfies, travel scenes and everyday photos. Open it, tap the shutter, and the app tidies up your shot — no complicated settings.</p>
+          <h3>What it does</h3>
+          <ul>
+            <li><b>Automatic face touch-up.</b> The app recognises a face and evens out skin tone and light. It does not reshape your face or enlarge your eyes; it works on skin, brightness and colour.</li>
+            <li><b>Five simple sliders.</b> Brightness, colour (white balance — useful for the yellow cast of indoor and café lighting), skin, and sharpness, each from 0 to 100, plus filters.</li>
+            <li><b>Five shooting modes.</b> Portrait, Photo, Landscape, Night and Video.</li>
+            <li><b>Night mode.</b> For dark places and evening streets, so the shot still comes out bright and clear.</li>
+            <li><b>No watermark, no subscription.</b> Photos are saved as they are, with no logo added.</li>
+          </ul>
+          <h3>Free, with ads</h3>
+          <p>BboshaCam is free to install and free to use. There is no subscription and nothing to unlock by paying. The app is supported by advertising through Google AdMob.</p>
+          <h3>Your photos stay on your phone</h3>
+          <p>Photos and edits are processed on the device and are not uploaded to a developer server. There is no account and no sign-in. The Google Play data safety section lists no data collected and no data shared with third parties. Full details: <a href="privacy-bbocam.html">BboshaCam privacy policy</a>.</p>
+          <h3>Android only</h3>
+          <p>BboshaCam runs on Android phones and is not available for iPhone or iPad. It is made by Bonggi Cho (조봉기), an independent developer in Seoul, South Korea.</p>
+          <p style="margin-top:12px"><a href="https://play.google.com/store/apps/details?id=io.cho.bbocam" target="_blank" rel="noopener">Get BboshaCam on Google Play →</a></p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="links">
+        <a href="/">다른 앱 · All apps</a>
+        <a href="photo-read.html">사진 번역</a>
+        <a href="uploadready.html">사진 용량 줄이기</a>
+        <a href="privacy-bbocam.html">개인정보 처리방침 · Privacy policy</a>
+        <a href="https://play.google.com/store/apps/details?id=io.cho.bbocam" target="_blank" rel="noopener">Google Play</a>
+        <a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a>
+      </div>
+      <div>뽀샤캠 (BboshaCam, <code>io.cho.bbocam</code>) · 조봉기 (Bonggi Cho)가 만든 Android 앱 · © 2026</div>
+      <div style="margin-top:4px">페이지 최종 수정: 2026년 12월 7일</div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "뽀샤캠 (BboshaCam)",
+    "alternateName": "BboshaCam - Free Photo Filters",
+    "applicationCategory": "PhotographyApplication",
+    "applicationSubCategory": "Camera",
+    "operatingSystem": "Android",
+    "url": "https://cho9199.github.io/bbocam.html",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=io.cho.bbocam",
+    "identifier": "io.cho.bbocam",
+    "description": "A free Android camera app for selfies and travel photos: automatic face touch-up, brightness, colour, skin and sharpness sliders, filters, and Portrait, Photo, Landscape, Night and Video modes. No watermark, no subscription, contains ads. Photos are processed on the device.",
+    "screenshot": [
+      "https://cho9199.github.io/images/bbocam/bbocam_1.png",
+      "https://cho9199.github.io/images/bbocam/bbocam_2.png",
+      "https://cho9199.github.io/images/bbocam/bbocam_4.png"
+    ],
+    "image": "https://cho9199.github.io/images/bbocam/icon-512.png",
+    "inLanguage": ["ko", "en"],
+    "author": {"@type": "Person", "name": "Bonggi Cho"},
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}
+  }
+  </script>
+</body>
+</html>
