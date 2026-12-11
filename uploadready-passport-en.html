@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passport, visa and ID photo size: 3.5×4.5 cm, 413×531 px, 100 KB–500 KB (Android guide)</title>
+  <meta name="description" content="How to turn a phone photo into an ID photo that passes an upload form: crop to 4:5, set 413×531 pixels (3.5×4.5 cm at 300 dpi), then hit the exact KB limit the form shows. Free Android app, on-device, offline.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-passport-en.html">
+  <link rel="icon" type="image/png" href="images/uploadready/icon-512.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Passport, visa and ID photo size: 413×531 px and the exact KB a form asks for">
+  <meta property="og:description" content="Crop first, then pixels, then KB. A practical order for passport and visa photo uploads on Android.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-passport-en.html">
+  <meta property="og:image" content="https://cho9199.github.io/images/uploadready/feature-graphic-1024x500.png">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#0f8a5f; --accent-deep:#0a6b49; --accent-soft:#e7f7f0;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.7; overflow-wrap:break-word; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:940px; margin:0 auto; padding:20px 20px 72px}
+
+.bar{display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between;
+  font-size:14px; color:var(--muted); padding:6px 2px 16px}
+.bar a.home{font-weight:700; color:var(--ink)}
+.bar .bar-cta{display:inline-flex; align-items:center; gap:7px; font-weight:700; font-size:13.5px;
+  color:#fff; background:var(--accent); border-radius:999px; padding:7px 14px}
+.bar .bar-cta:hover{background:var(--accent-deep); text-decoration:none}
+
+.hero{position:relative; overflow:hidden; background:linear-gradient(180deg,#eafaf2 0%,#ffffff 68%);
+  border:1px solid var(--line); border-radius:22px; padding:40px 36px 34px;
+  box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 40px -28px rgba(15,138,95,.45)}
+.hero .grid{display:grid; grid-template-columns:1.25fr 1fr; gap:32px; align-items:center}
+.eyebrow{display:inline-block; font-size:12px; font-weight:800; letter-spacing:.09em; text-transform:uppercase;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:4px 11px}
+h1{margin:14px 0 0; font-size:clamp(30px,4.6vw,42px); line-height:1.15; letter-spacing:-.02em}
+.subtitle{margin:6px 0 0; font-size:clamp(17px,2.3vw,20px); font-weight:700; color:var(--accent)}
+.tagline{margin:14px 0 0; font-size:16.5px; color:#37414d; max-width:36em}
+.cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+.btn{display:inline-flex; align-items:center; gap:9px; font-size:15px; font-weight:700; padding:12px 20px;
+  border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer}
+.btn:hover{text-decoration:none; border-color:#c9d4e3; background:#fafcff}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 8px 18px -12px rgba(15,138,95,.9)}
+.btn.primary:hover{background:var(--accent-deep); border-color:var(--accent-deep)}
+.btn svg{width:18px; height:18px; flex:0 0 auto}
+.free-line{margin:12px 0 0; font-size:13.5px; color:var(--muted)}
+.appicon{display:block; width:100%; max-width:230px; margin:0 auto; border-radius:26%;
+  box-shadow:0 18px 34px -18px rgba(16,24,40,.45)}
+
+.chips{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:26px 0 0}
+.chip{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
+.chip strong{display:block; font-size:14.5px; margin-bottom:3px}
+.chip span{font-size:13px; color:var(--muted); line-height:1.55}
+
+main{margin-top:26px}
+section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 28px; margin-bottom:16px; scroll-margin-top:20px}
+h2{margin:0 0 6px; font-size:21px; line-height:1.4; letter-spacing:-.01em}
+.lede{margin:0 0 18px; color:var(--muted); font-size:15px}
+h3{margin:0 0 4px; font-size:15.5px}
+p{margin:0 0 10px}
+p:last-child{margin-bottom:0}
+ul{margin:6px 0 0; padding-left:20px}
+li{margin:6px 0}
+.cols{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+.box{border:1px solid var(--line); border-radius:12px; padding:16px 18px; background:#fbfcfe}
+.box p{font-size:14.5px; color:#3d4753; margin:6px 0 0}
+.ico{display:inline-flex; width:28px; height:28px; border-radius:9px; background:var(--accent-soft);
+  color:var(--accent); align-items:center; justify-content:center; font-size:15px; font-weight:800; margin-bottom:6px}
+ol.steps{counter-reset:s; list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+ol.steps li{counter-increment:s; margin:0; border:1px solid var(--line); border-radius:12px; padding:16px;
+  font-size:14.5px; color:#3d4753; background:#fbfcfe}
+ol.steps li::before{content:counter(s); display:inline-flex; width:24px; height:24px; border-radius:50%;
+  background:var(--accent); color:#fff; font-size:12.5px; font-weight:800; align-items:center;
+  justify-content:center; margin-bottom:8px}
+ol.steps b{display:block; color:var(--ink); font-size:14.5px; margin-bottom:2px}
+.presets{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.presets span{font-size:14px; font-weight:700; border:1px solid var(--line); background:#fbfcfe;
+  border-radius:999px; padding:6px 14px}
+.note{background:#fff8ec; border:1px solid #f5e0bd; border-radius:12px; padding:14px 16px; font-size:14px; color:#6c4a12}
+.note b{color:#5a3d0c}
+.shots{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:8px}
+.shots img{width:100%; height:auto; border:1px solid var(--line); border-radius:12px; display:block}
+.split{display:grid; grid-template-columns:1.1fr 1fr; gap:24px; align-items:start}
+.example{border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fbfcfe}
+.example .cap{font-size:11.5px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--muted);
+  padding:9px 14px; border-bottom:1px solid var(--line); background:#f1f5fb}
+.example .row{padding:13px 14px; border-bottom:1px solid var(--line); font-size:14.5px}
+.example .row:last-child{border-bottom:0}
+.example .row small{display:block; font-size:11.5px; font-weight:700; letter-spacing:.05em; color:var(--muted);
+  text-transform:uppercase; margin-bottom:2px}
+.example .row.done{background:var(--accent-soft)}
+footer{margin-top:24px; font-size:14px; color:var(--muted)}
+footer .links{display:flex; flex-wrap:wrap; gap:8px 20px; margin-bottom:10px}
+footer .links a{font-weight:600}
+@media (max-width:820px){
+  .hero .grid{grid-template-columns:1fr; gap:22px}
+  .appicon{max-width:150px; order:-1}
+  .chips{grid-template-columns:repeat(2,1fr)}
+  ol.steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .shots{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .wrap{padding:14px 14px 56px}
+  .hero{padding:26px 20px; border-radius:18px}
+  section{padding:20px 18px}
+  .cols{grid-template-columns:1fr}
+  ol.steps{grid-template-columns:1fr}
+  .btn{width:100%; justify-content:center}
+}
+</style></head>
+<body>
+  <div class="wrap">
+
+    <div class="bar">
+      <a class="home" href="/">← All apps by Bonggi Cho</a>
+      <a class="bar-cta" href="https://play.google.com/store/apps/details?id=com.cho.uploadready" target="_blank" rel="noopener">Get it on Google Play</a>
+      <a href="uploadready.html">Photo Size Reducer</a>
+    </div>
+
+    <header class="hero">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">Guide · Android · Free app with ads</span>
+          <h1>Passport and visa photo: 413×531 px, 3.5×4.5 cm, and the exact KB</h1>
+          <p class="subtitle">Crop first, then pixels, then file size</p>
+          <p class="tagline">An ID photo upload asks for two numbers at once: a pixel size (413×531 for a 3.5×4.5 cm print at 300 dpi) and a file size in KB. Get one wrong and the form rejects the file. This page is the order I use on Android, and what a free app can and cannot do for you.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cho.uploadready" target="_blank" rel="noopener">Download on Google Play</a>
+            <a class="btn" href="#order">The order</a>
+            <a class="btn" href="#limits">What it can't do</a>
+          </div>
+          <p class="free-line">Processed on your phone · No account · Works offline · Originals kept</p>
+        </div>
+        <div>
+          <img class="appicon" src="images/uploadready/icon-512.png" width="512" height="512" alt="Photo Size Reducer app icon">
+        </div>
+      </div>
+      <div class="chips">
+        <div class="chip"><strong>413×531</strong><span>3.5×4.5 cm at 300 dpi, typed as exact pixels.</span></div>
+        <div class="chip"><strong>100 KB–2 MB</strong><span>Or any KB the form shows.</span></div>
+        <div class="chip"><strong>Batch</strong><span>Several photos at once, one by one checked.</span></div>
+        <div class="chip"><strong>EXIF removed</strong><span>Location data is stripped on conversion.</span></div>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="why">
+        <h2>Why the upload fails even when the photo looks small</h2>
+        <p class="lede">Four causes cover most rejections. None of them is about how the photo looks.</p>
+        <div class="cols">
+          <div class="box"><span class="ico">1</span><h3>It is a PNG, or a screenshot</h3><p>A photo saved as PNG is often several times larger than the same image as JPEG. Screenshots are worse: they are the wrong resolution and the wrong aspect ratio.</p></div>
+          <div class="box"><span class="ico">2</span><h3>The pixels are wrong</h3><p>A 3000×4000 phone photo is seven times wider than 413 pixels. Some forms resize for you and crop the head; most simply reject it.</p></div>
+          <div class="box"><span class="ico">3</span><h3>It was compressed twice</h3><p>Compressing an already compressed file throws away detail twice. Always start again from the studio file or the original camera shot.</p></div>
+          <div class="box"><span class="ico">4</span><h3>The filename or the file itself</h3><p>Names with spaces or brackets, or a file picked from a cloud folder that never finished downloading, both fail silently.</p></div>
+        </div>
+      </section>
+
+      <section id="order">
+        <h2>The order: crop → pixels → KB</h2>
+        <p class="lede">Doing it in this order means one pass instead of three.</p>
+        <ol class="steps">
+          <li><b>Crop to 4:5</b>Face centred, head filling roughly 70–80% of the frame. 413:531 is almost exactly 4:5, so this keeps the required head proportion.</li>
+          <li><b>Set 413 × 531</b>Width 413, height 531. If the form asks for another size, use its numbers — a US passport photo, for example, is square.</li>
+          <li><b>Set the KB target</b>Type the number the form shows: 100 KB, 200 KB, 500 KB, 1 MB. Not "as small as possible" — a specific number.</li>
+          <li><b>Check both numbers</b>Open the result and confirm the pixel size and the file size. If either is off, restart from the original, not from the compressed copy.</li>
+        </ol>
+        <div class="presets"><span>100 KB</span><span>200 KB</span><span>300 KB</span><span>500 KB</span><span>1 MB</span><span>2 MB</span><span>413×531 px</span></div>
+        <p style="margin-top:14px"><a href="https://play.google.com/store/apps/details?id=com.cho.uploadready" target="_blank" rel="noopener">Photo Size Reducer on Google Play</a> does steps 2 and 3 in one pass: pick the target KB, type the pixel size, and it adjusts quality — and only if needed, resolution — until both fit.</p>
+      </section>
+
+      <section id="photo">
+        <h2>What the photo itself needs</h2>
+        <p class="lede">Rules differ by country and office; these are the ones that come up most often for Korean and Schengen-style photos.</p>
+        <ul>
+          <li><strong>Plain white background</strong>, no pattern, no shadow on the wall behind you.</li>
+          <li><strong>Face straight on</strong>, camera at eye level, neutral expression, mouth closed.</li>
+          <li><strong>No glasses, hat or mask</strong> in most standards; ears visible.</li>
+          <li><strong>Recent</strong> — commonly within six months.</li>
+          <li><strong>No beauty filter.</strong> Skin smoothing is a rejection reason. Turn filters off before shooting.</li>
+          <li><strong>Even light.</strong> Stand facing a window rather than under a ceiling light, which puts shadows under the eyes and chin.</li>
+        </ul>
+        <div class="note"><b>Check the office's list first.</b> Photo requirements are set by the authority receiving the application, not by the app. Confirm the numbers on your own form or the embassy/immigration page before you compress anything.</div>
+      </section>
+
+      <section id="limits">
+        <h2>What this app does not do</h2>
+        <p class="lede">Written before the download, not after.</p>
+        <div class="cols">
+          <div class="box"><h3>No retouching</h3><p>No face reshaping, no background removal, no straightening of a tilted head. For an ID photo most standards forbid retouching anyway.</p></div>
+          <div class="box"><h3>No rescue of bad shots</h3><p>Blurry, dark or glared photos stay that way. Reshoot instead of compressing harder.</p></div>
+          <div class="box"><h3>It doesn't know your form</h3><p>You type the KB and pixel numbers. The app cannot look up what a portal requires.</p></div>
+          <div class="box"><h3>Android only, with ads</h3><p>No iPhone version. Free, supported by ads; batches beyond five photos ask you to watch one ad.</p></div>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2>Your photo stays on your phone</h2>
+        <p>Photos are processed inside the app on your device and are never uploaded to a server. Results are saved as new files, so the original is untouched. EXIF location data is removed during conversion — worth knowing if you post photos publicly as well as submit them.</p>
+      </section>
+
+      <section id="more">
+        <h2>Two more things you may need</h2>
+        <p>If the form's instructions are in Korean and you are not sure what the next page asks for, <a href="photo-read.html">Photo Read</a> photographs the text and translates it on the device (Korean, English, Chinese, Japanese; the first use of a language downloads its language file, then it works offline).</p>
+        <p>For selfies and travel photos, <a href="bbocam.html">BboshaCam</a> keeps skin tone natural and does not reshape your face.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="links">
+        <a href="/">All apps</a>
+        <a href="uploadready.html">Photo Size Reducer</a>
+        <a href="photo-read.html">Photo Read</a>
+        <a href="bbocam.html">BboshaCam</a>
+        <a href="salah-times.html">Salah Times</a>
+      </div>
+      <p>Made by one person. These are my own free apps, and this page is how I explain them — so the limits are stated above rather than buried. Play Store listing: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready" target="_blank" rel="noopener">com.cho.uploadready</a>.</p>
+      <p>Guide last updated: 2026-12-12.</p>
+    </footer>
+  </div>
+</body>
+</html>
