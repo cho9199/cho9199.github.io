@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đọc menu và nhãn thuốc ở Hàn Quốc bằng ảnh: bảng từ vựng và ứng dụng Photo Read (Android)</title>
+  <meta name="description" content="Cách chụp ảnh để nhận dạng chữ Hàn tốt hơn, bảng từ vựng menu và nhãn thuốc Hàn – Việt, và ứng dụng Android miễn phí Photo Read: nhận dạng Hàn, Anh, Trung, Nhật, xử lý trên máy, không có tiếng Việt trong bốn ngôn ngữ.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read.html">
+  <link rel="alternate" hreflang="ar" href="https://cho9199.github.io/photoread-pharmacy-ar.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photo-read-labels.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Đọc menu và nhãn thuốc ở Hàn Quốc bằng ảnh">
+  <meta property="og:description" content="Bảng từ vựng menu – nhãn thuốc Hàn Việt và cách chụp ảnh để máy đọc đúng. Ứng dụng Android miễn phí, xử lý trên máy.">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-vi.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px }
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+</style><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Ứng dụng Photo Read có dịch sang tiếng Việt không?","acceptedAnswer":{"@type":"Answer","text":"Không. Ứng dụng nhận dạng và dịch trong bốn ngôn ngữ: Hàn, Anh, Trung, Nhật. Người đọc tiếng Việt dùng đường Hàn sang Anh: chụp ảnh chữ Hàn, ứng dụng nhận dạng chữ Hàn rồi dịch sang tiếng Anh và đọc lên. Tiếng Việt chưa có trong danh sách."}},
+{"@type":"Question","name":"Ảnh có được gửi lên máy chủ không?","acceptedAnswer":{"@type":"Answer","text":"Không. Theo mô tả trên Google Play, ảnh chụp và văn bản nhận dạng chỉ được xử lý trên máy. Lần đầu dùng một ngôn ngữ, ứng dụng cần internet để tải tệp ngôn ngữ đó về máy."}},
+{"@type":"Question","name":"Vì sao kết quả đọc menu hay bị sai?","acceptedAnswer":{"@type":"Answer","text":"Thường do ảnh nghiêng, thiếu sáng, chữ quá nhỏ hoặc chụp qua mặt kính cong. Chụp thẳng góc, đủ sáng, chữ chiếm phần lớn khung hình và chỉ lấy một cột chữ mỗi lần sẽ cho kết quả tốt hơn nhiều."}},
+{"@type":"Question","name":"Có bản cho iPhone không?","acceptedAnswer":{"@type":"Answer","text":"Photo Read được phát hành cho Android trên Google Play. Hiện không có bản iOS."}}
+]}
+</script>
+
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng của Bonggi Cho</a>
+    <span>Ứng dụng: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read - Scan &amp; Translate</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · Xử lý trên máy · Có quảng cáo</span>
+    <h1>Đọc menu và nhãn thuốc ở Hàn Quốc bằng một bức ảnh<span class="sub">Cách chụp để máy nhận dạng đúng, bảng từ vựng menu – nhãn thuốc, và ứng dụng Photo Read làm được gì</span></h1>
+    <p>Ở Hàn Quốc, hai chỗ khiến người Việt đứng lại lâu nhất là <b>menu quán ăn</b> và <b>nhãn hộp thuốc ở hiệu thuốc</b>. Cả hai đều là chữ in nhỏ, thường có thêm chữ Hán và từ ngoại lai viết bằng Hangle, và cả hai đều là chỗ mà một bản dịch sai có thể gây hậu quả thật: gọi nhầm món cay, hoặc uống thuốc sai giờ. Trang này gồm ba phần: cách chụp ảnh để nhận dạng chữ tốt hơn, hai bảng từ vựng ngắn dùng được ngay khi không có mạng, và phần mô tả trung thực một ứng dụng Android miễn phí — <b>Photo Read</b> — cùng giới hạn của nó.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Xem trên Google Play</a>
+      <a class="btn ghost" href="#menu">Bảng từ vựng menu</a>
+    </p>
+    <p class="muted">Nhận dạng tiếng Hàn, Anh, Trung, Nhật · xử lý trên máy · cần internet một lần cho mỗi ngôn ngữ · có quảng cáo ngắn trước khi đọc to</p>
+  </div>
+
+  <h2>Vì sao chụp ảnh chữ Hàn hay ra kết quả sai</h2>
+  <table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân thật</th><th>Cách sửa</th></tr></thead>
+    <tbody>
+      <tr><td>Chữ nhận ra thành ký tự vô nghĩa</td><td>Ảnh nghiêng, chữ bị méo theo phối cảnh</td><td>Chụp thẳng góc, đưa máy song song với mặt giấy hoặc bảng</td></tr>
+      <tr><td>Mất chữ ở mép</td><td>Menu có ảnh nền, chữ trắng trên nền tối, hoặc ánh đèn trần tạo bóng</td><td>Che bóng bằng tay, bật đèn của người bên cạnh, tránh chụp qua mặt kính</td></tr>
+      <tr><td>Chỉ đọc được một nửa</td><td>Một khung hình chứa quá nhiều cột chữ nhỏ</td><td>Chia ra: mỗi lần một cột hoặc một khối chữ chính</td></tr>
+      <tr><td>Dịch ra câu vô nghĩa</td><td>Chữ viết tay, chữ cách điệu, hoặc tên món ăn viết tắt</td><td>Chỉ dùng cho chữ in; tên món cách điệu thì hỏi nhân viên hoặc tra bảng dưới đây</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Quy trình năm bước khi đang đứng trong quán</h2>
+  <ol>
+    <li><b>Chọn ngôn ngữ đích trước khi chụp.</b> Với người đọc tiếng Việt, chọn <b>English</b> làm ngôn ngữ đọc ra — vì ứng dụng dịch trong bốn ngôn ngữ Hàn, Anh, Trung, Nhật, không có tiếng Việt.</li>
+    <li><b>Lau ống kính.</b> Một vết dầu trên ống kính làm nhoè toàn bộ ảnh, và đó là lỗi phổ biến nhất khi chụp trong quán ăn.</li>
+    <li><b>Chụp đúng một khối chữ.</b> Một cột menu, hoặc một mặt của hộp thuốc. Ảnh càng ít nội dung, kết quả càng sạch.</li>
+    <li><b>Đọc kết quả, rồi đối chiếu với bảng từ vựng.</b> Tên món là chỗ máy hay sai nhất; bảng dưới đây giúp bạn xác nhận lại trong vài giây.</li>
+    <li><b>Lưu lại nếu cần dùng nhiều lần.</b> Nhãn thuốc nên chụp lại và giữ trong album: hiệu thuốc có thể hỏi bạn đang dùng thuốc gì.</li>
+  </ol>
+
+  <h2 id="menu">Bảng từ vựng menu Hàn – Việt</h2>
+  <p>Những từ này xuất hiện trên gần như mọi menu ở Hàn Quốc. Không cần ứng dụng, chỉ cần nhìn đúng chữ.</p>
+  <table>
+    <thead><tr><th>Tiếng Hàn</th><th>Đọc gần đúng</th><th>Nghĩa tiếng Việt</th></tr></thead>
+    <tbody>
+      <tr><td>김치</td><td>kim-chi</td><td>kim chi (cải thảo muối cay)</td></tr>
+      <tr><td>불고기</td><td>bul-go-gi</td><td>thịt bò nướng ướp</td></tr>
+      <tr><td>비빔밥</td><td>bi-bim-bap</td><td>cơm trộn</td></tr>
+      <tr><td>떡볶이</td><td>tteok-bo-ki</td><td>bánh gạo cay</td></tr>
+      <tr><td>삼겹살</td><td>sam-gyeop-sal</td><td>thịt ba chỉ nướng</td></tr>
+      <tr><td>냉면</td><td>naeng-myeon</td><td>mì lạnh</td></tr>
+      <tr><td>김밥</td><td>gim-bap</td><td>cơm cuộn rong biển</td></tr>
+      <tr><td>순두부찌개</td><td>sun-du-bu-jji-gae</td><td>canh đậu hũ non cay</td></tr>
+      <tr><td>된장찌개</td><td>doen-jang-jji-gae</td><td>canh tương đậu nành</td></tr>
+      <tr><td>해장국</td><td>hae-jang-guk</td><td>canh giải rượu</td></tr>
+      <tr><td>치킨</td><td>chi-kin</td><td>gà rán kiểu Hàn</td></tr>
+      <tr><td>회</td><td>hoe</td><td>gỏi cá sống</td></tr>
+      <tr><td>육회</td><td>yuk-hoe</td><td>thịt bò sống trộn</td></tr>
+      <tr><td>갈비</td><td>gal-bi</td><td>sườn nướng</td></tr>
+      <tr><td>만두</td><td>man-du</td><td>bánh bao / há cảo</td></tr>
+      <tr><td>매운</td><td>mae-un</td><td>cay</td></tr>
+      <tr><td>안 맵게</td><td>an maep-ge</td><td>không cay (khi gọi món)</td></tr>
+      <tr><td>포장</td><td>po-jang</td><td>mang về</td></tr>
+      <tr><td>계산</td><td>gye-san</td><td>thanh toán</td></tr>
+      <tr><td>물</td><td>mul</td><td>nước</td></tr>
+      <tr><td>여기요</td><td>yeo-gi-yo</td><td>ơi (gọi nhân viên)</td></tr>
+      <tr><td>화장실</td><td>hwa-jang-sil</td><td>nhà vệ sinh</td></tr>
+    </tbody>
+  </table>
+  <div class="note">
+    <b>“안 맵게 해 주세요”</b> (an maep-ge hae ju-se-yo) nghĩa là “làm ơn nấu không cay”. Đây là câu hữu ích nhất trong quán ăn Hàn Quốc, và nó cũng là câu mà ứng dụng dịch dễ làm sai — vì “안” là phủ định đứng trước tính từ, dịch máy hay bỏ mất.
+  </div>
+
+  <h2>Bảng từ vựng nhãn thuốc và đơn thuốc</h2>
+  <p>Nhãn thuốc Hàn Quốc thường in theo mẫu: tên thuốc, số viên mỗi lần, số lần mỗi ngày, và “trước/sau khi ăn”. Đây là các cụm từ cần nhìn đúng.</p>
+  <table>
+    <thead><tr><th>Tiếng Hàn</th><th>Nghĩa tiếng Việt</th><th>Ghi chú</th></tr></thead>
+    <tbody>
+      <tr><td>약</td><td>thuốc</td><td></td></tr>
+      <tr><td>처방전</td><td>đơn thuốc</td><td>Thuốc kê đơn cần đơn của bác sĩ</td></tr>
+      <tr><td>1일 3회</td><td>ngày 3 lần</td><td>Đọc là “il-il sam-hoe”</td></tr>
+      <tr><td>1회 1정</td><td>mỗi lần 1 viên</td><td>“jeong” là viên nén</td></tr>
+      <tr><td>식후 30분</td><td>30 phút sau khi ăn</td><td>Cụm quan trọng nhất trên nhãn</td></tr>
+      <tr><td>식전</td><td>trước khi ăn</td><td></td></tr>
+      <tr><td>공복</td><td>bụng đói</td><td></td></tr>
+      <tr><td>알레르기</td><td>dị ứng</td><td>Nói với dược sĩ nếu có tiền sử dị ứng</td></tr>
+      <tr><td>부작용</td><td>tác dụng phụ</td><td></td></tr>
+      <tr><td>진통제</td><td>thuốc giảm đau</td><td></td></tr>
+      <tr><td>해열제</td><td>thuốc hạ sốt</td><td></td></tr>
+      <tr><td>소화제</td><td>thuốc tiêu hóa</td><td></td></tr>
+      <tr><td>연고</td><td>thuốc mỡ bôi ngoài da</td><td></td></tr>
+      <tr><td>안약</td><td>thuốc nhỏ mắt</td><td></td></tr>
+      <tr><td>상처</td><td>vết thương</td><td></td></tr>
+      <tr><td>임산부</td><td>phụ nữ mang thai</td><td>Cảnh báo dùng thuốc</td></tr>
+    </tbody>
+  </table>
+  <div class="warn">
+    <b>Đừng dựa vào bản dịch máy cho liều lượng.</b> Với thuốc, hãy đưa hộp thuốc cho dược sĩ và hỏi trực tiếp. Ứng dụng đọc chữ in giúp bạn hiểu nhãn, nhưng nó không phải dược sĩ và không biết bạn đang dùng thuốc gì khác. Ở Hàn Quốc, hiệu thuốc có dược sĩ đứng quầy và có thể tư vấn ngay.
+  </div>
+
+  <h2>Photo Read làm được gì</h2>
+  <p>Photo Read là ứng dụng Android miễn phí: chụp ảnh, ứng dụng tự nhận dạng chữ trong ảnh, dịch sang ngôn ngữ bạn chọn và đọc to lên.</p>
+  <ul>
+    <li><b>Bốn ngôn ngữ:</b> Hàn, Anh, Trung, Nhật — cả nhận dạng và dịch đều trong bốn ngôn ngữ này.</li>
+    <li><b>Ảnh → chữ → dịch → đọc to</b>, với nút bấm lớn và màn hình đơn giản.</li>
+    <li><b>Xử lý trên máy:</b> theo mô tả trên Google Play, ảnh và văn bản nhận dạng không được gửi lên máy chủ.</li>
+    <li><b>Chỉ cần internet một lần cho mỗi ngôn ngữ</b>: lần đầu dùng một ngôn ngữ, ứng dụng tải tệp ngôn ngữ đó về máy; sau đó dùng được khi không có mạng.</li>
+    <li><b>Có quảng cáo</b>, và theo mô tả, văn bản được đọc to sau một quảng cáo ngắn.</li>
+    <li><b>Android</b>: chưa có bản iOS.</li>
+  </ul>
+  <div class="note">
+    <b>Điều quan trọng nhất với người Việt:</b> tiếng Việt <b>không</b> nằm trong bốn ngôn ngữ của ứng dụng. Đường dùng thực tế là <b>chữ Hàn → tiếng Anh</b>: chụp menu tiếng Hàn, chọn English làm ngôn ngữ đích, rồi đọc bản tiếng Anh. Nếu bạn cần bản tiếng Việt, hãy đối chiếu với hai bảng từ vựng ở trên hoặc dùng thêm một ứng dụng dịch khác — đừng cho rằng ứng dụng này dịch thẳng sang tiếng Việt.
+  </div>
+
+  <h2>Ba tình huống hay gặp ở Hàn Quốc</h2>
+  <h3>1. Menu chỉ có tên món và giá</h3>
+  <p>Chụp từng cột. Tên món Hàn thường là từ ghép mô tả nguyên liệu và cách nấu, nên đọc được hai chữ cuối là đủ đoán: <b>찌개</b> (jjigae) là canh đặc, <b>구이</b> (gui) là món nướng, <b>볶음</b> (bokkeum) là món xào, <b>국</b> (guk) là canh nước, <b>면</b> (myeon) là mì. Đây là mẹo nhanh hơn mọi bản dịch.</p>
+  <h3>2. Nhãn thuốc dán thêm ở hiệu thuốc</h3>
+  <p>Phần dán thêm thường là chữ in từ máy in nhiệt: nhỏ, mờ, và đôi khi bị cong theo vỏ hộp. Chụp thẳng, đủ sáng, và chụp riêng phần dán. Nếu ứng dụng không đọc được “식후” (sau ăn) thì đừng đoán — hỏi dược sĩ.</p>
+  <h3>3. Biển hiệu và thông báo ở ga tàu</h3>
+  <p>Chữ trên biển hiệu thường lớn, tương phản tốt, nên nhận dạng khá chính xác. Nhưng tên ga viết tắt và tên đường có thể bị dịch thành từ vô nghĩa; với địa danh, hãy so lại với bản đồ thay vì tin bản dịch.</p>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <h3>Ứng dụng có dịch sang tiếng Việt không?</h3>
+  <p>Không. Bốn ngôn ngữ là Hàn, Anh, Trung, Nhật. Người đọc tiếng Việt dùng đường Hàn → Anh.</p>
+  <h3>Ảnh có bị gửi lên máy chủ không?</h3>
+  <p>Theo mô tả trên Google Play: không. Ảnh và văn bản nhận dạng chỉ xử lý trên máy; chỉ lần tải tệp ngôn ngữ đầu tiên mới cần internet.</p>
+  <h3>Vì sao kết quả hay sai?</h3>
+  <p>Thường do ảnh nghiêng, thiếu sáng, chữ quá nhỏ hoặc chữ viết tay. Chữ in, chụp thẳng góc, một khối chữ mỗi lần sẽ tốt hơn nhiều.</p>
+  <h3>Có bản cho iPhone không?</h3>
+  <p>Hiện chỉ có bản Android trên Google Play.</p>
+
+  <h2>Hướng dẫn và ứng dụng khác</h2>
+  <ul>
+    <li><a href="photo-read.html">Photo Read</a> — trang giới thiệu ứng dụng bằng tiếng Anh.</li>
+    <li><a href="photoread-pharmacy-ar.html">قراءة علبة الدواء (العربية)</a> — hướng dẫn đọc nhãn thuốc bằng tiếng Ả Rập.</li>
+    <li><a href="uploadready-visa-vi.html">Giảm dung lượng ảnh</a> — hướng dẫn tiếng Việt cho ảnh visa, hộ chiếu (413×531 px, 100–500 KB).</li>
+    <li><a href="bbocam-ko.html">BboshaCam</a> — ứng dụng camera miễn phí có bộ lọc và bộ lọc thú cưng.</li>
+    <li><a href="presidents-en.html">World Presidents</a> — ai đang lãnh đạo mỗi quốc gia, kèm nguồn chính thức.</li>
+  </ul>
+
+  <h2>Trang này dừng ở đâu</h2>
+  <p>Mọi thông tin về ứng dụng được lấy từ trang Google Play của ứng dụng, kiểm tra ngày 15 tháng 12 năm 2026. Hai bảng từ vựng là từ vựng thông dụng trên menu và nhãn thuốc Hàn Quốc, không phải bản dịch chính thức của bất kỳ cơ quan nào; tên món địa phương có thể khác nhau giữa các vùng. Với thuốc, luôn hỏi dược sĩ.</p>
+
+  <div class="note">
+    Trang này giới thiệu ứng dụng. Chính sách quyền riêng tư: <a href="privacy-photo-read.html">Photo Read privacy policy</a>.
+    <br><span class="muted">Cập nhật lần cuối: 15 tháng 12 năm 2026.</span>
+  </div>
+
+</div>
+</body>
+</html>
