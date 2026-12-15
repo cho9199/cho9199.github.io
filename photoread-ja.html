@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>韓国のコンビニ・スーパーの表示を写真で読む — 原材料名・アレルギー・消費期限の見方（無料Androidアプリ）</title>
+  <meta name="description" content="韓国の食品パッケージの表示項目（원재료명・알레르기 유발물질・유통기한・원산지）を日本語と対応させ、カメラで読み取る5つの手順と、4言語に対応した無料アプリ Photo Read の範囲をまとめました。">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read-labels.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="ar" href="https://cho9199.github.io/photoread-pharmacy-ar.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="韓国の食品表示を写真で読む — 原材料名・アレルギー・期限">
+  <meta property="og:description" content="表示項目の対訳表、読み取りの5手順、Photo Read でできること。無料・Android・端末内処理。">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ja.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px }
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+</style><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"韓国のお弁当やお菓子のパッケージはカメラで読めますか？","acceptedAnswer":{"@type":"Answer","text":"印刷された文字であれば読めます。Photo Read は写真の文字を認識し、韓国語・英語・中国語・日本語の4言語のうち選んだ言語に翻訳して読み上げます。日本語を選べば日本語で出力されます。手書きや、つぶれた文字・反射したフィルム越しの文字は精度が落ちます。"}},
+{"@type":"Question","name":"アレルギー表示は翻訳を信じて大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。翻訳は意味を伝えるための補助で、原文のすべてを保証するものではありません。アレルギーがある場合は、パッケージの韓国語原文（알레르기 유발물질）を確認し、必要なら店員や製造元に確認してください。写真は表示全体が入るように撮り、読み取れなかった行はそのまま残してください。"}},
+{"@type":"Question","name":"通信は必要ですか？写真はどこかに送られますか？","acceptedAnswer":{"@type":"Answer","text":"写真と認識した文字は端末内で処理され、サーバーには送られません。ただし、その言語を初めて使うときだけ、言語ファイルのダウンロードのためにインターネット接続が必要です。"}},
+{"@type":"Question","name":"iPhone版はありますか？","acceptedAnswer":{"@type":"Answer","text":"Photo Read は Google Play で配信されている Android 用アプリです。iOS 版の記載はありません。"}}
+]}
+</script>
+
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a href="index.html">← Bonggi Cho のアプリ一覧</a>
+    <span>アプリ：<a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read – 写真翻訳・読み上げ</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">無料 · Android · 端末内で処理 · アカウント不要</span>
+    <h1>韓国のコンビニ・スーパーの表示を写真で読む<span class="sub">原材料名・アレルギー・消費期限・原産地の見方と、カメラで読み取る順番</span></h1>
+    <p>韓国旅行中、コンビニのお弁当やスナック、スーパーの総菜パックを手に取って、表示が読めずに迷ったことはないでしょうか。韓国の食品表示は項目の並びがある程度決まっているので、どこに何が書いてあるかさえ分かれば、全部を読めなくても判断できます。このページでは、よく出てくる表示項目を日本語と対応させ、スマートフォンのカメラで読み取る手順、そして無料アプリ <b>Photo Read</b>（写真の文字を認識し、韓国語・英語・中国語・日本語に翻訳して読み上げるアプリ）がどこまで助けになるかを整理します。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read を Google Play で見る</a>
+      <a class="btn ghost" href="#tejun">読み取りの手順</a>
+    </p>
+    <p class="muted">無料 · 印刷された文字に対応 · Android のみ · 初回だけ言語ファイルのダウンロードに通信が必要</p>
+  </div>
+
+  <h2>まず覚える表示項目</h2>
+  <p>韓国の加工食品には、おおむね次の項目がこの順番で並びます。写真を撮るときも、この並びを知っていると「どこを写すか」が決まります。</p>
+  <table>
+    <thead><tr><th>韓国語の表示</th><th>日本語の意味</th><th>見るときのポイント</th></tr></thead>
+    <tbody>
+      <tr><td>원재료명</td><td>原材料名</td><td>多い順に並ぶ。最初の数項目で主原料が分かる</td></tr>
+      <tr><td>알레르기 유발물질</td><td>アレルギー誘発物質</td><td>卵・乳・そば・落花生・大豆・小麦・さば・えび・かに等が太字で書かれることが多い</td></tr>
+      <tr><td>유통기한 / 소비기한</td><td>販売期限 / 消費期限</td><td>日本の「賞味期限」と「消費期限」に近いが同じではない。日付の後に 「까지」が付く</td></tr>
+      <tr><td>제조일자</td><td>製造日</td><td>年月日が数字だけで書かれる（例 2026.12.08）</td></tr>
+      <tr><td>원산지</td><td>原産地</td><td>국산（国産）／수입산（輸入）。肉・米・キムチで特に重要</td></tr>
+      <tr><td>내용량</td><td>内容量</td><td>g・ml・개（個）で表示</td></tr>
+      <tr><td>보관방법</td><td>保存方法</td><td>냉장（冷蔵）・냉동（冷凍）・실온（常温）・직사광선을 피해（直射日光を避けて）</td></tr>
+      <tr><td>영양정보</td><td>栄養成分表示</td><td>1회 제공량（1食当たり）あたりの数値。열량＝エネルギー、나트륨＝ナトリウム、당류＝糖類</td></tr>
+      <tr><td>조리방법</td><td>調理方法</td><td>전자레인지（電子レンジ）加熱時間が書かれる。容器ごと加熱できるかもここ</td></tr>
+      <tr><td>식품첨가물</td><td>食品添加物</td><td>「無添加」を探すときは 여기에 아무것도 없음을確認</td></tr>
+      <tr><td>반품 및 교환</td><td>返品・交換</td><td>販売店の住所と電話番号。品質に問題があったときの連絡先</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">店によって書式は違います。表示がない項目は「安全」ではなく「この商品には表示義務がない」だけなので、判断は表示と店員の説明で行ってください。</p>
+
+  <h2>コンビニでよく買うものの例</h2>
+  <ul>
+    <li><b>삼각김밥（おにぎり）</b> — 裏面の알레르기 유발물질を見る。ツナマヨ系は卵・乳が入ることが多い。</li>
+    <li><b>도시락（弁当）</b> — ふたの裏に項目が集中している。上加熱時間が大きく書かれているので、まずそこを撮る。</li>
+    <li><b>컵라면（カップ麺）</b> — 매운맛の段階表示（순한맛・매운맛・아주 매운맛）と、お湯の量（예: 550ml）を確認。</li>
+    <li><b>우유・요구르트</b> — 유통기한（販売期限）が過ぎていてもすぐ傷むとは限らないが、旅行中は消費期限内のものを選ぶのが無難。</li>
+    <li><b>김치・반찬</b> — 원산지（白菜の産地）と보관방법（冷蔵）を確認。土産として持ち帰るなら、渡航先の持ち込み規則も別途確認。</li>
+  </ul>
+
+  <h2 id="tejun">カメラで読み取る5つの手順</h2>
+  <ol>
+    <li><b>明るい場所に移す。</b> コンビニの店内は上からの白色灯が強いので、商品を少し傾けて反射を避けます。フィルムやビニール越しの表示は、斜めから撮ると読めます。</li>
+    <li><b>表示全体を1枚に収める。</b> 項目名と内容が同じ画面に入っていることが大切です。切り取って撮ると、翻訳後に「どの項目の話か」が分からなくなります。</li>
+    <li><b>近づいて、ピントを合わせる。</b> ズームは使わず、スマートフォンを近づけます。小さな文字は画面をタップしてピントを固定してから撮影。</li>
+    <li><b>翻訳先の言語を日本語にする。</b> Photo Read は最後に使った言語を覚えているので、初回だけ設定を確認します。日本語を選べば、認識した韓国語が日本語で表示されます。</li>
+    <li><b>読み取れなかった行を確かめる。</b> つぶれた行、反射した行は結果に出てきません。「全部読めた」と決めつけず、原文と見比べます。</li>
+  </ol>
+
+  <h2>Photo Read でできること</h2>
+  <p>Photo Read は、写真に写った文字を見つけ、選んだ言語に翻訳し、声に出して読む無料の Android アプリです。薬の袋や説明書の小さな文字、請求書や案内文、旅行先のメニューや看板、外国語の書類や商品説明を想定しています。</p>
+  <ul>
+    <li><b>対応する読み取り言語は4つ</b> — 韓国語・英語・中国語・日本語。印刷された文字が対象です。</li>
+    <li><b>翻訳と読み上げ</b> — 認識した文字を選んだ言語に翻訳し、音声で読み上げます。</li>
+    <li><b>日本語で出力できます</b> — 韓国語の表示を日本語にしたい場合、翻訳先に日本語を選べます（日本語は4言語のうちの1つ）。</li>
+    <li><b>端末内で処理</b> — 撮影した写真と認識した文字は端末内で処理され、サーバーには送られません。</li>
+    <li><b>初回だけ通信</b> — その言語を初めて使うときに言語ファイルをダウンロードします。</li>
+    <li><b>苦手なもの</b> — ぼけた写真や手書きの文字は精度が落ちます。端末によっては、読み上げ用の音声データを設定画面からインストールする必要があります。</li>
+    <li><b>広告あり</b> — 読み上げの前に短い広告が入ります（アプリの説明に記載）。</li>
+    <li><b>Android のみ</b> — iOS 版の記載はありません。</li>
+  </ul>
+  <div class="note">
+    <b>アレルギーの判断には使わないでください。</b> 翻訳は意味を伝える補助です。原材料名とアレルギー表示は原文（韓国語）で確認し、必要なら店員か製造元に問い合わせてください。旅行中の体調に関わる判断を、写真の読み取り結果だけで決めないようにしてください。
+  </div>
+
+  <h2>よくある質問</h2>
+  <h3>お弁当やお菓子のパッケージは読めますか？</h3>
+  <p>印刷された文字なら読めます。認識した韓国語を日本語に翻訳して表示・読み上げできます。手書きや反射した表示は精度が落ちます。</p>
+  <h3>アレルギー表示は翻訳を信じて大丈夫ですか？</h3>
+  <p>いいえ。原文と店員の説明で確認してください。アレルギーは読めなかった行に書かれていることもあります。</p>
+  <h3>写真はサーバーに送られますか？</h3>
+  <p>送られません。処理は端末内で行われます。初回の言語ファイルのダウンロードだけ通信が必要です。</p>
+  <h3>iPhone 版はありますか？</h3>
+  <p>Google Play で配信されている Android 用アプリです。iOS 版の記載はありません。</p>
+
+  <h2>関連ページ</h2>
+  <ul>
+    <li><a href="photo-read.html">Photo Read アプリ紹介（English）</a></li>
+    <li><a href="photo-read-labels.html">薬局・コンビニ・化粧品の表示を読む（English）</a></li>
+    <li><a href="photoread-vi.html">Đọc menu và nhãn thuốc ở Hàn Quốc (Tiếng Việt)</a></li>
+    <li><a href="photoread-pharmacy-ar.html">قراءة علبة الدواء في الصيدلية الكورية (العربية)</a></li>
+    <li><a href="uploadready-resume-ja.html">履歴書・証明写真の容量を指定どおりにする（日本語）</a></li>
+    <li><a href="salah-prayer-de.html">Qibla und Gebetszeiten in Deutschland (Deutsch)</a></li>
+  </ul>
+
+  <h2>このページの範囲</h2>
+  <p>アプリに関する記述は、2026年12月15日時点の Google Play の掲載内容にもとづいています。表示項目の意味は韓国の食品表示の慣例を一般的に説明したもので、個々の商品の安全性や成分を保証するものではありません。症状やアレルギーに関わる判断は、必ず原文表示と専門家・販売店の説明で行ってください。</p>
+
+  <div class="note">
+    このページはアプリの紹介です。プライバシーポリシー：<a href="privacy-photo-read.html">Photo Read privacy policy</a>。
+    <br><span class="muted">最終更新：2026年12月15日</span>
+  </div>
+
+</div>
+</body>
+</html>

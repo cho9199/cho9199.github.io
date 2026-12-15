@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photo refusée par un formulaire : 413×531 px, 100–500 Ko, JPG — la méthode sur Android (gratuit)</title>
+  <meta name="description" content="Pixels, Ko et format : trois contraintes différentes qui font refuser une photo. L'ordre de travail en cinq étapes, les correspondances cm/px et une application Android gratuite qui traite tout sur l'appareil, sans inscription.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-fr.html">
+  <link rel="alternate" hreflang="fr" href="https://cho9199.github.io/uploadready-fr.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-passport-en.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/uploadready-es.html">
+  <link rel="alternate" hreflang="pt" href="https://cho9199.github.io/uploadready-pt.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Photo refusée : pixels, Ko et format — l'ordre qui marche">
+  <meta property="og:description" content="Séparer dimensions, poids et format, régler dans le bon ordre, vérifier avant d'envoyer. Application Android gratuite, sur l'appareil.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-fr.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px }
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+</style><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Pourquoi ma photo est-elle refusée alors qu'elle pèse moins de 500 Ko ?","acceptedAnswer":{"@type":"Answer","text":"Parce qu'un formulaire impose souvent trois conditions différentes : des dimensions en pixels (par exemple 413×531), un poids maximal en Ko, et un format de fichier (JPG). Respecter le poids ne garantit pas les dimensions. Il faut d'abord recadrer ou redimensionner en pixels, puis ajuster le poids, puis convertir au format demandé."}},
+{"@type":"Question","name":"Quelle est la différence entre 3,5 × 4,5 cm et 413 × 531 px ?","acceptedAnswer":{"@type":"Answer","text":"Ce sont la même taille exprimée différemment : 3,5 × 4,5 cm à 300 ppp correspond à environ 413 × 531 pixels. Un formulaire qui parle en centimètres attend une photo imprimée à cette résolution ; un formulaire qui parle en pixels attend exactement ces dimensions numériques. Si le formulaire donne un nombre, c'est ce nombre qui compte."}},
+{"@type":"Question","name":"L'application envoie-t-elle mes photos sur un serveur ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les photos sont traitées uniquement sur l'appareil et ne sont pas envoyées à un serveur. Les fichiers d'origine ne sont jamais écrasés : le résultat est enregistré comme un nouveau fichier, et les données de localisation (EXIF) sont supprimées lors de la conversion."}},
+{"@type":"Question","name":"Puis-je traiter plusieurs photos d'un coup ?","acceptedAnswer":{"@type":"Answer","text":"Oui, l'application propose le traitement par lot. La fiche Google Play précise que les lots de plus de 5 photos peuvent être débloqués en regardant une publicité ; l'application est gratuite et contient des publicités."}}
+]}
+</script>
+
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a href="index.html">← Toutes les applications de Bonggi Cho</a>
+    <span>Application : <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer – compresser et redimensionner</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Gratuit · Android · traitement sur l'appareil · sans inscription</span>
+    <h1>Photo refusée par un formulaire en ligne : pixels, Ko et format, trois choses différentes<span class="sub">413 × 531 px, 100–500 Ko, JPG : dans quel ordre les régler sur un téléphone Android</span></h1>
+    <p>« Votre photo est trop lourde. » « Les dimensions ne sont pas conformes. » « Format non accepté. » Ces trois messages ne parlent pas de la même chose, et c'est pourquoi on tourne en rond : on compresse jusqu'à 300 Ko, le poids est bon, et le formulaire refuse quand même parce qu'il attendait 413 × 531 pixels en JPG, pas une photo de 3024 × 4032 pixels enregistrée en PNG. Cette page sépare les trois contraintes, donne l'ordre de travail, et décrit ce que fait l'application gratuite <b>Photo Size Reducer</b> sur Android.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer sur Google Play</a>
+      <a class="btn ghost" href="#ordre">L'ordre en cinq étapes</a>
+    </p>
+    <p class="muted">Gratuit · presets 100 Ko, 200 Ko, 300 Ko, 500 Ko, 1 Mo, 2 Mo · taille en pixels libre · JPG / PNG / WebP · sans Internet</p>
+  </div>
+
+  <h2>Les trois contraintes, et ce qu'elles changent</h2>
+  <table>
+    <thead><tr><th>Ce que demande le formulaire</th><th>Ce que cela contrôle</th><th>Ce qui arrive si on l'ignore</th></tr></thead>
+    <tbody>
+      <tr><td><b>Dimensions</b> — 413 × 531 px, 600 × 600 px…</td><td>La taille de l'image en pixels, donc le cadrage</td><td>Photo acceptée en poids mais refusée : « dimensions incorrectes »</td></tr>
+      <tr><td><b>Poids</b> — 100 Ko, 500 Ko, 1 Mo…</td><td>Le fichier envoyé au serveur</td><td>Refus immédiat, avant même l'examen de l'image</td></tr>
+      <tr><td><b>Format</b> — JPG, PNG, WebP</td><td>L'encodage du fichier</td><td>Refus « format non pris en charge », souvent avec un fichier lourd malgré tout</td></tr>
+    </tbody>
+  </table>
+  <p>Un quatrième point est presque toujours oublié : le <b>nom du fichier</b>. Beaucoup de guichets demandent un nom sans accents ni espaces (par exemple <code>nom_prenom_photo.jpg</code>), et certains systèmes refusent les majuscules ou les parenthèses. Renommer coûte dix secondes et évite un aller-retour.</p>
+
+  <h2>Les tailles courantes, en centimètres et en pixels</h2>
+  <p>La correspondance ci-dessous suppose une impression à 300 ppp, la résolution habituelle pour les photos d'identité. Elle sert à comprendre, pas à décider : <b>si le formulaire donne un nombre, c'est ce nombre qui fait foi.</b></p>
+  <table>
+    <thead><tr><th>Taille demandée</th><th>Équivalent en pixels (300 ppp)</th><th>Usage typique</th></tr></thead>
+    <tbody>
+      <tr><td>2 × 2 po</td><td>600 × 600</td><td>Formulaires nord-américains</td></tr>
+      <tr><td>3 × 4 cm</td><td>354 × 472</td><td>Documents scolaires, badges</td></tr>
+      <tr><td>3,5 × 4,5 cm</td><td>413 × 531</td><td>Passeport, visa, titre de séjour</td></tr>
+      <tr><td>4 × 6 cm</td><td>472 × 709</td><td>Dossiers d'inscription</td></tr>
+      <tr><td>5 × 5 cm</td><td>591 × 591</td><td>Certains visas et cartes professionnelles</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="ordre">L'ordre en cinq étapes</h2>
+  <ol>
+    <li><b>Lire l'exigence en entier.</b> Notez les trois chiffres : dimensions, poids maximal, format. Une capture d'écran de la consigne évite de se tromper en revenant sur le formulaire.</li>
+    <li><b>Recadrer avant de compresser.</b> Un visage qui occupe un tiers de l'image ne sera pas accepté même aux bonnes dimensions. Recadrez au format demandé, puis fixez les pixels exacts.</li>
+    <li><b>Viser le poids, pas le minimum.</b> Un formulaire qui demande « 100–500 Ko » accepte une photo de 180 Ko. Descendre à 20 Ko pour être sûr de soi dégrade inutilement le visage.</li>
+    <li><b>Convertir dans le bon format.</b> Un PNG de photo est presque toujours plus lourd qu'un JPG pour un rendu identique à l'œil. Convertissez en JPG sauf demande explicite de PNG.</li>
+    <li><b>Vérifier avant d'envoyer.</b> Ouvrez le fichier obtenu, vérifiez les dimensions et le poids dans les informations du fichier, et renommez-le comme demandé. Gardez l'original : un recadrage raté se refait depuis l'original, pas depuis le résultat.</li>
+  </ol>
+
+  <h2>Ce que fait Photo Size Reducer</h2>
+  <p>Photo Size Reducer est une application Android gratuite, sans inscription, qui amène une photo à la taille exacte demandée par un formulaire, une boutique ou une application — en Ko ou en pixels — directement sur le téléphone.</p>
+  <ul>
+    <li><b>Presets</b> en un geste : 100 Ko, 200 Ko, 300 Ko, 500 Ko, 1 Mo, 2 Mo — ou n'importe quelle valeur saisie à la main.</li>
+    <li><b>Largeur et hauteur exactes en pixels</b>, par exemple 413 × 531.</li>
+    <li><b>Traitement par lot</b> de plusieurs photos ; la fiche Google Play précise que les lots de plus de 5 photos peuvent être débloqués en regardant une publicité.</li>
+    <li><b>Conversion en JPG, PNG ou WebP.</b></li>
+    <li><b>Poids avant et après</b>, avec le pourcentage économisé.</li>
+    <li><b>Ajustement automatique</b> de la qualité et de la résolution, par étapes, jusqu'à atteindre la cible. Selon l'image, la résolution peut être réduite pour tenir le poids demandé.</li>
+    <li><b>Sur l'appareil uniquement</b> : rien n'est envoyé à un serveur, et la conversion fonctionne sans connexion Internet.</li>
+    <li><b>Les originaux ne sont jamais écrasés</b> : le résultat est enregistré comme un nouveau fichier, et les <b>données de localisation (EXIF) sont supprimées</b> à la conversion.</li>
+    <li><b>Public concerné</b> : photos d'identité à règle stricte, candidatures et concours qui refusent les fichiers trop lourds, vendeurs en ligne, documents à joindre, envoi par mail ou messagerie, et libération d'espace de stockage.</li>
+  </ul>
+  <div class="note">
+    <b>Ce que l'application ne fait pas.</b> Elle ne juge pas si votre photo respecte les règles de fond (fond uni, expression, absence de lunettes, ancienneté). Elle règle les dimensions, le poids et le format ; le reste dépend de l'administration qui reçoit le dossier.
+  </div>
+
+  <h2>Trois pièges fréquents</h2>
+  <ul>
+    <li><b>« Moins de 500 Ko » ne veut pas dire « 413 × 531 ».</b> Ce sont deux conditions distinctes, et un refus peut venir de la seconde alors que la première est remplie.</li>
+    <li><b>Une photo prise avec le téléphone est souvent en 4:3 ou 16:9.</b> Recadrer en 3,5:4,5 coupe les côtés : cadrez le visage au centre avant de recadrer, pas après.</li>
+    <li><b>Les données EXIF peuvent révéler le lieu de prise de vue.</b> L'application les supprime à la conversion ; c'est un point à vérifier si vous envoyez une photo à un inconnu pour une annonce.</li>
+  </ul>
+
+  <h2>Questions fréquentes</h2>
+  <h3>Pourquoi ma photo est refusée alors qu'elle pèse moins de 500 Ko ?</h3>
+  <p>Probablement à cause des dimensions ou du format. Le poids n'est qu'une des trois conditions ; les dimensions en pixels et le format JPG en sont deux autres.</p>
+  <h3>Quelle différence entre 3,5 × 4,5 cm et 413 × 531 px ?</h3>
+  <p>Aucune, à 300 ppp : c'est la même taille exprimée autrement. Si le formulaire donne un nombre, utilisez ce nombre.</p>
+  <h3>Mes photos sont-elles envoyées quelque part ?</h3>
+  <p>Non. Le traitement se fait sur l'appareil, sans envoi à un serveur, et la conversion fonctionne hors connexion.</p>
+  <h3>Puis-je traiter plusieurs photos d'un coup ?</h3>
+  <p>Oui, par lot. La fiche indique que les lots de plus de 5 photos peuvent être débloqués en regardant une publicité.</p>
+
+  <h2>Autres guides</h2>
+  <ul>
+    <li><a href="uploadready-ko.html">한국어 가이드 · 여권·이력서 사진 500KB 맞추기</a></li>
+    <li><a href="uploadready-passport-en.html">Passport &amp; visa photo 413×531 px, 100 KB–500 KB (English)</a></li>
+    <li><a href="uploadready-es.html">Reducir una foto a 413×531 px y 100–500 KB (Español)</a></li>
+    <li><a href="uploadready-pt.html">Reduzir foto para formulário (Português)</a></li>
+    <li><a href="uploadready-id.html">Foto formulir 413×531 px (Bahasa Indonesia)</a></li>
+    <li><a href="uploadready-th.html">ลดขนาดรูปให้ตรงที่แบบฟอร์มกำหนด (ไทย)</a></li>
+    <li><a href="bbocam-fr.html">BboshaCam — photo de plat au restaurant (Français)</a></li>
+  </ul>
+
+  <h2>Où s'arrête cette page</h2>
+  <p>Les fonctions de l'application sont tirées de sa fiche Google Play publiée le 15 décembre 2026. Les correspondances centimètres/pixels supposent 300 ppp et servent d'explication : les exigences de chaque administration changent, et c'est le texte du formulaire qui fait foi. Cette page ne donne aucun conseil juridique sur un dossier précis.</p>
+
+  <div class="note">
+    Cette page présente l'application. Page de l'application : <a href="uploadready.html">Photo Size Reducer</a> · <a href="index.html">liste des applications</a>.
+    <br><span class="muted">Dernière mise à jour : 15 décembre 2026.</span>
+  </div>
+
+</div>
+</body>
+</html>
