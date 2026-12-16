@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kore’de fatura, ilan ve bilgilendirme metnini okumak — fotoğraftan metin ve çeviri (Android)</title>
+  <meta name="description" content="Kore’de fatura, otel bilgilendirmesi, apartman ilanı ve kargo bildirimi gibi küçük puntolu metinleri fotoğraftan okuyup çeviren ücretsiz Android uygulaması: 4 adım, dikkat edilecekler ve sınırlar (Korece, İngilizce, Çince, Japonca).">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-tr.html">
+  <link rel="alternate" hreflang="tr" href="https://cho9199.github.io/photoread-tr.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photo-read-labels.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="ar" href="https://cho9199.github.io/photoread-pharmacy-ar.html">
+  <link rel="alternate" hreflang="x-default" href="https://cho9199.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kore’de fatura ve ilan metnini okumak">
+  <meta property="og:description" content="Fotoğraftan metin tanıma ve çeviri: 4 adım, fotoğraf ipuçları ve uygulamanın sınırları">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-tr.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.9; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:26px; line-height:1.5; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.55}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Uygulama hangi dilleri destekliyor?","acceptedAnswer":{"@type":"Answer","text":"Dört dil: Korece, İngilizce, Çince ve Japonca. Metin herhangi bir dildeki bir fotoğraftan okunabilir, ancak çeviri ve sesli okuma bu dört dilde yapılır. Türkçe çıktı yoktur; bu nedenle Korece bir metni 'Korece → İngilizce' yolundan okumak gerekir."}},
+{"@type":"Question","name":"Fotoğraflar sunucuya gönderiliyor mu?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Fotoğraf ve tanınan metin yalnızca cihazda işlenir, sunucuya gönderilmez. Bir dili ilk kez kullandığınızda o dilin dosyasını indirmek için internet gerekir; sonrasında çevrimdışı çalışır."}},
+{"@type":"Question","name":"Hangi metinlerde işe yarar?","acceptedAnswer":{"@type":"Answer","text":"Faturalar, otel bilgilendirmeleri, apartman ve site ilanları, kargo bildirimleri, sözleşme ekleri, resmi uyarılar ve küçük puntolu ilaç prospektüsleri. El yazısı ve bulanık fotoğraflarda doğruluk düşer."}},
+{"@type":"Question","name":"Reklam var mı ve ücretli mi?","acceptedAnswer":{"@type":"Answer","text":"Uygulama ücretsizdir ve reklam içerir; metin okunmadan önce kısa bir reklam gösterilir. Hesap gerekmez, kayıt yoktur."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tüm uygulamalar (Bonggi Cho)</a>
+    <span>App: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Ücretsiz · Android · cihazda işleme · reklam içerir</span>
+    <h1>Kore’de fatura, ilan ve bilgilendirme metnini okumak<span class="sub">Küçük punto, tablo içi tarih ve tutarlar — fotoğraftan okuma ve çeviri, 4 adımda</span></h1>
+    <p>Kore’de günlük hayatta karşınıza çıkan metinler kısa ama kritiktir: son ödeme tarihi, ek ücret, teslim saati, kargo şubesinin adresi. Bu bilgiler genellikle küçük puntoyla, tablo içinde ve kalın harflerle karışık yazılır. Bir kelimeyi kaçırmak faturayı geciktirmek anlamına gelebilir. Bu sayfa hangi belgede neyi arayacağınızı, dört adımda okumayı ve uygulamanın sınırlarını açıkça anlatır.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play</a>
+    </p>
+  </div>
+
+
+  <h2>Kore'de okunması en zor metinler</h2>
+  <p>Kore'de günlük hayatta karşınıza çıkan metinlerin çoğu kısa ama kritiktir: son ödeme tarihi, ek ücret, teslim saati, oturum iptali, kargo şubesinin adresi. Bu bilgiler genellikle küçük puntoyla, tablonun içinde ve kalın harflerle karışık olarak yazılır. Bir kelimeyi kaçırmak, faturayı geciktirmek veya bir uyarıyı gözden kaçırmak anlamına gelebilir.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Belge</th><th>Aradığınız bilgi</th><th>Nerede durur</th></tr></thead>
+    <tbody>
+      <tr><td>Fatura (고지서)</td><td>Tutar, son ödeme tarihi, gecikme faizi</td><td>Üst blok ve alt sağ köşe</td></tr>
+      <tr><td>Otel bilgilendirmesi</td><td>Check-in saati, kahvaltı, iptal koşulu</td><td>Küçük puntolu dipnot</td></tr>
+      <tr><td>Apartman / site ilanı</td><td>Toplantı tarihi, su kesintisi, tadilat</td><td>Asansör ve giriş panosu, tablo içi</td></tr>
+      <tr><td>Kargo bildirimi</td><td>Şube adresi, teslim aralığı, takip no</td><td>Ortadaki kutu</td></tr>
+      <tr><td>İlaç prospektüsü</td><td>Doz, kullanım sıklığı, uyarılar</td><td>Arka yüz, iki sütun</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Dört adımda okuma</h2>
+  <ol>
+    <li><b>Dili seçin.</b> Okumak istediğiniz çıktı dilini seçin; Türkçe çıktı olmadığı için İngilizce'yi seçmeniz gerekir.</li>
+    <li><b>Metni fotoğraflayın.</b> Telefonu kağıda paralel tutun, gölgeyi kendiniz yapmayın, fotoğrafı çekerken metnin tamamını çerçeveye alın.</li>
+    <li><b>Çeviriyi kontrol edin.</b> Uygulama metni tanır ve seçtiğiniz dile çevirir; ekrandaki çeviriyi okuyup [Tamam]'a dokunun.</li>
+    <li><b>Sesli dinleyin.</b> Kısa bir reklamdan sonra metin sesli okunur — özellikle rakamlarda ve tarihlerde kulakla kontrol etmek hata payını azaltır.</li>
+  </ol>
+
+  <h3>Fotoğrafı daha okunur yapan üç ayrıntı</h3>
+  <ul>
+    <li><b>Düz tutun.</b> Eğik çekimde satırlar eğilir, tanıma satırları karıştırır.</li>
+    <li><b>Yakın ama tam.</b> Tek bir sütunu çerçeveye almak, tüm sayfayı uzaktan çekmekten daha iyi sonuç verir.</li>
+    <li><b>Işığı arkadan almayın.</b> Kağıdın üzerine düşen gölge, en sık yapılan hatadır.</li>
+  </ul>
+
+  <h2>Uygulamanın sınırları — açıkça</h2>
+  <ul>
+    <li><b>Diller:</b> Korece, İngilizce, Çince, Japonca (basılı metin). <b>Türkçe çıktı yok.</b></li>
+    <li><b>İşleme cihazda:</b> fotoğraf ve tanınan metin sunucuya gönderilmez; ilk kullanımda dil dosyası indirilir.</li>
+    <li><b>Doğruluk:</b> bulanık fotoğraf ve el yazısında düşer; resmi bir belgede karar vermeden önce ilgili kuruma danışın.</li>
+    <li><b>Ses:</b> bazı cihazlarda o dilin ses verisini ayarlardan yüklemeniz gerekebilir.</li>
+    <li><b>Reklam:</b> uygulama ücretsizdir, okumadan önce kısa bir reklam gösterilir.</li>
+    <li><b>Platform:</b> yalnızca Android.</li>
+  </ul>
+  <div class="warn">
+    <b>Önemli:</b> Çeviri bir yardımcıdır, resmi çeviri değildir. Ödeme, oturum süresi, sözleşme veya sağlıkla ilgili bir karar verecekseniz metni ilgili kuruma, eczacıya veya danışmanınıza doğrulatın.
+  </div>
+
+
+  <h2>Sık sorulanlar</h2>
+  <h3>Uygulama hangi dilleri destekliyor?</h3>
+  <p>Dört dil: Korece, İngilizce, Çince ve Japonca. Metin herhangi bir dildeki bir fotoğraftan okunabilir, ancak çeviri ve sesli okuma bu dört dilde yapılır. Türkçe çıktı yoktur; bu nedenle Korece bir metni 'Korece → İngilizce' yolundan okumak gerekir.</p>
+  <h3>Fotoğraflar sunucuya gönderiliyor mu?</h3>
+  <p>Hayır. Fotoğraf ve tanınan metin yalnızca cihazda işlenir, sunucuya gönderilmez. Bir dili ilk kez kullandığınızda o dilin dosyasını indirmek için internet gerekir; sonrasında çevrimdışı çalışır.</p>
+  <h3>Hangi metinlerde işe yarar?</h3>
+  <p>Faturalar, otel bilgilendirmeleri, apartman ve site ilanları, kargo bildirimleri, sözleşme ekleri, resmi uyarılar ve küçük puntolu ilaç prospektüsleri. El yazısı ve bulanık fotoğraflarda doğruluk düşer.</p>
+  <h3>Reklam var mı ve ücretli mi?</h3>
+  <p>Uygulama ücretsizdir ve reklam içerir; metin okunmadan önce kısa bir reklam gösterilir. Hesap gerekmez, kayıt yoktur.</p>
+
+  <p class="muted">Çeviri bir yardımcıdır, resmi çeviri değildir. Ödeme, oturum veya sağlıkla ilgili kararlarda metni ilgili kuruma doğrulatın.</p>
+
+  <p class="muted"><a href="index.html">← Tüm uygulamalar (Bonggi Cho)</a></p>
+</div>
+</body>
+</html>

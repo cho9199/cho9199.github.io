@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фото не проходит по размеру: пиксели, килобайты и порядок действий (413×531 px, 100–500 КБ)</title>
+  <meta name="description" content="Фото отклоняют из-за пикселей, веса или формата? Таблица размеров (3,5×4,5 см = 413×531 px, 3×4 см = 354×472 px), лимиты 100–500 КБ и порядок действий в бесплатном Android-приложении, которое обрабатывает фото на телефоне.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ru.html">
+  <link rel="alternate" hreflang="ru" href="https://cho9199.github.io/uploadready-ru.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-passport-en.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/uploadready-resume-ja.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/uploadready-th.html">
+  <link rel="alternate" hreflang="id" href="https://cho9199.github.io/uploadready-id.html">
+  <link rel="alternate" hreflang="fr" href="https://cho9199.github.io/uploadready-fr.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/uploadready-es.html">
+  <link rel="alternate" hreflang="x-default" href="https://cho9199.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Фото не проходит по размеру: пиксели и килобайты">
+  <meta property="og:description" content="Таблица размеров в пикселях и как уложить фото в 100–500 КБ на телефоне">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ru.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.9; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:26px; line-height:1.5; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.55}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Почему фото отклоняют, если файл меньше 500 КБ?","acceptedAnswer":{"@type":"Answer","text":"Потому что форма проверяет два параметра одновременно: количество пикселей (ширина × высота) и вес файла. Фото, сжатое до 400 КБ, но всё ещё шириной 4000 px, будет отклонено. Сначала задайте пиксели, затем сжимайте до нужного веса — в этом порядке."}},
+{"@type":"Question","name":"3,5 × 4,5 см — это сколько пикселей?","acceptedAnswer":{"@type":"Answer","text":"При 300 dpi это 413 × 531 px. 3 × 4 см — 354 × 472 px, 4 × 6 см — 472 × 709 px, 5 × 5 см — 591 × 591 px, 2 × 2 дюйма — 600 × 600 px. Если в форме указаны конкретные числа, ориентируйтесь на них, а не на таблицу: разные системы округляют по-разному."}},
+{"@type":"Question","name":"Загружаются ли фотографии на сервер?","acceptedAnswer":{"@type":"Answer","text":"Нет. Фото обрабатывается только на телефоне, ничего не отправляется на сервер, аккаунт не нужен, и приложение работает без интернета. Исходные файлы не перезаписываются — результат сохраняется отдельным файлом."}},
+{"@type":"Question","name":"Удаляются ли геоданные (EXIF)?","acceptedAnswer":{"@type":"Answer","text":"Да, при конвертации приложение удаляет EXIF, включая координаты съёмки. Для форм, работодателей и незнакомых получателей это плюс."}},
+{"@type":"Question","name":"Есть ли ограничение на количество фото за раз?","acceptedAnswer":{"@type":"Answer","text":"Пакетная обработка есть. Пакеты больше 5 фотографий открываются за просмотр рекламы — так указано в описании приложения. Приложение бесплатное и содержит рекламу."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Все приложения (Bonggi Cho)</a>
+    <span>App: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Бесплатно · Android · без регистрации · обработка на телефоне</span>
+    <h1>Фото не проходит по размеру<span class="sub">Пиксели и килобайты — это разные вещи. Таблица размеров и порядок действий на телефоне</span></h1>
+    <p>«Красивое фото» и «фото, которое примет система» — разные вещи. Формы визы, приёма на работу, университета и интернет-магазина проверяют два параметра сразу: количество пикселей и вес файла в килобайтах. Многие сжимают файл до 300 КБ и всё равно получают отказ, потому что фото остаётся шириной 4000 px. Здесь — что именно проверяет форма, таблица размеров и порядок настройки, при котором получаются и пиксели, и вес.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play</a>
+    </p>
+  </div>
+
+
+  <h2>Что именно проверяет форма</h2>
+  <ul>
+    <li><b>Пиксели.</b> «3,5 × 4,5 см при 300 dpi» — это 413 × 531 px. Плюс-минус десять пикселей в некоторых системах уже отказ.</li>
+    <li><b>Вес файла.</b> «не более 500 КБ» или «не более 200 КБ» — самое частое требование. Снимок с современного телефона весит 2–6 МБ, поэтому его нужно уменьшать заранее.</li>
+    <li><b>Формат.</b> Часть форм принимает только JPG, не принимает PNG или WebP, а некоторые не принимают прозрачность.</li>
+    <li><b>Не только размер.</b> Лицо, свет, фон и пропорции тоже проверяются — это приложение исправить не может, такое фото нужно переснять.</li>
+  </ul>
+  <p>Самая частая ошибка — <b>порядок действий</b>. Если сначала сжать до 200 КБ, а потом обрезать до 413 × 531 px, картинка либо снова потяжелеет, либо станет мыльной. Правильно наоборот: сначала точные пиксели, потом сжатие до нужного веса за один проход, когда качество понижается шаг за шагом до достижения цели.</p>
+
+  <h2>Таблица размеров в пикселях</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Размер в форме</th><th class="num">Пиксели при 300 dpi</th><th>Где встречается</th></tr></thead>
+    <tbody>
+      <tr><td>2,5 × 3 см</td><td class="num">295 × 354 px</td><td>Мелкое фото на пропуск, анкеты</td></tr>
+      <tr><td>3 × 4 см</td><td class="num">354 × 472 px</td><td>Резюме, заявления о приёме на работу</td></tr>
+      <tr><td>3,5 × 4,5 см</td><td class="num">413 × 531 px</td><td>Паспорт, визы, вид на жительство (ARC)</td></tr>
+      <tr><td>4 × 6 см</td><td class="num">472 × 709 px</td><td>Отдельные государственные бланки</td></tr>
+      <tr><td>5 × 5 см</td><td class="num">591 × 591 px</td><td>Квадратные фото для виз</td></tr>
+      <tr><td>2 × 2 дюйма (5,08 см)</td><td class="num">600 × 600 px</td><td>Формы США и другие бланки в дюймах</td></tr>
+      <tr><td>Аватар, фото товара</td><td class="num">от 600 × 600 px</td><td>Маркетплейсы, профили</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">Расчёт по 300 dpi: 1 см = 118,1 px. Если форма даёт свои числа в пикселях — они важнее таблицы.</p>
+  <div class="note">
+    <b>Пиксели и килобайты — разные вещи.</b> 413 × 531 px — это количество точек в изображении, а 100–500 КБ — вес файла. Одно и то же изображение может весить 80 КБ или 900 КБ в зависимости от качества сохранения. Поэтому нужны оба параметра.
+  </div>
+
+  <h2>Значения веса, которые встречаются чаще всего</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="num">Лимит</th><th>Куда обычно просят</th></tr></thead>
+    <tbody>
+      <tr><td class="num">100 KB</td><td>Госуслуги, старые формы, загрузка документов</td></tr>
+      <tr><td class="num">200 KB</td><td>Визовые анкеты, заявления на работу и учёбу</td></tr>
+      <tr><td class="num">300 KB</td><td>Университетские и экзаменационные формы</td></tr>
+      <tr><td class="num">500 KB</td><td>Фото на визу и вид на жительство в Корее, паспортные фото</td></tr>
+      <tr><td class="num">1 MB / 2 MB</td><td>Маркетплейсы, почта, мессенджеры</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Порядок действий на телефоне</h2>
+  <ol>
+    <li><b>Узнайте требования формы.</b> Выпишите два числа: пиксели и максимальный вес. Если указан только вес, начните с пикселей из таблицы.</li>
+    <li><b>Задайте ширину и высоту.</b> В приложении можно ввести точные значения, например 413 × 531, — фото обрежется до этого размера.</li>
+    <li><b>Выберите вес.</b> Кнопки 100 КБ, 200 КБ, 300 КБ, 500 КБ, 1 МБ и 2 МБ, либо введите своё значение.</li>
+    <li><b>Сравните до/после.</b> Приложение показывает вес до и после и процент экономии. Если вес всё ещё выше лимита, уменьшите пиксели, а не только качество.</li>
+    <li><b>Сохраните как новый файл.</b> Оригинал остаётся на месте. Формат можно выбрать: JPG, PNG или WebP.</li>
+  </ol>
+
+  <h2>Приватность и работа без интернета</h2>
+  <ul>
+    <li>Фото обрабатывается <b>только на устройстве</b>, загрузки на сервер нет.</li>
+    <li><b>Исходные файлы не перезаписываются</b> — результаты сохраняются отдельными файлами.</li>
+    <li>При конвертации <b>удаляются данные EXIF</b>, включая координаты съёмки.</li>
+    <li>Нет регистрации, работает <b>без подключения к сети</b>.</li>
+    <li>Приложение <b>бесплатное, с рекламой</b>; пакеты больше 5 фото открываются за просмотр рекламы. В зависимости от снимка разрешение может снижаться, чтобы достичь нужного веса.</li>
+    <li>Приложение для <b>Android</b>; версии для iOS нет.</li>
+  </ul>
+  <div class="warn">
+    <b>Для корейских форм.</b> Виза, ARC и многие заявления в Корее просят фото 3,5 × 4,5 см, то есть 413 × 531 px, и вес в пределах 100–500 КБ. Точные числа всегда указаны в самой форме — они важнее любой таблицы. И помните: приложение меняет только размер, но не делает фон белым и не поправляет осанку.
+  </div>
+
+
+  <h2>Частые вопросы</h2>
+  <h3>Почему фото отклоняют, если файл меньше 500 КБ?</h3>
+  <p>Потому что форма проверяет два параметра одновременно: количество пикселей (ширина × высота) и вес файла. Фото, сжатое до 400 КБ, но всё ещё шириной 4000 px, будет отклонено. Сначала задайте пиксели, затем сжимайте до нужного веса — в этом порядке.</p>
+  <h3>3,5 × 4,5 см — это сколько пикселей?</h3>
+  <p>При 300 dpi это 413 × 531 px. 3 × 4 см — 354 × 472 px, 4 × 6 см — 472 × 709 px, 5 × 5 см — 591 × 591 px, 2 × 2 дюйма — 600 × 600 px. Если в форме указаны конкретные числа, ориентируйтесь на них, а не на таблицу: разные системы округляют по-разному.</p>
+  <h3>Загружаются ли фотографии на сервер?</h3>
+  <p>Нет. Фото обрабатывается только на телефоне, ничего не отправляется на сервер, аккаунт не нужен, и приложение работает без интернета. Исходные файлы не перезаписываются — результат сохраняется отдельным файлом.</p>
+  <h3>Удаляются ли геоданные (EXIF)?</h3>
+  <p>Да, при конвертации приложение удаляет EXIF, включая координаты съёмки. Для форм, работодателей и незнакомых получателей это плюс.</p>
+  <h3>Есть ли ограничение на количество фото за раз?</h3>
+  <p>Пакетная обработка есть. Пакеты больше 5 фотографий открываются за просмотр рекламы — так указано в описании приложения. Приложение бесплатное и содержит рекламу.</p>
+
+  <p class="muted">Размеры в пикселях рассчитаны по 300 dpi (1 см = 118,1 px). Если форма даёт свои числа — они важнее таблицы.</p>
+
+  <p class="muted"><a href="index.html">← Все приложения (Bonggi Cho)</a></p>
+</div>
+</body>
+</html>
