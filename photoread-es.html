@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Letreros de metro, autobús y aeropuerto en Corea: leerlos con la cámara (Android, sin enviar fotos a un servidor)</title>
+  <meta name="description" content="Salida, andén, transbordo, primer y último tren, puerta de embarque: el vocabulario coreano que aparece en cada trayecto, cuatro pasos con la cámara y los límites reales de la app (coreano, inglés, chino y japonés; sin salida en español).">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-es.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/photoread-es.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photo-read-labels.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="pt" href="https://cho9199.github.io/photoread-pt.html">
+  <link rel="alternate" hreflang="tr" href="https://cho9199.github.io/photoread-tr.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="x-default" href="https://cho9199.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Letreros de metro y aeropuerto en Corea, leídos con la cámara">
+  <meta property="og:description" content="Vocabulario de estación, cuatro pasos y los límites de la app">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-es.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.9; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:26px; line-height:1.5; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.55}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Traduce al español?","acceptedAnswer":{"@type":"Answer","text":"No. Los idiomas de salida son cuatro: coreano, inglés, chino y japonés. Para leer un letrero coreano, la ruta práctica es coreano → inglés. El texto se reconoce en el idioma que aparezca en la foto, pero la traducción y la lectura en voz alta quedan en esas cuatro lenguas."}},
+{"@type":"Question","name":"¿Sirve para el metro y el aeropuerto?","acceptedAnswer":{"@type":"Answer","text":"Sirve para letreros impresos: nombre de la estación, número de salida, sentido de la línea, avisos de transbordo, puerta de embarque. No lee pantallas en movimiento ni paneles LED, y con letra muy pequeña, sombra o foto movida la precisión baja."}},
+{"@type":"Question","name":"¿Se envían las fotos a un servidor?","acceptedAnswer":{"@type":"Answer","text":"No. La foto y el texto reconocido se procesan en el teléfono. La primera vez que usas un idioma necesitas internet para descargar el archivo de ese idioma; después el reconocimiento y la traducción funcionan sin conexión."}},
+{"@type":"Question","name":"¿Es gratis? ¿Hay que registrarse?","acceptedAnswer":{"@type":"Answer","text":"Es gratis y no hay cuenta ni registro. Contiene anuncios: un anuncio corto aparece antes de la lectura en voz alta. Solo está para Android."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Todas las aplicaciones (Bonggi Cho)</a>
+    <span>App: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Gratis · Android · procesado en el teléfono · con anuncios</span>
+    <h1>Letreros de metro, autobús y aeropuerto en Corea<span class="sub">El vocabulario que aparece en cada trayecto y cuatro pasos con la cámara</span></h1>
+    <p>En Corea el problema no es el idioma del cartel, sino la prisa: el tren llega en dos minutos y el letrero tiene cuatro palabras que no reconoces. Esta página reúne el vocabulario que se repite en cada trayecto, el orden en que conviene fotografiar y lo que la app no hace — incluido el hecho de que no traduce al español.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play</a>
+    </p>
+  </div>
+
+
+  <h2>Cuatro letreros que aparecen en cada viaje</h2>
+  <p>En Corea el problema no es el idioma del cartel, sino la prisa: el tren llega en dos minutos y el letrero tiene cuatro palabras que no reconoces. Hay cuatro tipos de letrero que se repiten en casi todos los trayectos, y con ellos se resuelve la mayor parte del viaje.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tipo</th><th>Qué buscar</th><th>Dónde está</th></tr></thead>
+    <tbody>
+      <tr><td>Salida del metro</td><td>Número de salida y nombre de la calle</td><td>Cartel sobre la boca de metro y en el vestíbulo</td></tr>
+      <tr><td>Andén y sentido</td><td>Estación final y «punto de embarque»</td><td>Borde del andén y cabecera del tren</td></tr>
+      <tr><td>Transbordo</td><td>Línea y color, «transfer»</td><td>Mapa de la línea dentro del vagón</td></tr>
+      <tr><td>Aeropuerto</td><td>Llegadas, salidas, puerta, equipajes</td><td>Pantallas y carteles del pasillo</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Vocabulario que conviene reconocer de un vistazo</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Coreano</th><th>Español</th><th>Dónde aparece</th></tr></thead>
+    <tbody>
+      <tr><td>출구</td><td>salida</td><td>Metro, edificios, aparcamientos</td></tr>
+      <tr><td>승강장 · 타는 곳</td><td>andén · punto de embarque</td><td>Borde del andén</td></tr>
+      <tr><td>환승</td><td>transbordo</td><td>Mapas y carteles de línea</td></tr>
+      <tr><td>급행 · 완행</td><td>exprés · ordinario</td><td>Cabecera del tren y horarios</td></tr>
+      <tr><td>첫차 · 막차</td><td>primer tren · último tren</td><td>Horarios del andén</td></tr>
+      <tr><td>종점</td><td>terminal</td><td>Mapa de la línea</td></tr>
+      <tr><td>매표소</td><td>taquilla</td><td>Vestíbulo de la estación</td></tr>
+      <tr><td>정류장</td><td>parada</td><td>Parada de autobús</td></tr>
+      <tr><td>입국장 · 출국장</td><td>llegadas · salidas</td><td>Aeropuerto</td></tr>
+      <tr><td>탑승구</td><td>puerta de embarque</td><td>Tarjeta de embarque y pantallas</td></tr>
+      <tr><td>수하물 찾는 곳</td><td>recogida de equipajes</td><td>Aeropuerto, tras el control</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">La columna coreana es la que hay que reconocer en el cartel; la española es la que se necesita para decidir a dónde ir. Traducir el cartel completo rara vez hace falta: basta con una palabra.</p>
+
+  <h2>Cuatro pasos con la cámara</h2>
+  <ol>
+    <li><b>Elige el idioma de salida.</b> Como no hay español, elige inglés: es la ruta que el propio reconocimiento admite con el coreano.</li>
+    <li><b>Fotografía un bloque, no el cartel entero.</b> Un cartel con seis líneas pequeñas se lee mal; cuatro líneas grandes, bien.</li>
+    <li><b>Revisa la traducción y toca [OK].</b> Las cifras (salida 7, andén 3) merecen una segunda mirada en el cartel original.</li>
+    <li><b>Escucha.</b> Después de un anuncio corto, el texto se lee en voz alta — útil cuando llevas maleta y no puedes mirar la pantalla.</li>
+  </ol>
+
+  <h2>Trucos que ahorran tiempo en la estación</h2>
+  <ul>
+    <li><b>Fotografía el mapa de la línea, no la salida.</b> El mapa se lee una vez y sirve para todo el trayecto.</li>
+    <li><b>Busca el número, no la palabra.</b> Si ya sabes que la salida es la 7, no necesitas traducir el cartel completo.</li>
+    <li><b>Evita el reflejo.</b> Los carteles bajo luces de techo devuelven brillo: cambia el ángulo, no el zoom.</li>
+    <li><b>Guarda la foto.</b> La misma imagen sirve para volver por la noche si el cartel está apagado.</li>
+  </ul>
+
+  <h2>Límites, dichos sin rodeos</h2>
+  <ul>
+    <li><b>Cuatro idiomas:</b> coreano, inglés, chino y japonés, texto impreso. <b>No hay salida en español.</b></li>
+    <li><b>En el teléfono:</b> la foto y el texto reconocido se procesan en el dispositivo y no se envían a un servidor.</li>
+    <li><b>Primera vez:</b> hace falta internet para descargar el archivo del idioma elegido.</li>
+    <li><b>Precisión:</b> baja con fotos borrosas, con sombra y con escritura a mano.</li>
+    <li><b>Voz:</b> en algunos teléfonos hay que instalar los datos de voz del idioma en los ajustes.</li>
+    <li><b>Anuncios:</b> la app es gratuita y muestra un anuncio corto antes de la lectura.</li>
+    <li><b>Solo Android.</b></li>
+  </ul>
+  <div class="warn">
+    <b>Ojo:</b> la traducción es una ayuda, no una traducción oficial. Para horarios de último tren, cambios de andén o requisitos de entrada, confirma en el panel oficial o en la app de transporte del operador.
+  </div>
+
+
+  <h2>Preguntas frecuentes</h2>
+  <h3>¿Traduce al español?</h3>
+  <p>No. Los idiomas de salida son cuatro: coreano, inglés, chino y japonés. Para leer un letrero coreano, la ruta práctica es coreano → inglés. El texto se reconoce en el idioma que aparezca en la foto, pero la traducción y la lectura en voz alta quedan en esas cuatro lenguas.</p>
+  <h3>¿Sirve para el metro y el aeropuerto?</h3>
+  <p>Sirve para letreros impresos: nombre de la estación, número de salida, sentido de la línea, avisos de transbordo, puerta de embarque. No lee pantallas en movimiento ni paneles LED, y con letra muy pequeña, sombra o foto movida la precisión baja.</p>
+  <h3>¿Se envían las fotos a un servidor?</h3>
+  <p>No. La foto y el texto reconocido se procesan en el teléfono. La primera vez que usas un idioma necesitas internet para descargar el archivo de ese idioma; después el reconocimiento y la traducción funcionan sin conexión.</p>
+  <h3>¿Es gratis? ¿Hay que registrarse?</h3>
+  <p>Es gratis y no hay cuenta ni registro. Contiene anuncios: un anuncio corto aparece antes de la lectura en voz alta. Solo está para Android.</p>
+
+  <p class="muted">La traducción es una ayuda, no una traducción oficial. La app procesa las fotos en el dispositivo y contiene anuncios; solo está para Android.</p>
+
+  <p class="muted"><a href="index.html">← Todas las aplicaciones (Bonggi Cho)</a></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplikacja o przywódcach państw: co jest w danych, czego w nich nie ma i gdzie to sprawdzić (Android)</title>
+  <meta name="description" content="Niezależny informator o przywódcach: stanowisko i dokładne lata urzędowania, podsumowanie dokonań, chronologia zmian władzy, dane offline po pierwszym uruchomieniu i cztery oficjalne źródła — plus jasno powiedziane ograniczenia.">
+  <link rel="canonical" href="https://cho9199.github.io/presidents-pl.html">
+  <link rel="alternate" hreflang="pl" href="https://cho9199.github.io/presidents-pl.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/presidents-en.html">
+  <link rel="alternate" hreflang="uk" href="https://cho9199.github.io/presidents-uk.html">
+  <link rel="alternate" hreflang="ru" href="https://cho9199.github.io/presidents-ru.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/presidents-es.html">
+  <link rel="alternate" hreflang="it" href="https://cho9199.github.io/presidents-it.html">
+  <link rel="alternate" hreflang="x-default" href="https://cho9199.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Co jest w danych o przywódcach państw">
+  <meta property="og:description" content="Zakres danych, dokładne lata kadencji, offline i cztery źródła oficjalne">
+  <meta property="og:url" content="https://cho9199.github.io/presidents-pl.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.9; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:26px; line-height:1.5; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.55}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Czy to oficjalne źródło informacji o władzach?","acceptedAnswer":{"@type":"Answer","text":"Nie. To niezależny informator: nie jest powiązany z żadnym rządem ani agendą rządową, nie jest usługą rządową i nie wypowiada się w imieniu rządu. Streszcza publiczne, oficjalne zapisy i samo wskazuje cztery źródła do weryfikacji: listę państw członkowskich ONZ, stronę Białego Domu, stronę prezydenta Republiki Korei oraz stronę biura premiera Wielkiej Brytanii."}},
+{"@type":"Question","name":"Co dokładnie zawiera wpis o danym przywódcy?","acceptedAnswer":{"@type":"Answer","text":"Trzy rzeczy: stanowisko, dokładne lata urzędowania (np. „47. prezydent · 2025 – obecnie”) oraz krótkie podsumowanie dokonań — ustawy i reformy, kryzysy, z którymi przyszło się zmierzyć, i zmiany, które przetrwały kadencję. Nie ma tam ogólnych sformułowań w rodzaju „rządził w ostatnich latach”."}},
+{"@type":"Question","name":"Czy dane mogą się zestarzeć?","acceptedAnswer":{"@type":"Answer","text":"Tak i warto o tym wiedzieć. Po pierwszym uruchomieniu zestaw jest zapisany na telefonie i aplikacja działa offline, więc zmiana władzy po pobraniu nie pojawi się od razu. Przy świeżych zmianach sprawdź źródło oficjalne. Błąd można zgłosić na adres kontaktowy ze strony sklepu — opisowo wpisy są korygowane po zgłoszeniu."}},
+{"@type":"Question","name":"Czy aplikacja zbiera dane i czy są reklamy?","acceptedAnswer":{"@type":"Answer","text":"Nie ma konta, logowania ani analityki; aplikacja nie zbiera danych osobowych, a to, co otwierasz, zostaje na urządzeniu. U dołu jest jeden baner — bez subskrypcji, bez paywalla i bez reklam pełnoekranowych między stronami."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Wszystkie aplikacje (Bonggi Cho)</a>
+    <span>App: <a href="https://play.google.com/store/apps/details?id=com.cho.presidents">World Presidents</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Bezpłatnie · Android · bez konta · działa offline</span>
+    <h1>Co jest w danych o przywódcach — i czego w nich nie ma<span class="sub">Zakres, dokładne lata kadencji i cztery źródła do weryfikacji</span></h1>
+    <p>Referencyjna aplikacja ma sens tylko wtedy, gdy wiadomo, czym dokładnie jest. World Presidents to niezależny informator: streszcza publiczne, oficjalne zapisy — stanowisko, dokładne lata urzędowania i krótkie podsumowanie dokonań — i sam wskazuje cztery źródła, w których trzeba to potwierdzić. Ta strona uczciwie rozdziela jedno od drugiego.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.presidents">Google Play</a>
+    </p>
+  </div>
+
+
+  <h2>Co jest w danych, a czego w nich nie ma</h2>
+  <p>Referencyjna aplikacja o przywódcach państw ma sens tylko wtedy, gdy wiadomo, czym dokładnie jest. World Presidents to niezależny informator: nie jest usługą rządową, nie jest z żadnym rządem powiązany i nie mówi w jego imieniu. Zwięźle streszcza publiczne, oficjalne zapisy — i to jest jego zakres, nie więcej.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Jest</th><th>Nie ma</th></tr></thead>
+    <tbody>
+      <tr><td>Stanowisko i dokładne lata urzędowania</td><td>Oficjalnego statusu dokumentu państwowego</td></tr>
+      <tr><td>Krótkie podsumowanie dokonań danej kadencji</td><td>Ocen politycznych i komentarza redakcyjnego</td></tr>
+      <tr><td>Chronologia: kto po kim i jak często zmieniała się władza</td><td>Gwarancji, że zmiana z ostatnich dni jest już uwzględniona</td></tr>
+      <tr><td>Wyszukiwanie po kraju, nazwisku i roku</td><td>Dostępu do pełnych tekstów ustaw czy traktatów</td></tr>
+      <tr><td>Cztery linki do źródeł oficjalnych</td><td>Konta, logowania i analityki zachowań</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Jak czytać wpis bez pomyłki</h2>
+  <p>Najczęstszy błąd nie dotyczy nazwiska, tylko stanowiska. W wielu krajach głowa państwa i szef rządu to dwie różne osoby, a w innych krajem kieruje monarcha — aplikacja wymienia przywódców „tak, jak są zapisani w jej danych”: prezydentów, premierów, monarchów i inne głowy państwa. Dlatego czytaj wpis od stanowiska, nie od nazwiska, i sprawdź, czy opisany urząd to ten, o który pytasz.</p>
+  <p>Drugi błąd to czytanie lat „na skróty”. Wpis podaje dokładny okres, na przykład „2025 – obecnie”, a nie „ostatnie lata”. Przy pytaniach o konkretny rok („kto był u władzy, gdy podpisano umowę?”) właśnie ten szczegół decyduje o poprawnej odpowiedzi.</p>
+
+  <h2>Offline: wygoda i jej cena</h2>
+  <p>Pierwsze uruchomienie pobiera zestaw danych i zapisuje go na telefonie — potem aplikacja otwiera się natychmiast i działa bez połączenia. To przydaje się w podróży i w klasie bez Wi-Fi. Cena jest jednak realna: kopia nie odświeża się sama, więc przy bardzo świeżych zmianach władzy kolejność jest taka: aplikacja podpowiada, kto i kiedy — źródło oficjalne potwierdza, czy to nadal aktualne.</p>
+
+  <h2>Cztery źródła, które warto mieć pod ręką</h2>
+  <ul>
+    <li><a href="https://www.un.org/en/about-us/member-states">Państwa członkowskie ONZ</a> — pełna lista państw.</li>
+    <li><a href="https://www.whitehouse.gov/">Biały Dom</a> — Stany Zjednoczone.</li>
+    <li><a href="https://www.president.go.kr/">Prezydent Republiki Korei</a>.</li>
+    <li><a href="https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street">Biuro premiera, 10 Downing Street</a> — Wielka Brytania.</li>
+  </ul>
+  <p>Dla najnowszych i najbardziej wiążących informacji aplikacja odsyła wprost do tych źródeł. To nie jest formalność: przy pytaniach egzaminacyjnych, w materiałach do publikacji i przy sporach o szczegóły liczy się tekst urzędowy, nie streszczenie.</p>
+
+  <h2>Do czego to wystarcza</h2>
+  <ul>
+    <li><b>Podróż:</b> kto wita cię na banknocie i jak nazywa się urząd, zanim ktoś o to zapyta.</li>
+    <li><b>Szkoła i nauka:</b> chronologia pokazuje częstotliwość zmian władzy lepiej niż lista nazwisk.</li>
+    <li><b>Quizy i gry:</b> pytania o rok i kadencję rozwiązuje się w kilka sekund.</li>
+    <li><b>Tekst i prezentacja:</b> najpierw ustal fakt, potem potwierdź go w źródle oficjalnym.</li>
+  </ul>
+  <p>Zgłoszenia błędów: aplikacja opisuje, że wpisy są korygowane po zgłoszeniu czytelnika na adres kontaktowy podany na stronie sklepu. Jeśli widzisz nieaktualne nazwisko — to jest właściwy kanał, nie komentarz pod postem.</p>
+  <div class="note">
+    <b>Krótko:</b> niezależny informator, nie urzędowy rejestr. Pomaga szybko znaleźć odpowiedź i wskazuje, gdzie ją potwierdzić.
+  </div>
+
+
+  <h2>Częste pytania</h2>
+  <h3>Czy to oficjalne źródło informacji o władzach?</h3>
+  <p>Nie. To niezależny informator: nie jest powiązany z żadnym rządem ani agendą rządową, nie jest usługą rządową i nie wypowiada się w imieniu rządu. Streszcza publiczne, oficjalne zapisy i samo wskazuje cztery źródła do weryfikacji: listę państw członkowskich ONZ, stronę Białego Domu, stronę prezydenta Republiki Korei oraz stronę biura premiera Wielkiej Brytanii.</p>
+  <h3>Co dokładnie zawiera wpis o danym przywódcy?</h3>
+  <p>Trzy rzeczy: stanowisko, dokładne lata urzędowania (np. „47. prezydent · 2025 – obecnie”) oraz krótkie podsumowanie dokonań — ustawy i reformy, kryzysy, z którymi przyszło się zmierzyć, i zmiany, które przetrwały kadencję. Nie ma tam ogólnych sformułowań w rodzaju „rządził w ostatnich latach”.</p>
+  <h3>Czy dane mogą się zestarzeć?</h3>
+  <p>Tak i warto o tym wiedzieć. Po pierwszym uruchomieniu zestaw jest zapisany na telefonie i aplikacja działa offline, więc zmiana władzy po pobraniu nie pojawi się od razu. Przy świeżych zmianach sprawdź źródło oficjalne. Błąd można zgłosić na adres kontaktowy ze strony sklepu — opisowo wpisy są korygowane po zgłoszeniu.</p>
+  <h3>Czy aplikacja zbiera dane i czy są reklamy?</h3>
+  <p>Nie ma konta, logowania ani analityki; aplikacja nie zbiera danych osobowych, a to, co otwierasz, zostaje na urządzeniu. U dołu jest jeden baner — bez subskrypcji, bez paywalla i bez reklam pełnoekranowych między stronami.</p>
+
+  <p class="muted">Niezależny informator, nie urzędowy rejestr. Przy świeżych zmianach władzy sprawdź źródło oficjalne podane w aplikacji.</p>
+
+  <p class="muted"><a href="index.html">← Wszystkie aplikacje (Bonggi Cho)</a></p>
+</div>
+</body>
+</html>
