@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chụp ảnh du lịch có cả người và cảnh: ánh sáng, khoảng cách, khung hình (ứng dụng camera miễn phí Android)</title>
+  <meta name="description" content="Ảnh du lịch bầu trời trắng xóa, mặt người tối? Bốn nguyên nhân thật, năm bước theo đúng thứ tự, cách xử lý khi buộc phải chụp ngược sáng và vì sao bộ lọc phải là bước cuối — ứng dụng camera miễn phí trên Android.">
+  <link rel="canonical" href="https://cho9199.github.io/bbocam-vi.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/bbocam-vi.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/bbocam-selfie-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/bbocam-ko.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/bbocam-th.html">
+  <link rel="alternate" hreflang="fr" href="https://cho9199.github.io/bbocam-fr.html">
+  <link rel="alternate" hreflang="x-default" href="https://cho9199.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Chụp ảnh du lịch có cả người và cảnh">
+  <meta property="og:description" content="Vì sao mặt người tối và bầu trời trắng, năm bước sửa, và chỗ đúng của bộ lọc">
+  <meta property="og:url" content="https://cho9199.github.io/bbocam-vi.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.9; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:26px; line-height:1.5; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.55}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Vì sao ảnh du lịch chụp người mà bầu trời lại trắng xóa?","acceptedAnswer":{"@type":"Answer","text":"Vì máy ảnh đo sáng vào vùng sáng nhất trong khung hình, thường là bầu trời hoặc mặt nước. Khi đó bầu trời đúng sáng thì mặt người tối, còn mặt người đúng sáng thì bầu trời cháy trắng. Cách xử lý không phải chỉnh máy mà là đổi hướng đứng: xoay người để nắng hoặc ánh sáng chính chiếu vào một bên mặt, chứ không chiếu từ sau lưng."}},
+{"@type":"Question","name":"Nên chụp ảnh có người và cảnh vào lúc nào?","acceptedAnswer":{"@type":"Answer","text":"Khoảng một giờ sau khi mặt trời mọc và một giờ trước khi lặn, ánh sáng thấp và mềm nên mặt người không bị bóng đổ. Giữa trưa nắng gắt, bóng đổ dưới mắt và mũi rất mạnh; nếu buộc phải chụp, hãy tìm bóng râm của tòa nhà và để người đứng ở rìa bóng râm, nơi ánh sáng vẫn còn."}},
+{"@type":"Question","name":"Bộ lọc có cứu được ảnh bị tối không?","acceptedAnswer":{"@type":"Answer","text":"Không. Bộ lọc đổi tông màu và không khí của ảnh, nhưng không tạo thêm ánh sáng. Khi làm sáng một vùng tối, nhiễu hạt cũng sáng lên theo. Thứ tự đúng là ánh sáng, khoảng cách, khung hình, rồi mới đến bộ lọc."}},
+{"@type":"Question","name":"Ứng dụng có chỉnh được khuôn mặt không?","acceptedAnswer":{"@type":"Answer","text":"Không. Ứng dụng có bộ lọc ảnh miễn phí và chỉnh nhẹ sau khi chụp, nhưng không có tính năng chỉnh hình khuôn mặt, chỉnh cấu trúc hay tỉ lệ khuôn mặt. Tính năng dùng được có thể khác nhau tùy phiên bản, và ứng dụng chỉ có trên Android."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng (Bonggi Cho)</a>
+    <span>App: <a href="https://play.google.com/store/apps/details?id=io.cho.bbocam">BboshaCam</a></span>
+  </div>
+
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · không cần tài khoản</span>
+    <h1>Chụp ảnh du lịch có cả người và cảnh<span class="sub">Vì sao mặt người tối, bầu trời trắng — và năm bước sửa đúng thứ tự</span></h1>
+    <p>Ai cũng từng có một tấm ảnh như thế: phía sau là cảnh đẹp, phía trước là người, và khi xem lại thì bầu trời trắng xóa còn mặt người thì tối. Lỗi không nằm ở điện thoại mà ở chỗ đứng và thứ tự làm. Trang này nói rõ bốn nguyên nhân thật, năm bước theo đúng thứ tự, và vì sao bộ lọc phải là bước cuối.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.bbocam">Google Play</a>
+    </p>
+  </div>
+
+
+  <h2>Vì sao ảnh du lịch có người thường hỏng ở đúng một chỗ</h2>
+  <p>Ai cũng từng có một tấm ảnh như thế: phía sau là cảnh đẹp, phía trước là người, và khi xem lại thì bầu trời trắng xóa còn mặt người thì tối. Lỗi không nằm ở điện thoại mà ở chỗ đứng. Máy ảnh lấy độ sáng theo vùng sáng nhất trong khung hình; nếu vùng đó là bầu trời, mặt người sẽ bị bỏ lại phía sau về ánh sáng.</p>
+  <ul>
+    <li><b>Ngược sáng.</b> Mặt trời hoặc cửa sổ ở sau lưng người. Đây là nguyên nhân số một.</li>
+    <li><b>Đo sáng vào bầu trời.</b> Trời chiếm nửa khung hình thì máy ưu tiên trời, không ưu tiên người.</li>
+    <li><b>Người đứng quá xa.</b> Ở khoảng cách vài mét, đèn flash không tới và chi tiết trên mặt mất dần.</li>
+    <li><b>Rung tay.</b> Một phần nhỏ chuyển động lúc bấm cũng đủ làm ảnh mờ, nhất là trong bóng râm.</li>
+  </ul>
+
+  <h2>Năm bước theo đúng thứ tự</h2>
+  <ol>
+    <li><b>Chọn giờ.</b> Một giờ sau khi mặt trời mọc, một giờ trước khi lặn. Ánh sáng thấp, mềm, ít bóng đổ.</li>
+    <li><b>Xoay người 45 độ.</b> Để nguồn sáng chiếu vào một bên mặt thay vì từ sau lưng. Mặt có sáng và tối, ảnh có chiều sâu.</li>
+    <li><b>Đứng gần hơn, đừng zoom.</b> Bước lại gần rồi mới chụp; zoom số làm ảnh vỡ hạt.</li>
+    <li><b>Đặt người lệch khung.</b> Đặt người ở một phần ba khung hình và để cảnh thở phía còn lại — ảnh du lịch đẹp hơn khi cảnh không bị người che kín.</li>
+    <li><b>Chụp liên tiếp rồi chọn.</b> Trong ánh sáng yếu, một tấm gần như không bao giờ đủ; ba đến năm tấm thì có tấm dùng được.</li>
+  </ol>
+
+  <h3>Khi buộc phải chụp ngược sáng</h3>
+  <p>Nếu cảnh đẹp chỉ có ở hướng đó, hãy tìm một mặt phản chiếu: tường trắng, mặt nước, sàn đá sáng. Ánh sáng hắt lại từ những bề mặt này đủ để cứu khuôn mặt. Nếu không có, hãy chụp cảnh trước rồi chụp người ở hướng ngược lại, và ghép lại bằng cảm giác của chuyến đi chứ không bằng phần mềm.</p>
+
+  <h2>Bộ lọc: bước cuối, không phải bước đầu</h2>
+  <p>Bộ lọc đổi không khí và tông màu. Nó không thêm ánh sáng. Nếu ảnh đã tối mà tăng sáng bằng bộ lọc, nhiễu hạt sẽ nổi lên cùng và màu da sẽ lệch. Trình tự đúng là <b>ánh sáng → khoảng cách → khung hình → bộ lọc</b>.</p>
+  <p>Với ảnh chụp cùng bạn bè hoặc người thân, bộ lọc hình con vật (chó, mèo) làm ảnh vui hơn mà không cần tạo dáng nhiều — hợp để gửi trong trò chuyện hoặc đăng tin hơn là để làm ảnh đại diện nghiêm túc.</p>
+
+  <h2>Ứng dụng này làm được gì</h2>
+  <ul>
+    <li><b>Miễn phí</b> — mở lên là chụp, không phải chỉnh cài đặt phức tạp.</li>
+    <li><b>Bộ lọc ảnh miễn phí</b> và chỉnh nhẹ sau khi chụp.</li>
+    <li><b>Bộ lọc con vật</b> (chó, mèo) cho ảnh tự chụp và ảnh cùng bạn bè.</li>
+    <li><b>Ảnh du lịch và phong cảnh</b> — biển, trời, và những khoảnh khắc của chuyến đi.</li>
+    <li><b>Không cần tài khoản</b> — không đăng ký, không đăng nhập. Theo thông tin trên trang cửa hàng, ứng dụng không thu thập và không chia sẻ dữ liệu cá nhân.</li>
+    <li><b>Chỉ Android</b>; chưa có bản iOS, và tính năng dùng được có thể khác nhau tùy phiên bản.</li>
+  </ul>
+  <div class="note">
+    <b>Nói rõ:</b> đây là ứng dụng camera có bộ lọc và chỉnh nhẹ sau khi chụp. <b>Không có tính năng chỉnh hình khuôn mặt, chỉnh cấu trúc hay tỉ lệ khuôn mặt.</b> Ảnh có khuôn mặt đẹp hơn phải đến từ ánh sáng và góc chụp.
+  </div>
+
+
+  <h2>Câu hỏi thường gặp</h2>
+  <h3>Vì sao ảnh du lịch chụp người mà bầu trời lại trắng xóa?</h3>
+  <p>Vì máy ảnh đo sáng vào vùng sáng nhất trong khung hình, thường là bầu trời hoặc mặt nước. Khi đó bầu trời đúng sáng thì mặt người tối, còn mặt người đúng sáng thì bầu trời cháy trắng. Cách xử lý không phải chỉnh máy mà là đổi hướng đứng: xoay người để nắng hoặc ánh sáng chính chiếu vào một bên mặt, chứ không chiếu từ sau lưng.</p>
+  <h3>Nên chụp ảnh có người và cảnh vào lúc nào?</h3>
+  <p>Khoảng một giờ sau khi mặt trời mọc và một giờ trước khi lặn, ánh sáng thấp và mềm nên mặt người không bị bóng đổ. Giữa trưa nắng gắt, bóng đổ dưới mắt và mũi rất mạnh; nếu buộc phải chụp, hãy tìm bóng râm của tòa nhà và để người đứng ở rìa bóng râm, nơi ánh sáng vẫn còn.</p>
+  <h3>Bộ lọc có cứu được ảnh bị tối không?</h3>
+  <p>Không. Bộ lọc đổi tông màu và không khí của ảnh, nhưng không tạo thêm ánh sáng. Khi làm sáng một vùng tối, nhiễu hạt cũng sáng lên theo. Thứ tự đúng là ánh sáng, khoảng cách, khung hình, rồi mới đến bộ lọc.</p>
+  <h3>Ứng dụng có chỉnh được khuôn mặt không?</h3>
+  <p>Không. Ứng dụng có bộ lọc ảnh miễn phí và chỉnh nhẹ sau khi chụp, nhưng không có tính năng chỉnh hình khuôn mặt, chỉnh cấu trúc hay tỉ lệ khuôn mặt. Tính năng dùng được có thể khác nhau tùy phiên bản, và ứng dụng chỉ có trên Android.</p>
+
+  <p class="muted">Ứng dụng có bộ lọc ảnh miễn phí và chỉnh nhẹ sau khi chụp, nhưng không có tính năng chỉnh hình khuôn mặt; tính năng dùng được có thể khác nhau tùy phiên bản.</p>
+
+  <p class="muted"><a href="index.html">← Tất cả ứng dụng (Bonggi Cho)</a></p>
+</div>
+</body>
+</html>
