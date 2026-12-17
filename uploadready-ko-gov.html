@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사진 용량 100~500KB·413×531 맞추기 — 연말 서류·공공기관·비자 (Android)</title>
+  <meta name="description" content="연말 서류와 공공기관·비자 접수에 필요한 사진 규격 표(3.5×4.5cm=413×531px 등)와 픽셀 먼저·KB 나중 순서 5단계. EXIF 위치 제거와 원본 보존까지.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-gov.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-gov.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-passport-en.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/uploadready-resume-ja.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/uploadready-visa-vi.html">
+  <link rel="alternate" hreflang="id" href="https://cho9199.github.io/uploadready-id.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="연말 서류·공공기관 사진 100~500KB 맞추기">
+  <meta property="og:description" content="3.5×4.5cm=413×531px. 픽셀 먼저, KB 나중. 접수 화면 숫자를 우선하고 EXIF 위치 정보는 제거.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-gov.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "413×531 픽셀, 100~500KB는 어떤 기준인가요", "acceptedAnswer": {"@type": "Answer", "text": "3.5×4.5cm를 300dpi로 환산한 값입니다. 여권·비자·외국인등록 사진에서 흔히 요구되지만 기관마다 다르므로 접수 화면 문구가 우선입니다."}}, {"@type": "Question", "name": "픽셀과 KB 중 먼저 맞출 것은", "acceptedAnswer": {"@type": "Answer", "text": "픽셀을 먼저 맞추고 KB를 나중에 맞춥니다. 용량을 먼저 줄이면 해상도가 깎여 되돌릴 수 없습니다."}}, {"@type": "Question", "name": "공공기관에 올릴 사진의 위치 정보가 남나요", "acceptedAnswer": {"@type": "Answer", "text": "변환할 때 EXIF가 제거되어 위치 정보가 남지 않습니다. 처리는 기기 안에서만 이루어집니다."}}, {"@type": "Question", "name": "여러 장을 한 번에 변환할 수 있나요", "acceptedAnswer": {"@type": "Answer", "text": "가능합니다. 5장을 넘는 일괄 변환은 광고 1회 시청으로 열립니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">사진 용량 · 서류 · 연말</span>
+    <h1>연말 서류·공공기관·비자 사진 100~500KB<span class="sub">픽셀 먼저, KB 나중 — 안드로이드에서 순서대로 맞추기</span></h1>
+    <p>12월 말부터 1월 초는 서류가 몰리는 시기입니다. 각종 신청과 증빙, 여권·비자 갱신, 채용 지원까지 겹치는데 접수 화면은 늘 같은 말로 막습니다. <b>&ldquo;500KB 이하&rdquo;, &ldquo;413×531&rdquo;</b>. 사진관에 다시 가면 하루가 사라지고, 폰에서 대충 줄이면 접수 화면이 조용히 거부합니다. 이 글은 <b>제출처가 적어 둔 숫자를 폰에서 정확히 맞추는 순서</b>입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 보기</a>
+      <a class="btn ghost" href="#table">규격 표 보기</a>
+    </p>
+    <p class="muted">기기 안에서 처리 · 서버 업로드 없음 · 원본 덮어쓰지 않음 · 계정 없음</p>
+  </div>
+
+  <h2 id="rule">제일 먼저 할 일: 제출처 숫자 확인</h2>
+  <p>아래 표는 <b>흔히 보이는 값</b>이지 법이나 규정이 아닙니다. 접수 사이트·기관마다 숫자가 다르므로, <b>제출 화면에 적힌 숫자가 항상 1순위</b>입니다. 표는 그 숫자가 센티미터로만 적혀 있거나, 픽셀로 환산해야 할 때 쓰세요.</p>
+  <div class="warn">
+    <b>표를 쓰는 순서:</b> ① 제출 화면의 문구를 그대로 읽는다(예: &ldquo;3.5×4.5cm, 500KB 이하, JPG&rdquo;) ② 픽셀로 환산한다(아래 표) ③ 그 숫자대로 맞춘다. 표보다 사이트 문구가 우선입니다.
+  </div>
+
+  <h2 id="table">규격 → 픽셀 → KB</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>용도</th><th class="num">인쇄 규격</th><th class="num">픽셀 (300dpi)</th><th class="num">자주 보이는 상한</th></tr></thead>
+    <tbody>
+      <tr><td>여권·비자·외국인등록</td><td class="num">3.5 × 4.5 cm</td><td class="num">413 × 531</td><td class="num">100–500 KB</td></tr>
+      <tr><td>증명사진(이력서·원서)</td><td class="num">3.0 × 4.0 cm</td><td class="num">354 × 472</td><td class="num">200 KB 이하</td></tr>
+      <tr><td>공공기관·전자민원 첨부(촬영·스캔)</td><td class="num">—</td><td class="num">긴 변 1000–1600</td><td class="num">500 KB – 2 MB</td></tr>
+      <tr><td>서류 여러 장 일괄 첨부</td><td class="num">—</td><td class="num">원본 유지</td><td class="num">장당 200–500 KB</td></tr>
+      <tr><td>사진 1장 메일·메신저</td><td class="num">—</td><td class="num">1600 × 1200</td><td class="num">300 KB 이하</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">환산 기준은 인쇄 표준 300dpi(1cm = 118.1px)입니다. 접수처가 72dpi나 600dpi를 쓰면 픽셀이 달라지므로, 픽셀이 함께 적혀 있으면 픽셀을 따르세요.</p>
+
+  <h2 id="step">순서 5단계 — 픽셀 먼저, KB 나중</h2>
+  <ol>
+    <li><b>픽셀을 먼저 넣습니다.</b> 가로 413, 세로 531처럼 직접 지정합니다. 용량을 먼저 줄이면 해상도가 이미 깎여서, 나중에 픽셀을 키워도 되살아나지 않습니다.</li>
+    <li><b>그다음 KB 상한을 넣습니다.</b> 100·200·300·500KB·1MB·2MB 프리셋에서 고르거나 숫자를 직접 입력합니다. 앱은 품질과 해상도를 단계적으로 조정해 목표에 맞춥니다.</li>
+    <li><b>형식을 고릅니다.</b> 서류는 대부분 <b>JPG</b>가 안전합니다. 투명 배경이 필요하면 PNG, 가장 작은 파일이 필요하면 WebP지만, 접수 시스템이 WebP를 안 받는 경우가 있으니 사이트 문구를 먼저 보세요.</li>
+    <li><b>전후 용량을 확인합니다.</b> 앱이 원본 용량, 결과 용량, 절감률을 같이 보여줍니다. 목표에 못 미치면 숫자를 다시 넣으면 됩니다.</li>
+    <li><b>새 파일로 저장합니다.</b> 결과는 새 파일로 저장되고 <b>원본은 덮어쓰지 않습니다.</b> 그래서 다른 제출처에 다른 숫자로 다시 만들 수 있습니다.</li>
+  </ol>
+
+  <h2 id="bigger">줄였는데 용량이 그대로거나 더 커지는 이유</h2>
+  <ul>
+    <li><b>원본이 이미 작은 경우</b> — 다시 인코딩하는 과정에서 오히려 커질 수 있습니다. 원본 용량을 먼저 보고, 원본이 목표보다 작으면 그대로 쓰는 편이 낫습니다.</li>
+    <li><b>형식 변환</b> — PNG를 JPG로 바꾸면 작아지지만, 반대로 JPG를 PNG로 바꾸면 커집니다.</li>
+    <li><b>해상도 유지</b> — 픽셀을 그대로 두고 용량만 낮추면 품질을 깎는 방식이라 한계가 있습니다. 목표가 아주 작으면 해상도도 함께 내려갑니다.</li>
+  </ul>
+
+  <h2 id="privacy">공공기관에 올릴 사진이라면: 프라이버시</h2>
+  <ul>
+    <li><b>기기 안에서만 처리</b> — 사진이 서버로 업로드되지 않습니다.</li>
+    <li><b>원본 덮어쓰지 않음</b> — 결과는 새 파일. 증빙 원본을 잃지 않습니다.</li>
+    <li><b>위치 정보(EXIF) 제거</b> — 변환할 때 EXIF가 지워집니다. 집에서 찍은 사진을 공공 접수에 올릴 때 위치가 함께 가지 않는 것은 실질적인 차이입니다.</li>
+    <li><b>계정·가입 없음</b>, 변환은 인터넷 없이도 됩니다.</li>
+    <li><b>Play 데이터 보안</b>: &ldquo;수집 없음·공유 없음&rdquo;(앱에는 광고가 있습니다).</li>
+  </ul>
+
+  <h2 id="limit">미리 알아둘 제한</h2>
+  <ul>
+    <li><b>5장 초과 일괄 변환은 광고 1회</b>로 열립니다. 스토어에 적힌 그대로입니다.</li>
+    <li><b>아주 작은 용량은 해상도가 내려갑니다.</b> 20KB 같은 값은 인쇄용으로 쓰기 어렵습니다.</li>
+    <li><b>흐린 사진은 복구되지 않습니다.</b> 이 앱은 크기·형식을 바꾸는 도구이고, 얼굴 보정 도구가 아닙니다.</li>
+    <li><b>화면 언어</b>가 원하는 언어로 나오지 않으면 영어로 진행하세요. 버튼 구성(픽셀·KB·형식·일괄)은 같습니다.</li>
+  </ul>
+
+  <h2 id="check">연말 제출 전 5분 점검</h2>
+  <ol>
+    <li>제출 화면의 숫자(규격·용량·형식)를 캡처해 둡니다.</li>
+    <li>증명사진은 <b>최근 촬영분</b>인지, 배경이 규정에 맞는지 확인합니다.</li>
+    <li>서류 여러 장이면 파일 이름을 <code>01_신분증.jpg</code>처럼 순서대로 바꿔 둡니다.</li>
+    <li>변환 후 <b>실제로 열어</b> 글자가 읽히는지 확인합니다. 용량만 맞고 흐리면 반려됩니다.</li>
+    <li>원본은 지우지 않습니다. 접수 후에도 남겨 두세요.</li>
+  </ol>
+
+  <h2 id="also">같은 개발자의 다른 앱</h2>
+  <ul>
+    <li><a href="uploadready-ko.html">사진 용량 줄이기: 여권·운전면허·이력서 500KB</a></li>
+    <li><a href="bbocam-christmas-ko.html">뽀샤캠: 크리스마스·연말 야경 인물 사진</a></li>
+    <li><a href="photo-read.html">사진 번역(Photo Read)</a> — 서류·안내문 사진으로 읽기</li>
+    <li><a href="presidents-en.html">세계 대통령</a></li>
+  </ul>
+
+  <h2 id="faq">자주 묻는 질문</h2>
+  <h3>413×531과 100~500KB는 어디서 나온 숫자인가요</h3>
+  <p>3.5×4.5cm를 300dpi로 환산한 픽셀값입니다. 여권·비자·외국인등록 사진에서 흔히 요구되는 값이지만, 기관마다 다르므로 접수 화면의 문구가 우선입니다.</p>
+  <h3>픽셀과 KB 중 무엇을 먼저 맞춰야 하나요</h3>
+  <p>픽셀을 먼저 맞추고 KB를 나중에 맞춥니다. 용량을 먼저 줄이면 해상도가 깎여 되돌릴 수 없습니다.</p>
+  <h3>사진이 서버로 올라가나요</h3>
+  <p>아니요. 모든 처리는 기기 안에서 이루어지고, 결과는 새 파일로 저장되며 원본은 덮어쓰지 않습니다.</p>
+  <h3>여러 장을 한 번에 바꿀 수 있나요</h3>
+  <p>가능합니다. 다만 5장을 넘는 일괄 변환은 광고 1회 시청으로 열립니다.</p>
+
+  <div class="note">
+    이 페이지는 사진 용량 줄이기(Photo Size Reducer) 소개입니다 · 앱 사양은 Google Play 스토어 페이지(2026년 11월 26일 갱신) 기준이며, 각 기관의 접수 규정은 해당 기관 안내를 따르세요 <br><span class="muted">2026년 12월 17일</span>
+  </div>
+</div>
+</body>
+</html>

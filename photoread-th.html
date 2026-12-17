@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อ่านใบเสร็จ ป้ายลดราคา และแบบฟอร์มขอคืนภาษีในเกาหลีด้วยกล้อง (Android ฟรี)</title>
+  <meta name="description" content="ถ่ายรูปใบเสร็จ ป้าย 교환/환불 และแบบฟอร์มขอคืนภาษีในเกาหลีให้แอปอ่านและแปลเป็นอังกฤษ พร้อมตารางคำศัพท์เกาหลี-ไทย 16 คำ และขั้นตอนถ่ายให้อ่านออก">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-th.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/photoread-th.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="id" href="https://cho9199.github.io/photoread-id.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read-labels.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="อ่านใบเสร็จและป้ายคืนภาษีในเกาหลีด้วยกล้อง">
+  <meta property="og:description" content="ตารางคำศัพท์เกาหลี-ไทยสำหรับใบเสร็จ ป้ายเปลี่ยน/คืน และเคาน์เตอร์ขอคืนภาษี พร้อมวิธีถ่ายให้ OCR อ่านออก">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-th.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "อ่านใบเสร็จภาษาเกาหลีด้วยแอปได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ได้ ถ่ายรูปแล้วแอปอ่านข้อความและแปลเป็นภาษาที่เลือก แต่ตัวเลขที่พิมพ์ติดกันอาจอ่านผิด ควรตรวจยอดเงินด้วยตา"}}, {"@type": "Question", "name": "แอปแปลเป็นภาษาไทยได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ยังไม่ได้ แอปรองรับ 4 ภาษา คือเกาหลี อังกฤษ จีน และญี่ปุ่น ผู้ใช้ไทยควรเลือกภาษาอังกฤษแล้วเทียบคำศัพท์"}}, {"@type": "Question", "name": "ต้องใช้อินเทอร์เน็ตไหม", "acceptedAnswer": {"@type": "Answer", "text": "ครั้งแรกที่ใช้แต่ละภาษาต้องดาวน์โหลดไฟล์ภาษา หลังจากนั้นการรู้จำและแปลทำในเครื่อง"}}, {"@type": "Question", "name": "รูปถูกส่งไปเซิร์ฟเวอร์ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ รูปและข้อความประมวลผลในเครื่อง และแอปไม่เก็บหรือแชร์ข้อมูลตามข้อมูลความปลอดภัยของ Play"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← แอปทั้งหมด</a>
+    <span>แอป Android โดย Bonggi Cho</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">ใบเสร็จ · ป้ายราคา · คืนภาษี</span>
+    <h1>อ่านใบเสร็จ ป้ายลดราคา และแบบฟอร์มขอคืนภาษีในเกาหลี ด้วยกล้องมือถือ<span class="sub">ฤดูช้อปปิ้งปลายปี · 4 ภาษา · ประมวลผลในเครื่อง</span></h1>
+    <p>ธันวาคมที่โซลคือฤดูลดราคาปลายปี งานคริสต์มาส และคิวที่เคาน์เตอร์ขอคืนภาษี ทุกอย่างเป็นภาษาเกาหลี: ใบเสร็จ ป้าย &ldquo;교환/환불&rdquo; (เปลี่ยน/คืน) แบบฟอร์มขอคืนภาษี และป้ายราคาที่บอกเฉพาะส่วนลดกับเงื่อนไขตัวเล็ก ๆ แอป Photo Read ให้คุณถ่ายรูปแล้วอ่านข้อความในภาพ แปลเป็นภาษาที่เลือก และอ่านออกเสียงให้ฟัง เหมาะกับตอนยืนอยู่หน้าเคาน์เตอร์ที่พนักงานพูดอังกฤษไม่ได้</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">ดูบน Google Play</a>
+      <a class="btn ghost" href="#vocab">ตารางคำศัพท์</a>
+    </p>
+    <p class="muted">ประมวลผลในเครื่อง · ไม่ส่งรูปไปเซิร์ฟเวอร์ · ไม่ต้องสมัครบัญชี</p>
+  </div>
+
+  <h2 id="why">ทำไมใบเสร็จในเกาหลีถึงอ่านยาก</h2>
+  <ul>
+    <li><b>ตัวเลขสำคัญอยู่คนละที่กับคำ</b> — ยอดรวม (합계) อยู่ท้ายใบ แต่ส่วนลด (할인) และภาษี (부가세) อยู่กลางใบ และบางร้านพิมพ์ส่วนลดเป็น &ldquo;-&rdquo; นำหน้าตัวเลข</li>
+    <li><b>คำย่อแบบร้านค้า</b> — 예: &ldquo;현금영수증&rdquo; (ใบเสร็จเงินสดเพื่อสิทธิ์ลดหย่อนภาษี) ถูกถามที่แคชเชียร์ก่อนจ่ายเงิน ถ้าไม่รู้จะตอบอะไร คิวจะหยุด</li>
+    <li><b>ป้ายในร้านเป็นภาษากฎ</b> — &ldquo;교환 불가&rdquo; (เปลี่ยนไม่ได้), &ldquo;당일만 환불&rdquo; (คืนเงินเฉพาะวันนี้) อ่านผิดคือเสียเงิน</li>
+    <li><b>เคาน์เตอร์ขอคืนภาษี</b> — ต้องแสดงหนังสือเดินทางและใบเสร็จที่ยังไม่ได้แกะสินค้า แบบฟอร์มเป็นภาษาเกาหลีหรืออังกฤษ</li>
+  </ul>
+
+  <h2 id="how">ถ่ายอย่างไรให้แอปอ่านออก</h2>
+  <ol>
+    <li><b>ถ่ายเฉพาะส่วนที่ต้องการ</b> — ไม่ต้องถ่ายทั้งแผ่น ถ้าต้องการยอดรวม ให้ถ่ายครึ่งล่างของใบเสร็จให้เต็มกรอบ</li>
+    <li><b>ตั้งฉากกับกระดาษ</b> — ใบเสร็จเป็นกระดาษเงา ถ้าเอียง ตัวอักษรด้านหนึ่งจะจมเงา</li>
+    <li><b>ปิดแฟลช</b> — แฟลชสะท้อนกระดาษเงาเป็นวงขาวทับตัวเลข ใช้แสงจากเพดานร้านแทน</li>
+    <li><b>ถ้าเป็นจอคีออส</b> — ถ่ายให้เต็มกรอบจอ หลบเงาสะท้อนของตัวเอง และรอให้หน้าจอนิ่งก่อนกด</li>
+    <li><b>ตรวจตัวเลขด้วยตาเสมอ</b> — ข้อความอ่านออกดี แต่ตัวเลขที่พิมพ์ติดกันหรือตัวอักษร &ldquo;0&rdquo; กับ &ldquo;O&rdquo; อาจสลับกัน ถ้าเป็นยอดเงิน ให้เทียบกับใบเสร็จจริงอีกครั้ง</li>
+  </ol>
+
+  <h2 id="vocab">ตารางคำศัพท์: เกาหลี → ไทย</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>เกาหลี</th><th>ไทย</th><th>เจอที่ไหน</th></tr></thead>
+    <tbody>
+      <tr><td>영수증</td><td>ใบเสร็จ</td><td>หัวใบเสร็จ</td></tr>
+      <tr><td>합계 / 총액</td><td>ยอดรวม</td><td>ท้ายใบเสร็จ</td></tr>
+      <tr><td>부가세 (VAT)</td><td>ภาษีมูลค่าเพิ่ม</td><td>ท้ายใบเสร็จ</td></tr>
+      <tr><td>할인</td><td>ส่วนลด</td><td>กลางใบ / ป้ายราคา</td></tr>
+      <tr><td>면세</td><td>ปลอดภาษี</td><td>ป้ายหน้าร้าน</td></tr>
+      <tr><td>택스리펀드</td><td>ขอคืนภาษี</td><td>เคาน์เตอร์ / ป้าย Tax Free</td></tr>
+      <tr><td>교환</td><td>เปลี่ยนสินค้า</td><td>ป้ายในร้าน</td></tr>
+      <tr><td>환불</td><td>คืนเงิน</td><td>ป้ายในร้าน</td></tr>
+      <tr><td>반품</td><td>ส่งคืนสินค้า</td><td>เงื่อนไขท้ายใบเสร็จ</td></tr>
+      <tr><td>포장</td><td>ห่อ / แพ็ก</td><td>ตอนจ่ายเงิน</td></tr>
+      <tr><td>현금영수증</td><td>ใบเสร็จเงินสดเพื่อสิทธิ์ลดหย่อนภาษี</td><td>คำถามที่แคชเชียร์</td></tr>
+      <tr><td>승인 / 취소</td><td>อนุมัติ / ยกเลิก</td><td>สลิปบัตร</td></tr>
+      <tr><td>여권</td><td>หนังสือเดินทาง</td><td>เคาน์เตอร์ขอคืนภาษี</td></tr>
+      <tr><td>서명</td><td>ลายเซ็น</td><td>แบบฟอร์ม</td></tr>
+      <tr><td>영업시간</td><td>เวลาทำการ</td><td>ป้ายหน้าร้าน</td></tr>
+      <tr><td>품절</td><td>สินค้าหมด</td><td>ชั้นวาง</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="step">ขั้นตอน 5 ขั้นตอนที่หน้าร้าน</h2>
+  <ol>
+    <li><b>เลือกภาษาเป้าหมายเป็นอังกฤษ</b> — เปิดแอปแล้วเลือกภาษาที่จะให้อ่าน (เหตุผลอยู่ในหัวข้อถัดไป)</li>
+    <li><b>ถ่ายรูปป้ายหรือใบเสร็จ</b> — แอปจะรู้จำข้อความในรูปโดยอัตโนมัติ</li>
+    <li><b>ตรวจข้อความที่อ่านได้</b> — ถ้าคำสำคัญหาย ให้ถ่ายใหม่ให้ชิดขึ้น อย่าเพิ่งแปลทั้งที่ข้อความขาด</li>
+    <li><b>กดอ่านออกเสียง</b> — ใช้ฟังตอนพนักงานพูดเร็ว หรือตอนมือไม่ว่างถือของ (มีโฆษณาสั้น ๆ ก่อนเริ่มอ่าน)</li>
+    <li><b>ชี้ให้พนักงานดูข้อความต้นฉบับ</b> — ข้อความเกาหลีบนจอคือสิ่งที่พนักงานเข้าใจดีที่สุด</li>
+  </ol>
+
+  <h2 id="lang">4 ภาษา — ยังไม่มีภาษาไทย</h2>
+  <p>แอปรองรับ <b>เกาหลี อังกฤษ จีน และญี่ปุ่น</b> ทั้งการรู้จำข้อความและการแปล ไม่มีภาษาไทยในรายการนี้ ดังนั้นสำหรับผู้ใช้ไทย วิธีที่ได้ผลคือ <b>ให้แอปอ่านข้อความเกาหลีและแปลเป็นอังกฤษ</b> แล้วเทียบคำสำคัญกับตารางด้านบน หากต้องการภาษาไทยจริง ๆ ให้ใช้ตารางคำศัพท์คู่กับข้อความอังกฤษ</p>
+  <div class="warn">
+    <b>ข้อจำกัดที่ควรรู้ก่อนติดตั้ง:</b> ครั้งแรกที่ใช้แต่ละภาษาต้องต่ออินเทอร์เน็ตเพื่อดาวน์โหลดไฟล์ภาษา ภาพที่เบลอหรือเป็นลายมือจะอ่านได้แม่นน้อยลง และบนบางเครื่องต้องติดตั้งข้อมูลเสียงของภาษานั้นในการตั้งค่าระบบก่อนจึงจะอ่านออกเสียงได้ แอปมีโฆษณา และมีให้ใช้บน Android เท่านั้น
+  </div>
+
+  <h2 id="privacy">รูปของฉันถูกส่งไปที่ไหน</h2>
+  <ul>
+    <li><b>ประมวลผลในเครื่อง</b> — รูปที่ถ่ายและข้อความที่อ่านได้ไม่ถูกส่งไปเซิร์ฟเวอร์</li>
+    <li><b>ไม่ต้องสมัคร</b> — ไม่มีบัญชี ไม่มีล็อกอิน</li>
+    <li><b>ข้อมูลความปลอดภัยของ Play</b> — &ldquo;ไม่มีการเก็บข้อมูล&rdquo; และ &ldquo;ไม่มีการแชร์ข้อมูล&rdquo;</li>
+  </ul>
+  <p>เรื่องนี้สำคัญกับใบเสร็จและการขอคืนภาษี เพราะใบเสร็จมีชื่อและบางครั้งมีเลขบัตรด้วย การประมวลผลในเครื่องหมายความว่ารูปไม่ต้องออกจากมือถือ</p>
+
+  <h2 id="also">แอปอื่นจากนักพัฒนาเดียวกัน</h2>
+  <ul>
+    <li><a href="uploadready-th.html">Photo Size Reducer</a> — ลดขนาดรูปให้ตรงที่แบบฟอร์มกำหนด (KB และพิกเซล)</li>
+    <li><a href="salah-prayer-th.html">Salah Times</a> — เวลาละหมาดและทิศกิบลาในประเทศไทย 12 เมือง</li>
+    <li><a href="bbocam-th.html">BboshaCam</a> — กล้องเซลฟี่ฟรี พร้อมฟิลเตอร์</li>
+    <li><a href="photoread-vi.html">Photo Read (Tiếng Việt)</a> — đọc menu và nhãn thuốc ở Hàn Quốc</li>
+  </ul>
+
+  <h2 id="faq">คำถามที่พบบ่อย</h2>
+  <h3>อ่านใบเสร็จภาษาเกาหลีได้จริงไหม</h3>
+  <p>ได้ ถ่ายรูปแล้วแอปจะรู้จำข้อความและแปลเป็นภาษาที่เลือก แต่ตัวเลขที่พิมพ์ติดกันอาจอ่านผิดได้ จึงควรตรวจยอดเงินด้วยตาก่อนจ่ายหรือก่อนยื่นขอคืนภาษี</p>
+  <h3>แปลเป็นภาษาไทยได้ไหม</h3>
+  <p>ยังไม่ได้ แอปรองรับเกาหลี อังกฤษ จีน และญี่ปุ่น สำหรับผู้ใช้ไทยให้เลือกภาษาอังกฤษ แล้วเทียบคำสำคัญกับตารางคำศัพท์ในหน้านี้</p>
+  <h3>ใช้ได้ตอนไม่มีอินเทอร์เน็ตไหม</h3>
+  <p>ได้ หลังจากดาวน์โหลดไฟล์ภาษาครั้งแรกแล้ว การรู้จำและแปลทำในเครื่อง แต่ครั้งแรกของแต่ละภาษาต้องต่ออินเทอร์เน็ต</p>
+  <h3>มีค่าใช้จ่ายอะไรไหม</h3>
+  <p>แอปฟรี มีโฆษณา และมีโฆษณาสั้น ๆ ก่อนเริ่มอ่านออกเสียง</p>
+
+  <div class="note">
+    หน้านี้แนะนำแอป Photo Read · ข้อมูลจากหน้าร้านค้า Google Play (อัปเดต 22 พฤศจิกายน 2026) · ราคาและเงื่อนไขของร้านแต่ละแห่งขึ้นกับทางร้าน <br><span class="muted">17 ธันวาคม 2026</span>
+  </div>
+</div>
+</body>
+</html>
