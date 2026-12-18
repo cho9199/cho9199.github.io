@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>연말 해외여행 메뉴판·표지판 사진 번역 — 포토리드(Photo Read) 사용법 (무료 Android)</title>
+  <meta name="description" content="메뉴판, 지하철 표지판, 호텔 안내문, 약국 라벨을 사진으로 읽고 한국어·영어·중국어·일본어 4개 언어로 번역·음성 듣기. 사용 순서 4단계, 지원 언어와 한계, 기기 내 처리.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ko.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/photoread-th.html">
+  <link rel="alternate" hreflang="id" href="https://cho9199.github.io/photoread-id.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/photoread-es.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="여행지 메뉴판·표지판, 사진 한 장으로 읽기 (포토리드)">
+  <meta property="og:description" content="4개 언어 번역·음성 읽기, 사용 순서 4단계, 지원 언어·한계, 기기 내 처리.">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ko.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "일본어 메뉴판이나 표지판을 한국어로 번역해 읽을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 읽고 싶은 언어를 한국어로 고르고 사진을 찍으면 글자를 인식해 번역하고, [OK] 뒤 짧은 광고가 지나가면 소리로 읽어 줍니다."}}, {"@type": "Question", "name": "인터넷 없이도 사용할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "언어 파일을 한 번 받은 뒤에는 사진과 글자가 기기 안에서 처리됩니다. 언어를 처음 쓸 때는 파일 다운로드를 위해 인터넷이 필요합니다."}}, {"@type": "Question", "name": "어떤 언어를 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한국어, 영어, 중국어, 일본어 4개 언어를 지원합니다. 태국어·베트남어 등은 지원하지 않습니다."}}, {"@type": "Question", "name": "사진이나 인식한 글자가 서버로 전송되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 사진과 인식한 글자는 기기에서만 처리되며 서버로 보내지 않습니다."}}, {"@type": "Question", "name": "흐린 사진이나 손글씨도 읽히나요?", "acceptedAnswer": {"@type": "Answer", "text": "흐리거나 손으로 쓴 글씨는 인식률이 떨어질 수 있습니다. 인쇄 글씨를 정면에서 가까이 찍는 것이 가장 확실합니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">해외여행 · 메뉴판·표지판 · 12월</span>
+    <h1>연말 해외여행, 메뉴판·표지판을 사진 한 장으로 읽기<span class="sub">한국어·영어·중국어·일본어 4개 언어 · 기기 안에서 처리 · 소리로 듣기까지 (무료 Android)</span></h1>
+    <p>12월 말 일본·대만·동남아로 떠나면 가장 먼저 막히는 건 말이 아니라 <b>글자</b>입니다. 가게 앞 작은 메뉴판, 지하철 환승 표지판, 호텔 체크인 안내문, 편의점 제품 라벨. 사진 번역기 <b>포토리드(Photo Read)</b>는 사진을 찍으면 글자를 자동으로 찾아 읽고, 원하는 언어로 번역해 <b>소리로 읽어</b> 줍니다. 카메라 번역과 글자 읽기를 한 화면에 담은 단순한 무료 앱입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play에서 보기</a>
+      <a class="btn ghost" href="#steps">사용 순서 4단계</a>
+    </p>
+    <p class="muted">무료 · 계정 없음 · 사진은 기기에서만 처리 · 읽고 싶은 언어를 고르고 촬영</p>
+  </div>
+
+  <h2 id="scene">여행지에서 자주 막히는 장면</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>장면</th><th>사진으로 확인할 것</th><th>팁</th></tr></thead>
+    <tbody>
+      <tr><td>식당 메뉴판</td><td>요리 이름, 가격, 세금·서비스 요금 포함 여부</td><td>한 줄씩 가까이 찍기. 판 전체를 멀리서 찍으면 작은 글자가 뭉개짐</td></tr>
+      <tr><td>가게 앞 입간판·POP</td><td>할인 조건, 영업시간, 주문 방식</td><td>반사광이 없는 각도에서</td></tr>
+      <tr><td>지하철·버스 안내</td><td>역 이름, 갈아타는 곳, 출구 번호</td><td>행선지 이름만 크게 잡아도 충분</td></tr>
+      <tr><td>호텔 체크인 안내문</td><td>체크아웃 시간, 조식 장소, 와이파이, 금지 사항</td><td>번역문을 [OK] 후 음성으로 한 번 더 듣기</td></tr>
+      <tr><td>약국·편의점 라벨</td><td>복용 방법, 알레르기 성분, 유통기한</td><td>번역은 참고용. 약은 약사에게 확인</td></tr>
+      <tr><td>공항 입국·세관 안내</td><td>제출 서류, 신고 대상 품목</td><td>서류는 원문과 함께 대조</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="lang">지원 언어는 4개입니다</h2>
+  <p>포토리드는 <b>한국어, 영어, 중국어, 일본어</b> 4개 언어를 지원합니다. 달리 말하면 태국어·베트남어·인도네시아어처럼 이 4개에 없는 언어의 현지 표기는 앱이 읽는 대상이 아닙니다. 반대로, 이 4개 언어로 적힌 글자를 <b>내가 읽고 싶은 언어(예: 한국어)</b>로 골라 사진을 찍으면, 번역문이 화면에 나오고 <b>[OK]를 누른 뒤 짧은 광고가 지나가면 음성으로 읽어</b> 줍니다. 버튼이 크고 화면이 단순해 급할 때 쓰기 좋습니다.</p>
+  <div class="note">
+    <b>처음 한 번은 인터넷이 필요합니다</b> — 언어를 처음 쓸 때 해당 언어 파일을 내려받아야 합니다. 여행지에서 쓰기 전에 출국 전에 한 번 열어 언어 파일을 받아 두세요.
+  </div>
+
+  <h2 id="steps">사용 순서 4단계</h2>
+  <ol>
+    <li><b>읽고 싶은 언어를 고릅니다.</b> 예: 한국어.</li>
+    <li><b>글자를 찍습니다.</b> 메뉴판 한 줄, 표지판, 안내문을 화면에 담으면 글자를 자동으로 인식합니다(사진 OCR).</li>
+    <li><b>번역을 확인하고 [OK].</b> 화면에 나온 번역문을 읽고 맞는지 확인합니다.</li>
+    <li><b>소리로 듣습니다.</b> [OK] 뒤 짧은 광고가 지나가면 번역문을 음성으로 읽어 줍니다. 눈으로 읽기 어려운 상황(이어폰, 어두운 곳)에서 특히 유용합니다.</li>
+  </ol>
+
+  <h2 id="limit">안 되는 것과 주의할 점</h2>
+  <div class="warn">
+    <ul>
+      <li><b>흐리거나 손으로 쓴 글씨는 인식률이 떨어집니다.</b> 칠판 손글씨 메뉴는 기대만큼 안 될 수 있습니다. 인쇄 글씨를 정면에서 가까이 찍는 것이 가장 확실합니다.</li>
+      <li><b>지원 언어는 4개뿐</b>입니다. 태국어·베트남어 등은 지원하지 않습니다.</li>
+      <li><b>기기에 따라 음성 데이터 설치가 필요할 수 있습니다.</b> 설정에서 해당 언어의 음성 데이터를 설치해야 읽어 줄 수 있습니다.</li>
+      <li><b>번역문은 참고용입니다.</b> 약 성분·복용법, 계약·환불 조건처럼 중요한 내용은 원문과 화면의 번역을 함께 보고 현지 직원·약사에게 확인하세요.</li>
+      <li><b>광고가 포함</b>되어 있습니다. Android 전용입니다.</li>
+    </ul>
+  </div>
+
+  <h2 id="privacy">개인정보</h2>
+  <ul>
+    <li><b>사진과 인식한 글자는 기기 안에서만 처리</b>되고 서버로 보내지 않습니다.</li>
+    <li><b>계정·로그인 없음</b></li>
+    <li><b>스토어 데이터 보안</b> — 수집 없음·공유 없음으로 표시</li>
+  </ul>
+
+  <h2 id="more">다른 언어 가이드와 같은 개발자 앱</h2>
+  <ul>
+    <li><a href="photo-read.html">Photo Read — app page</a></li>
+    <li><a href="photoread-ja.html">日本語ガイド · 韓国の食品表示を写真で読む</a></li>
+    <li><a href="photoread-th.html">คู่มือภาษาไทย · อ่านใบเสร็จและป้ายในเกาหลี</a></li>
+    <li><a href="photoread-id.html">Panduan · Membaca label produk dan struk di Korea</a></li>
+    <li><a href="photoread-vi.html">Hướng dẫn · Đọc menu và nhãn thuốc ở Hàn Quốc</a></li>
+    <li><a href="photoread-es.html">Guía · Leer un menú o un cartel con la cámara</a></li>
+    <li><a href="bbocam-es.html">뽀샤캠 · Selfies de noche en fiestas de fin de año</a> · <a href="uploadready-ko-gov.html">사진 용량 줄이기 · 공공기관·비자 서류 100~500KB</a></li>
+  </ul>
+
+  <h2 id="faq">자주 묻는 질문</h2>
+  <h3>일본어 메뉴판을 한국어로 번역할 수 있나요?</h3>
+  <p>네. 읽고 싶은 언어를 한국어로 고르고 메뉴판을 찍으면, 인식된 글자를 한국어로 번역해 화면에 보여 주고 [OK] 뒤 소리로 읽어 줍니다.</p>
+  <h3>인터넷이 없어도 되나요?</h3>
+  <p>언어 파일을 한 번 받은 뒤에는 사진과 글자가 기기 안에서 처리됩니다. 다만 언어를 처음 쓸 때는 언어 파일을 내려받기 위해 인터넷이 필요합니다.</p>
+  <h3>태국어 표지판도 읽어 주나요?</h3>
+  <p>지원 언어는 한국어·영어·중국어·일본어 4개입니다. 태국어·베트남어 등은 지원하지 않습니다.</p>
+  <h3>사진이 서버로 전송되나요?</h3>
+  <p>아니요. 사진과 인식한 글자는 기기에서만 처리되고 서버로 보내지 않습니다.</p>
+  <h3>음성이 안 나올 때는?</h3>
+  <p>기기에 해당 언어의 음성 데이터가 설치되어 있지 않을 수 있습니다. 기기 설정에서 음성 데이터를 설치해 보세요.</p>
+
+  <div class="note">
+    이 페이지는 사진 번역기 포토리드(Photo Read) 소개입니다 · 앱 사양은 Google Play 스토어 페이지(2026년 11월 22일 갱신) 기준<br><span class="muted">2026년 12월 18일</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>照片太大传不上去？一寸・二寸证件照压到 100–500 KB 的顺序（免费 Android）</title>
+  <meta name="description" content="报名、求职、签证照片被提示过大？先设像素再选 KB：一寸 295×413、小二寸 413×531 px，100/200/300/500 KB 一键设置，批量压缩，本地处理，不覆盖原图。">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-zh-cn.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://cho9199.github.io/uploadready-zh-cn.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-passport-en.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko.html">
+  <link rel="alternate" hreflang="tr" href="https://cho9199.github.io/uploadready-tr.html">
+  <link rel="alternate" hreflang="es" href="https://cho9199.github.io/uploadready-es.html">
+  <link rel="alternate" hreflang="hi" href="https://cho9199.github.io/uploadready-hi.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="证件照太大传不上去？压到 100–500 KB 的五步顺序">
+  <meta property="og:description" content="先像素后 KB：一寸 295×413、小二寸 413×531 px，100–500 KB 一键设置，离线处理。">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-zh-cn.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "照片太大传不上去，应该先压 KB 还是先改像素？", "acceptedAnswer": {"@type": "Answer", "text": "先改像素（宽×高），再选 KB。报名系统通常同时要求尺寸和文件大小，只压 KB 也会因尺寸不符被拒。"}}, {"@type": "Question", "name": "一寸、二寸照片是多少像素？", "acceptedAnswer": {"@type": "Answer", "text": "按 300 dpi 换算：一寸 25×35 mm 约 295×413 px，二寸 35×49 mm 约 413×579 px，小二寸 35×45 mm 约 413×531 px。以报名系统写明的数字为准。"}}, {"@type": "Question", "name": "会覆盖手机里原来的照片吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。压缩结果另存为新文件，原图保留；转换时会移除 EXIF 位置信息。"}}, {"@type": "Question", "name": "没网能用吗？照片会上传吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以离线使用，照片只在手机本地处理，不上传服务器，也不需要注册账号。"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 全部应用</a>
+    <span>조봉기 · Android 应用</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">证件照 · 报名 · 简历 · 12月</span>
+    <h1>照片太大传不上去？一寸・二寸证件照压到 100–500 KB<span class="sub">先像素、再 KB、最后格式 —— 免费 Android 照片压缩</span></h1>
+    <p>报名系统提示「照片过大」、简历附件传不上去、申请表只收 100–500 KB —— 这时打开手机相册，原图往往是 3–8 MB，尺寸还是 4000 像素以上。问题不在清晰度，而在<b>两个数字混在一起</b>：系统要的像素（宽×高）和你原图的文件大小（KB）。把两件事分开，按顺序设，一张手机原图也能一次通过。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">在 Google Play 查看</a>
+      <a class="btn ghost" href="#steps">直接看五步</a>
+    </p>
+    <p class="muted">免费 · 无需注册 · 在手机本地处理 · 不覆盖原图 · 离线可用</p>
+  </div>
+
+  <h2 id="when">什么时候用得上</h2>
+  <ul>
+    <li><b>护照、签证、身份证件照</b> —— 表单写明「413×531 px」或「不超过 500 KB」的情况</li>
+    <li><b>求职、升学、考试报名</b> —— 超过大小上限就被拒的照片</li>
+    <li><b>卖家上传商品照片</b> —— 电商平台对单张大小有限制</li>
+    <li><b>必须符合上传上限的证件和文件</b></li>
+    <li><b>邮件、聊天软件发送照片</b> —— 不想让附件动辄几 MB</li>
+    <li><b>给手机腾空间</b> —— 保留轻量副本，不必删掉原片</li>
+  </ul>
+
+  <h2 id="two">先分清：像素 ≠ KB</h2>
+  <p>报名系统的要求通常写在两处：一处写「宽×高（像素）」，另一处写「文件大小（KB）」。只压 KB、不改像素，会被提示「尺寸不符」；只改像素、不管 KB，会提示「文件过大」。下面的换算按 300 dpi（1 cm ≈ 118.1 px）计算，<b>如果表单写的是毫米或厘米，以表单的数字为准</b>，表只是帮你换算成像素输入框里的数。</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>常见叫法</th><th class="num">尺寸 (mm)</th><th class="num">300 dpi 像素</th><th>常见 KB 上限</th></tr></thead>
+    <tbody>
+      <tr><td>一寸</td><td class="num">25 × 35</td><td class="num">295 × 413</td><td>100–300 KB</td></tr>
+      <tr><td>小二寸（护照·签证常见）</td><td class="num">35 × 45</td><td class="num">413 × 531</td><td>100–500 KB</td></tr>
+      <tr><td>二寸</td><td class="num">35 × 49</td><td class="num">413 × 579</td><td>100–500 KB</td></tr>
+      <tr><td>大一寸</td><td class="num">33 × 48</td><td class="num">390 × 567</td><td>100–500 KB</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note">
+    <b>为什么同是「二寸」，像素会不一样</b> —— 不同系统的叫法、裁剪比例和 DPI 并不统一。最稳的做法：<b>照抄报名系统写的像素数字</b>，没有写像素再按上表换算，并在提交前看清预览里的宽×高。
+  </div>
+
+  <h2 id="steps">五步：从手机原图到合格证件照</h2>
+  <ol>
+    <li><b>先设像素（宽×高）。</b> 在应用里直接输入宽度和高度，例如 413×531。像素对了，后面的 KB 才有意义。</li>
+    <li><b>再选 KB。</b> 一键选 100 KB、200 KB、300 KB、500 KB、1 MB 或 2 MB，或者自己输入任意大小。表单写 500 KB 就选 500 KB，写「100–500」优先取靠近上限但不超过的值。</li>
+    <li><b>选对格式。</b> 大多数报名系统只收 JPG。应用可转 JPG、PNG 或 WebP —— 不确定时选 JPG；要求透明背景才用 PNG。</li>
+    <li><b>多张一起处理。</b> 支持批量压缩。注意：一次超过 5 张需要观看一段广告解锁。</li>
+    <li><b>保存新文件，不覆盖原图。</b> 结果另存为新文件，屏幕上能看到压缩前后的大小和节省百分比；满意再上传。</li>
+  </ol>
+  <p>应用会按目标自动一步步调整质量和分辨率，直到达到设定的 KB 或像素。若某张图始终达不到目标，它还会继续降分辨率 —— 所以证件照请<b>先固定像素</b>，避免被缩到小于要求的尺寸。</p>
+
+  <h2 id="reject">被退回的常见原因</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>提示</th><th>真正的原因</th><th>怎么改</th></tr></thead>
+    <tbody>
+      <tr><td>「尺寸不符」</td><td>宽×高不是表单要的像素</td><td>第 1 步直接输入像素，而不是只压 KB</td></tr>
+      <tr><td>「文件过大」</td><td>KB 超过上限</td><td>第 2 步选表单写的上限值</td></tr>
+      <tr><td>「格式不支持」</td><td>PNG/WebP 太大或系统只收 JPG</td><td>输出格式选 JPG</td></tr>
+      <tr><td>「无法读取」</td><td>文件名带空格、括号或特殊符号</td><td>改成简单文件名，如 photo.jpg</td></tr>
+      <tr><td>照片横着或倒着</td><td>EXIF 方向信息</td><td>换一张正着拍的，或在相册里先旋转后重存</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="privacy">隐私：照片只在手机里处理</h2>
+  <ul>
+    <li><b>不上传服务器</b> —— 照片只在你的设备上处理，不需要注册账号</li>
+    <li><b>不覆盖原图</b> —— 结果另存为新文件</li>
+    <li><b>转换时移除 EXIF 位置信息</b> —— 输出文件去掉拍摄地点等元数据</li>
+    <li><b>离线可用</b> —— 没有网络也能完成转换</li>
+    <li><b>商店数据安全</b> —— 声明「不收集数据、不与第三方共享」</li>
+  </ul>
+
+  <h2 id="limits">先说清楚做不到的事</h2>
+  <div class="warn">
+    <ul>
+      <li><b>要压到很小的 KB 时，分辨率可能下降。</b> 这是为了达标自动做的取舍，属于正常现象。</li>
+      <li><b>它不会把你拍糊的脸变清楚</b>，也不负责换底色、修图；它是压缩和改尺寸的工具，不是证件照拍摄棚。</li>
+      <li><b>含广告</b>，一次超过 5 张的批量处理需要看广告解锁。</li>
+      <li><b>不是官方工具</b>：来自独立开发者，与任何报名机构无关。具体要求请以报名系统原文为准。</li>
+    </ul>
+  </div>
+
+  <h2 id="more">相关指南</h2>
+  <ul>
+    <li><a href="uploadready-ko.html">한국어 가이드 · 여권·이력서 사진 500KB 맞추기</a></li>
+    <li><a href="uploadready-passport-en.html">English guide · Passport &amp; visa photo 413×531 px</a></li>
+    <li><a href="uploadready-tr.html">Türkçe rehber · Başvuru fotoğrafı 413×531 px</a></li>
+    <li><a href="uploadready-es.html">Guía · Foto para trámite 413×531 px</a></li>
+    <li><a href="photoread-ko.html">사진 번역기 · 菜单·标识拍照翻译</a></li>
+  </ul>
+
+  <h2 id="faq">常见问题</h2>
+  <h3>我只要压到 200 KB，像素不管可以吗？</h3>
+  <p>如果表单不写像素，可以。但证件照、签证照多数同时要求像素，只压 KB 仍会被退。先设像素，再选 KB。</p>
+  <h3>一寸是多大像素？</h3>
+  <p>按 300 dpi，25×35 mm 约为 295×413 px。表单写毫米时用毫米换算，写像素时直接照抄。</p>
+  <h3>会覆盖原来的照片吗？</h3>
+  <p>不会。结果另存为新文件，原图保持不变；输出时移除 EXIF 位置信息。</p>
+  <h3>照片会被上传到服务器吗？</h3>
+  <p>不会。压缩在手机本地完成，没有账号，也不需要联网。</p>
+
+  <div class="note">
+    본 페이지는 사진 용량 줄이기(Photo Size Reducer) 소개입니다 · 앱 사양은 Google Play 스토어 페이지(2026년 11월 26일 갱신) 기준<br><span class="muted">2026년 12월 18일</span>
+  </div>
+</div>
+</body>
+</html>
