@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>면세점·약국 영수증, 사진 한 장으로 읽는 법 — 포토리드(Photo Read) 사용법 (무료 Android)</title>
+  <meta name="description" content="여행에서 받은 면세점 영수증·부가세 환급 서류·약국 영수증·교환권의 작은 글씨를 사진으로 읽는 공식: 읽을 항목, 4단계 사용법, 잘 찍는 팁, 지원 언어 4개와 한계, 기기 내 처리.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ko-receipt.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko-receipt.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photo-read.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/photoread-th.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="면세점·약국 영수증을 사진으로 읽는 법 — 포토리드">
+  <meta property="og:description" content="영수증·교환권에서 읽어야 할 항목, 사용 4단계, 촬영 팁과 지원 언어·한계. 사진은 기기 안에서만 처리됩니다.">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ko-receipt.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "한국어로 번역해 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 한국어·영어·중국어·일본어 4개 언어를 지원합니다. 읽을 언어로 한국어를 고르면 됩니다."}}, {"@type": "Question", "name": "영수증이 흐리면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "종이를 펴고 반사 없는 각도에서 금액·날짜 줄에 가깝게 다시 찍습니다."}}, {"@type": "Question", "name": "사진이 서버로 올라가나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 사진과 인식한 글자는 기기 안에서 처리됩니다. 첫 사용 시 언어 파일만 내려받으면 인터넷이 필요합니다."}}, {"@type": "Question", "name": "환급 금액을 번역문대로 믿어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "숫자는 원문과 함께 보고, 환급·환불 조건은 창구나 직원에게 확인하세요."}}, {"@type": "Question", "name": "아이폰은 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "앱은 Android용입니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 기기 내 처리 · 데이터 수집 없음</span>
+    <h1>면세점·약국 영수증, 사진 한 장으로 읽는 법<span class="sub">포토리드(Photo Read) 사용법 — 금액·날짜·환급 조건만 짚어 읽기</span></h1>
+    <p>여행에서 돌아오면 가방에서 작은 종이들이 쏟아집니다. <b>면세점 영수증</b>, 부가세 환급(택스리펀드) 서류, 약국 영수증, 매장 교환권. 금액과 날짜는 보이는데 그 옆의 작은 글씨 — “환급은 몇 일까지”, “개봉 시 교환 불가”, “중복 할인 불가” — 가 읽히지 않습니다. 이 글은 그 종이를 <b>포토리드(Photo Read)</b>로 찍어 읽는 순서와, 어디까지 믿고 어디부터는 눈으로 확인해야 하는지를 정리합니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play에서 보기</a>
+      <a class="btn ghost" href="#steps">사용 4단계</a>
+    </p>
+    <p class="muted">한국어·영어·중국어·일본어 4개 언어 · 사진은 서버로 전송되지 않음 · 계정 없음</p>
+  </div>
+
+  <h2>영수증·교환권에서 먼저 읽어야 하는 것</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>항목</th><th>영수증·쿠폰에 흔히 보이는 말</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>금액</td><td>합계 · 총액 · 결제 금액</td><td>결제한 금액과 실제로 받은 할인</td></tr>
+      <tr><td>세금·환급</td><td>부가세 · 면세 · 환급</td><td>환급 대상 금액과 환급 창구</td></tr>
+      <tr><td>날짜</td><td>구매일 · 유효기간 · ~까지</td><td>환급·교환 마감일</td></tr>
+      <tr><td>조건</td><td>교환 · 환불 · 불가</td><td>개봉 여부, 결제 수단</td></tr>
+      <tr><td>할인</td><td>할인 · 쿠폰 · 중복</td><td>다른 쿠폰과 겹쳐 쓸 수 있는지</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표현은 매장·서식·나라마다 다릅니다. 위 표는 영수증과 쿠폰에서 자주 보이는 말의 예입니다.</p>
+
+  <h2 id="steps">포토리드 사용 4단계</h2>
+  <ol>
+    <li><b>읽을 언어를 고릅니다.</b> 한국어·영어·중국어·일본어 중 하나. 이 4개 언어만 지원합니다.</li>
+    <li><b>영수증에 카메라를 들이대고 촬영</b>하면 앱이 글자를 자동으로 인식(OCR)합니다.</li>
+    <li><b>화면의 번역을 확인</b>하고 [OK]를 누릅니다.</li>
+    <li><b>짧은 광고 뒤</b> 번역문을 음성으로 읽어 줍니다.</li>
+  </ol>
+
+  <h2>영수증·교환권을 잘 찍는 팁</h2>
+  <ul>
+    <li><b>열감지 용지는 구겨지고 반사됩니다.</b> 반듯하게 펴고, 조명 반대쪽에서 살짝 기울여 촬영하세요.</li>
+    <li><b>종이 전체가 아니라 한 줄에 가깝게.</b> “총액 줄” “날짜 줄”처럼 궁금한 줄에 카메라를 붙입니다.</li>
+    <li><b>숫자는 눈으로 대조.</b> 금액과 날짜는 OCR이 가장 자주 틀리는 부분입니다. 번역문 옆의 원문과 함께 봅니다.</li>
+    <li><b>손글씨와 흐린 글씨는 정확도가 떨어집니다.</b> 초점이 맞았는지 먼저 확인하세요.</li>
+    <li><b>교환권은 앞면과 뒷면을 따로</b> 찍으면 조건 문구가 지워지지 않습니다.</li>
+  </ul>
+
+  <h2>무엇을 할 수 있고, 무엇은 안 되는가</h2>
+  <ul>
+    <li><b>지원 언어는 4개뿐</b> — 한국어·영어·중국어·일본어. 태국어·베트남어 등 다른 언어는 미지원입니다.</li>
+    <li><b>사진과 인식한 글자는 기기 안에서만</b> 처리되며 서버로 보내지 않습니다.</li>
+    <li><b>처음 쓰는 언어는 인터넷으로 언어 파일을 내려받아야</b> 합니다.</li>
+    <li><b>흐린 사진·손글씨</b>는 인식 정확도가 떨어집니다.</li>
+    <li><b>음성 읽어 주기</b>는 기기 설정에서 해당 언어의 음성 데이터를 설치해야 할 수 있습니다.</li>
+    <li><b>광고가 포함</b>되어 있고, Android용입니다.</li>
+    <li><b>번역은 참고용</b>입니다. 환급 금액·환불 조건은 반드시 매장 직원이나 환급 창구에서 확인하세요.</li>
+  </ul>
+
+  <h2>개인정보 — Play 데이터 보안</h2>
+  <p>Play 데이터 보안 항목에는 이 앱이 <b>수집하는 데이터 없음 · 제3자와 공유하는 데이터 없음</b>으로 표시되어 있습니다. 사진과 인식한 텍스트는 기기 안에서 처리되고 서버로 전송되지 않는다고 앱 설명에 적혀 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>한국어로 번역해 주나요?</b><br>네. 한국어·영어·중국어·일본어 4개 언어를 지원합니다. 읽을 언어로 한국어를 고르면 됩니다.</p>
+  <p><b>영수증이 흐리면 어떻게 하나요?</b><br>종이를 펴고 반사 없는 각도에서 금액·날짜 줄에 가깝게 다시 찍습니다.</p>
+  <p><b>사진이 서버로 올라가나요?</b><br>아니요. 사진과 인식한 글자는 기기 안에서 처리됩니다. 첫 사용 시 언어 파일만 내려받으면 인터넷이 필요합니다.</p>
+  <p><b>환급 금액을 번역문대로 믿어도 되나요?</b><br>숫자는 원문과 함께 보고, 환급·환불 조건은 창구나 직원에게 확인하세요.</p>
+  <p><b>아이폰은 지원하나요?</b><br>앱은 Android용입니다.</p>
+  <p>앱: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read - Scan &amp; Translate — Google Play</a> · <a href="photoread-ko.html">가이드 · 연말 해외여행 메뉴판·표지판 사진 번역</a> · <a href="photo-read.html">앱 소개 페이지</a> · <a href="uploadready-ko.html">사진 용량 줄이기: 여권·이력서 규격</a></p>
+
+  <div class="note">
+    이 페이지는 앱 Photo Read - Scan &amp; Translate 소개 · 앱 정보는 Google Play 페이지 기준(2026년 11월 22일 업데이트)<br><span class="muted">2026년 12월 19일</span>
+  </div>
+</div>
+</body>
+</html>

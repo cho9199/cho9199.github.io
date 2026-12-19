@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DS-160 photo upload: 600×600 px, JPEG, under 240 KB — how to hit the numbers on Android</title>
+  <meta name="description" content="U.S. visa DS-160 photo rules: square 600×600 to 1200×1200 px, JPEG, 240 KB or less, 24-bit sRGB. Why phone photos fail and the five-step order with Photo Size Reducer on Android — crop first, then pixels, then KB.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ds160-en.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-ds160-en.html">
+  <link rel="alternate" hreflang="pl" href="https://cho9199.github.io/uploadready-pl.html">
+  <link rel="alternate" hreflang="uk" href="https://cho9199.github.io/uploadready-uk.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="DS-160 photo upload: 600×600 px, JPEG, under 240 KB — Android guide">
+  <meta property="og:description" content="What the CEAC upload checks, why a phone photo of 3–4 MB fails, and the five steps to hit 600×600 px and 240 KB on Android. Free, on-device, no sign-up.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ds160-en.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is 240 KB the maximum or the target?", "acceptedAnswer": {"@type": "Answer", "text": "The limit is 240 KB or less. Choosing the 200 KB preset leaves a margin; if you type 240, look at the shown result before uploading."}}, {"@type": "Question", "name": "600×600 or 1200×1200?", "acceptedAnswer": {"@type": "Answer", "text": "Both are inside the published range (600×600 to 1200×1200). The State Department's own photo tool crops to exactly 600×600, and a smaller square is easier to keep under 240 KB."}}, {"@type": "Question", "name": "Can I use a photo from last year?", "acceptedAnswer": {"@type": "Answer", "text": "No — the photo must be taken within the last 6 months."}}, {"@type": "Question", "name": "Does compressing change the photo?", "acceptedAnswer": {"@type": "Answer", "text": "It lowers JPEG quality (and, for very small targets, resolution). It does not add filters or alter your face."}}, {"@type": "Question", "name": "Does the app need internet?", "acceptedAnswer": {"@type": "Answer", "text": "No, conversion runs locally on the phone."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← All apps</a>
+    <span>Bonggi Cho · Android apps</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Free · Android · No account · Processed on your phone</span>
+    <h1>DS-160 photo upload: 600×600 px, JPEG, under 240 KB<span class="sub">How to hit every number on Android — and why a phone photo of 3–4 MB fails before it is even looked at</span></h1>
+    <p>The nonimmigrant visa form (DS-160) does not ask you to post a photo: you upload a digital file into the Consular Electronic Application Center (CEAC). The upload checks the <b>file</b> first — square, 600×600 to 1200×1200 pixels, JPEG, <b>240 KB or less</b> — and a photo straight from a phone is usually 3–4 MB. This guide lists the published numbers, the order that works with the free <b>Photo Size Reducer</b> app on Android, and the limits of the app itself.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Open in Google Play</a>
+      <a class="btn ghost" href="#steps">Five steps</a>
+    </p>
+    <p class="muted">On-device · original never overwritten · EXIF removed · works offline</p>
+  </div>
+
+  <h2>What the upload checks</h2>
+  <p>The rules below are the U.S. Department of State's digital image requirements (published on travel.state.gov, checked for this guide on 19 December 2026). Always re-read the form's own page before you submit — it is the authority.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Property</th><th>Rule</th><th>What it means on a phone</th></tr></thead>
+    <tbody>
+      <tr><td>Format</td><td>JPEG (.jpg) only</td><td>PNG, HEIC and WebP are refused before size is considered</td></tr>
+      <tr><td>Dimensions</td><td>Square; min 600×600 px, max 1200×1200 px</td><td>Height must equal width; 600×600 is the safe target</td></tr>
+      <tr><td>File size</td><td>240 KB or less</td><td>A 1200×1200 high-quality JPEG is often 300 KB–1 MB</td></tr>
+      <tr><td>Colour</td><td>24-bit colour, sRGB</td><td>Do not convert to greyscale or CMYK</td></tr>
+      <tr><td>Compression</td><td>20:1 or lower</td><td>Do not re-save repeatedly to force the file down</td></tr>
+      <tr><td>Framing</td><td>Head 50–69% of image height; eyes 56–69% from the bottom</td><td>Composition rule — the upload cannot see it, a reviewer does</td></tr>
+      <tr><td>Recency</td><td>Taken within the last 6 months</td><td>An old favourite photo is rejected</td></tr>
+      <tr><td>Glasses</td><td>Not permitted (rare documented medical exceptions)</td><td>Take them off for the shot</td></tr>
+      <tr><td>Background</td><td>Plain white or off-white</td><td>No shadows, texture or objects</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>Order matters:</b> crop to a square <i>first</i>, check that the square is at least 600 px on both sides, and only then compress to under 240 KB. Doing it the other way round — compress, then crop — throws away resolution twice and can drop you below the 600 px floor.</div>
+
+  <h2 id="steps">Five steps on Android</h2>
+  <ol>
+    <li><b>Crop to 1:1 in your gallery app.</b> Photo Size Reducer sets an exact width and height; it is not a cropping tool. If you feed it a 3:4 photo and ask for 600×600, the face can be squashed — so crop the square first.</li>
+    <li><b>Open Photo Size Reducer</b> (free, no sign-up).</li>
+    <li><b>Set the pixels:</b> width 600 and height 600. Need a larger square? 900×900 or 1200×1200 are inside the range — but the bigger the square, the harder the 240 KB limit becomes.</li>
+    <li><b>Set the kilobytes:</b> one tap for 100 / 200 / 300 / 500 KB, 1 MB or 2 MB — or type your own number. For a 240 KB limit, pick <b>200 KB</b> (or type 240).</li>
+    <li><b>Pick the format: JPG.</b> Save. The result is a new file — your original stays in the gallery. The app shows the size before and after with the percentage saved; check it, then upload.</li>
+  </ol>
+  <p>Batches of more than 5 photos can be unlocked by watching one ad. If the target is very small, the app may lower resolution automatically to reach it — which is one more reason not to aim below the limit the form states.</p>
+
+  <h2>Same app, other form limits</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Situation</th><th>Pixels</th><th>Size</th><th>Format</th></tr></thead>
+    <tbody>
+      <tr><td>U.S. visa DS-160 (CEAC upload)</td><td class="num">600×600 to 1200×1200 (square)</td><td class="num">≤ 240 KB</td><td>JPEG</td></tr>
+      <tr><td>Passport / visa / ID photo as stated by the form (3.5×4.5 cm at 300 dpi)</td><td class="num">413×531</td><td class="num">100–500 KB</td><td>JPG</td></tr>
+      <tr><td>Job and exam application portals</td><td>often long side 1200–1600</td><td class="num">500 KB – 2 MB</td><td>JPG</td></tr>
+      <tr><td>Email attachment or messenger</td><td>—</td><td class="num">1–2 MB preset</td><td>JPG</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">These are common limits; the number printed on your form always wins.</p>
+
+  <h2>Why it still fails</h2>
+  <ul>
+    <li><b>PNG or HEIC instead of JPEG</b> — iPhone photos land as HEIC; convert to JPG first.</li>
+    <li><b>A rectangle</b> — 600×800 is not 600×600.</li>
+    <li><b>Head too small in the frame</b> — the square is right, but the face fills less than half the height.</li>
+    <li><b>Over-edited</b> — the Department of State says photos must not be digitally enhanced or altered to change your appearance; filters, skin smoothing and background swaps fall inside that sentence.</li>
+    <li><b>Glasses, old photo, coloured background</b> — the reviewer checks what the upload cannot.</li>
+    <li><b>Below the 600 px floor</b> — you cropped after compressing, or aimed at 100 KB and let resolution drop too far.</li>
+  </ul>
+
+  <h2>What the app does — and what it does not</h2>
+  <ul>
+    <li><b>Does:</b> exact width and height in pixels; one-tap 100 KB / 200 KB / 300 KB / 500 KB / 1 MB / 2 MB or any size typed in; batch conversion; JPG, PNG or WebP; before/after size and percentage saved; automatic step-by-step quality and resolution adjustment until the target is met.</li>
+    <li><b>Privacy:</b> photos are processed only on the device and nothing is uploaded to a server; originals are never overwritten; location data (EXIF) is removed during conversion; no sign-up; conversion works without an internet connection. Play data safety: no data collected, no data shared.</li>
+    <li><b>Does not:</b> crop to a ratio, remove glasses, fix head size or edit the background. It resizes and compresses — framing is your job in the gallery app first.</li>
+    <li><b>Ads:</b> the app contains ads; batches over 5 photos need one ad.</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+  <p><b>Is 240 KB the maximum or the target?</b><br>The limit is 240 KB or less. Choosing the 200 KB preset leaves a margin; if you type 240, look at the shown result before uploading.</p>
+  <p><b>600×600 or 1200×1200?</b><br>Both are inside the published range (600×600 to 1200×1200). The State Department's own photo tool crops to exactly 600×600, and a smaller square is easier to keep under 240 KB.</p>
+  <p><b>Can I use a photo from last year?</b><br>No — the photo must be taken within the last 6 months.</p>
+  <p><b>Does compressing change the photo?</b><br>It lowers JPEG quality (and, for very small targets, resolution). It does not add filters or alter your face — keep it that way, because the review forbids alterations that change appearance.</p>
+  <p><b>Does the app need internet?</b><br>No, conversion runs locally.</p>
+  <p>App: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer - Compress — Google Play</a> · <a href="uploadready-passport-en.html">Passport, visa and ID photo size guide (English)</a> · <a href="uploadready-pl.html">Przewodnik po polsku: 413×531 px i 100–500 KB</a> · <a href="uploadready-ko.html">한국어 가이드</a></p>
+
+  <div class="note">
+    This page introduces Photo Size Reducer · U.S. visa photo figures from the Department of State digital image requirements (travel.state.gov, checked 19 December 2026); app details from the Google Play listing<br><span class="muted">19 December 2026</span>
+  </div>
+</div>
+</body>
+</html>
