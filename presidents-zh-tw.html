@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>世界總統 — 輸入 2019 就知道那年誰領導這個國家（免費 Android 離線）</title>
+  <meta name="description" content="用年份搜尋＋任期時間線查 195 個國家、800 多位領導人：按國家、姓名或年份搜尋，準確任期與主要成就，首次下載後離線。獨立參考應用，非官方；附 Play 資料安全說明。">
+  <link rel="canonical" href="https://cho9199.github.io/presidents-zh-tw.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://cho9199.github.io/presidents-zh-tw.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://cho9199.github.io/presidents-zh-cn.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/presidents-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/presidents-en.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="世界總統 — 按年份查「2019 年誰領導這個國家」">
+  <meta property="og:description" content="年份搜尋、任期時間線、195 國 800 多位領導人、官方來源 4 處與資料安全說明。免費 Android 離線參考應用。">
+  <meta property="og:url" content="https://cho9199.github.io/presidents-zh-tw.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "可以只查某一年嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。輸入年份再選國家，就會列出任期涵蓋那一年的領導人。"}}, {"@type": "Question", "name": "沒有網路能用嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。第一次開啟時下載資料存在手機裡，之後離線也能使用。"}}, {"@type": "Question", "name": "有測驗模式嗎？", "acceptedAnswer": {"@type": "Answer", "text": "沒有。它是參考應用，但用它出題、核對答案很合適。"}}, {"@type": "Question", "name": "資料是政府官方資料嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是。這是獨立參考應用；最新官方資訊請看聯合國、白宮、大韓民國總統室、英國首相府頁面。"}}, {"@type": "Question", "name": "應用會收集我的個人資料嗎？", "acceptedAnswer": {"@type": "Answer", "text": "應用說明稱不收集個人資訊、無帳號無分析；Play 資料安全欄顯示廣告相關的「裝置或其他 ID」可能被收集或分享。"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 所有應用程式</a>
+    <span>조봉기 · Android 應用程式</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">免費 · Android · 免帳號 · 首次下載後可離線</span>
+    <h1>「2019 年這個國家是誰在執政？」<span class="sub">用年份搜尋＋任期時間線：195 個國家、800 多位領導人的免費離線參考</span></h1>
+    <p>看舊新聞、做功課或準備簡報時，常會問：「這件事發生的那年，這個國家是誰當家？」<b>世界總統（World Presidents）</b>用<b>年份搜尋</b>回答這個問題：輸入 2019，再選國家，就列出任期涵蓋那一年的領導人與職稱。它也是一份可以離線查閱的國家領導人辭典——195 個國家、800 多位領導人，從最新一任往回看。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.presidents">在 Google Play 查看</a>
+      <a class="btn ghost" href="#year">怎麼用年份查</a>
+    </p>
+    <p class="muted">免費 · 無帳號、無追蹤 · 首次下載後離線 · 底部橫幅廣告 1 條</p>
+  </div>
+
+  <h2 id="year">按年份查詢是怎麼運作的</h2>
+  <p>應用內的每一筆領導人資料都連著一段<b>確切的任期</b>——職稱加年份，例如「47th President · 2025 – present」。搜尋時可以輸入<b>國家、姓名或年份</b>三種關鍵字：</p>
+  <ol>
+    <li><b>輸入年份</b>，例如「2019」。</li>
+    <li><b>選國家</b>（或先選國家再搜尋）。</li>
+    <li>畫面列出<b>任期包含該年</b>的領導人與職稱。</li>
+  </ol>
+  <p>同一年裡換過不只一位領導人的國家並不少見（例如內閣制國家在選舉或黨魁更替之後）。此時看到的不會只有一個名字——<b>時間線</b>會告訴你那年換了幾次、誰接了誰。</p>
+
+  <h2>時間線看得出什麼</h2>
+  <ul>
+    <li><b>更替的順序</b>：誰先誰後，不是憑印象。</li>
+    <li><b>更替的頻率</b>：一個國家多久換一次領導人、哪個時期最頻繁。</li>
+    <li><b>任期的長短</b>：同一職位在不同人手上各做了幾年。</li>
+  </ul>
+  <p>做報告時，把一個國家的時間線攤開，比逐條查新聞快得多；年末聚會若想拿世界史出題，也可以從時間線挑「哪一年換了誰」來問。</p>
+
+  <h2>每一筆資料長什麼樣</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>欄位</th><th>內容</th></tr></thead>
+    <tbody>
+      <tr><td>國家</td><td>由 A 到 Z 排列；打開任一國，從最新任期往回看</td></tr>
+      <tr><td>領導人與職稱</td><td>總統、總理、君主等，職稱與姓名一起顯示</td></tr>
+      <tr><td>任期</td><td>確切年份，例如「47th President · 2025 – present」</td></tr>
+      <tr><td>主要成就</td><td>這段任期以什麼聞名：簽署的法律與改革、面對的危機、留下的改變</td></tr>
+      <tr><td>時間線</td><td>歷任領導人的順序與更替次數</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">「主要成就」是對公開紀錄的摘要，不是評論；應用不含選舉結果、民調或政治評論。</p>
+
+  <h2>三個實際用法</h2>
+  <ol>
+    <li><b>旅行前</b>：先查目的地由誰領導、職稱是什麼，讀當地新聞更快進入狀況。</li>
+    <li><b>考試、簡報、報告</b>：用國家時間線整理領導人更替的順序與頻率。</li>
+    <li><b>聚會問答</b>：把國名和年份變成題目。應用<b>沒有</b>測驗模式，但用它出題、當場核對答案很方便。</li>
+  </ol>
+
+  <h2>資料範圍與限制</h2>
+  <ul>
+    <li><b>195 個國家、800 多位領導人</b>；在 Google Play 上以 178 個國家／地區提供。</li>
+    <li><b>首次下載後離線</b>：第一次開啟時把資料存到手機，之後沒有網路也能查。</li>
+    <li><b>免費、一條橫幅</b>：沒有訂閱、沒有付費牆、翻頁不會跳出全螢幕廣告。</li>
+    <li><b>不是即時更新</b>：領導人、任期與成就隨政府更迭更新。</li>
+    <li><b>「領導人」的定義各國不同</b>：可能是總統、總理、君主或其他國家元首；應用按資料庫記錄列出並顯示職稱。</li>
+  </ul>
+
+  <h2>獨立參考，不是官方應用</h2>
+  <p>世界總統是<b>獨立參考應用</b>，與任何政府或政府機關沒有關聯、未經其認可或贊助，也不是政府服務，不代表任何政府發言。資料整理自公開的官方紀錄，讀者可透過商店頁面上的聯絡信箱回報錯誤，經複核後更正。需要最新、最權威的資訊時，請直接看下列官方來源：</p>
+  <ul>
+    <li><a href="https://www.un.org/en/about-us/member-states" rel="noopener">聯合國會員國名單 — un.org</a></li>
+    <li><a href="https://www.whitehouse.gov/" rel="noopener">美國白宮 — whitehouse.gov</a></li>
+    <li><a href="https://www.president.go.kr/" rel="noopener">大韓民國總統室 — president.go.kr</a></li>
+    <li><a href="https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street" rel="noopener">英國首相府（唐寧街 10 號）— gov.uk</a></li>
+  </ul>
+
+  <h2>隱私與 Play 資料安全（請分開看）</h2>
+  <p>應用說明寫著「無註冊、無登入、無分析，不收集個人資訊」，在應用內打開過的內容只留在裝置上。另一方面，<b>Google Play 的「資料安全」欄</b>標示：此應用<b>可能與第三方分享並收集「裝置或其他 ID」</b>（用於廣告；傳輸中加密），並註明「資料無法刪除」。兩者是不同層面：應用本身不建帳號、不做分析；Play 的標示針對底部橫幅廣告所需的識別資訊。帳號資訊不會被收集。</p>
+
+  <h2>常見問題</h2>
+  <p><b>可以只查某一年嗎？</b><br>可以。輸入年份再選國家，就會列出任期涵蓋那一年的領導人。</p>
+  <p><b>沒有網路能用嗎？</b><br>可以。第一次開啟時下載資料存在手機裡，之後離線也能使用。</p>
+  <p><b>有測驗模式嗎？</b><br>沒有。它是參考應用，但用它出題、核對答案很合適。</p>
+  <p><b>資料是政府官方資料嗎？</b><br>不是。這是獨立參考應用；最新官方資訊請看聯合國、白宮、大韓民國總統室、英國首相府頁面。</p>
+  <p><b>應用會收集我的個人資料嗎？</b><br>應用說明稱不收集個人資訊、無帳號無分析；Play 資料安全欄顯示廣告相關的「裝置或其他 ID」可能被收集或分享。</p>
+  <p>應用：<a href="https://play.google.com/store/apps/details?id=com.cho.presidents">World Presidents: Leaders — Google Play</a>（免費，Android） · <a href="presidents-ko.html">한국어 가이드</a> · <a href="presidents-en.html">English guide</a> · <a href="presidents-zh-cn.html">简体中文指南</a></p>
+
+  <div class="note">
+    本頁介紹世界總統（World Presidents: Leaders）· 應用規格依據 Google Play 商店頁面（2026 年 12 月 10 日更新）<br><span class="muted">2026 年 12 月 19 日</span>
+  </div>
+</div>
+</body>
+</html>
