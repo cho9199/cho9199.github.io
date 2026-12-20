@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보 처리방침 · Privacy Policy — 시크릿톡 - 기기직접 채팅 / SecretTalk - Private P2P Chat</title>
+  <meta name="description" content="시크릿톡(SecretTalk, com.cho.chat)의 개인정보 처리방침입니다. 회원가입·계정이 없고, 대화 내용과 전송 파일은 서버에 저장되지 않으며 기기끼리 직접(P2P) 오갑니다. 현재 광고를 포함하지 않습니다. / Privacy Policy for SecretTalk - Private P2P Chat.">
+  <meta name="robots" content="index,follow">
+<style>
+:root{
+  --bg:#f2f6f6; --card:#ffffff; --ink:#14211f; --muted:#587074; --line:#dfe9e8;
+  --accent:#16424a; --accent-soft:#e3f0ef; --warn:#b45309; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.75; word-break:keep-all; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.92em;
+  background:#eef4f4; border:1px solid var(--line); border-radius:6px; padding:1px 6px}
+.wrap{max-width:820px; margin:0 auto; padding:28px 20px 72px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between;
+  font-size:14px; color:var(--muted); margin-bottom:18px}
+.top a{font-weight:600}
+.hero{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:28px 28px 24px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:30px; line-height:1.3; letter-spacing:-.01em}
+h1 .en{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:4px}
+.appname{margin:10px 0 0; font-size:18px; font-weight:700}
+.appname span{color:var(--muted); font-weight:500}
+.meta{list-style:none; margin:20px 0 0; padding:18px 0 0; border-top:1px solid var(--line);
+  display:grid; grid-template-columns:1fr 1fr; gap:10px 24px; font-size:14.5px}
+.meta li{display:flex; flex-direction:column; gap:1px; min-width:0}
+.meta b{font-size:12px; font-weight:700; letter-spacing:.04em; color:var(--muted); text-transform:uppercase}
+@media (max-width:560px){ .meta{grid-template-columns:1fr} }
+.keypoints{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:22px 0 0}
+@media (max-width:700px){ .keypoints{grid-template-columns:1fr} }
+.kp{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px}
+.kp strong{display:block; font-size:14.5px; margin-bottom:4px}
+.kp span{font-size:13px; color:var(--muted); line-height:1.6}
+.toc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:18px 22px; margin:22px 0 0}
+.toc p{margin:0 0 8px; font-size:12px; font-weight:700; letter-spacing:.06em; color:var(--muted); text-transform:uppercase}
+.toc ol{margin:0; padding-left:20px; font-size:14.5px; columns:2; column-gap:28px}
+@media (max-width:560px){ .toc ol{columns:1} }
+.toc li{margin:3px 0; break-inside:avoid}
+main{margin-top:26px}
+section{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:24px 26px; margin-bottom:16px; scroll-margin-top:20px}
+@media (max-width:560px){ section{padding:20px 18px} .hero{padding:22px 18px} }
+h2{display:flex; align-items:baseline; gap:10px; margin:0 0 14px; font-size:19px; line-height:1.45; letter-spacing:-.01em}
+h2 .num{flex:0 0 auto; width:26px; height:26px; border-radius:8px; background:var(--accent-soft); color:var(--accent);
+  font-size:13px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; transform:translateY(-1px)}
+h2 em{font-style:normal; font-weight:600; color:var(--muted); font-size:14.5px}
+h2 em::before{content:"· "}
+h3{margin:18px 0 6px; font-size:15px; font-weight:700}
+p{margin:0 0 10px}
+p:last-child{margin-bottom:0}
+ul{margin:6px 0 12px; padding-left:20px}
+li{margin:5px 0}
+.ko{font-size:15.5px}
+.en{margin-top:12px; padding:12px 0 0 16px; border-top:1px dashed var(--line); border-left:3px solid var(--accent-soft);
+  font-size:14.5px; color:#3a4a4c}
+.en h3,.en p,.en li{font-size:14.5px}
+.en ul{margin:4px 0 10px}
+.tag{display:inline-block; font-size:11.5px; font-weight:700; letter-spacing:.06em; color:var(--muted); text-transform:uppercase; margin-bottom:2px}
+.note{background:#fff8ec; border:1px solid #f5e0bd; border-radius:10px; padding:12px 14px; font-size:14px; color:#6c4a12}
+footer{margin-top:26px; font-size:14px; color:var(--muted)}
+footer .links{display:flex; flex-wrap:wrap; gap:8px 18px; margin-bottom:10px}
+footer .links a{font-weight:600}
+.totop{display:inline-block; margin-top:6px}
+@media print{
+  body{background:#fff} .hero,section,.toc,.kp{box-shadow:none; border-color:#ddd}
+  .top,footer .links{display:none}
+}
+</style>
+</head>
+<body id="top">
+  <div class="wrap">
+
+    <div class="top">
+      <a href="./">← 조봉기 앱 · Apps by Bonggi Cho</a>
+      <span>시행일 / Effective date: 2026-12-20</span>
+    </div>
+
+    <header class="hero">
+      <span class="eyebrow">Privacy Policy · 개인정보 처리방침</span>
+      <h1>개인정보 처리방침<span class="en">Privacy Policy</span></h1>
+      <p class="appname">시크릿톡 - 기기직접 채팅 <span>/ SecretTalk - Private P2P Chat</span></p>
+      <ul class="meta">
+        <li><b>앱 이름 / App</b>시크릿톡 - 기기직접 채팅 (SecretTalk - Private P2P Chat)</li>
+        <li><b>개발자 / Developer</b>조봉기 (Bonggi Cho)</li>
+        <li><b>문의 / Contact</b><a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a></li>
+        <li><b>시행일 / Effective date</b>2026-12-20</li>
+        <li><b>패키지명 / Package</b><code>com.cho.chat</code></li>
+        <li><b>앱 형태 / Type</b>무료 · 현재 광고 없음 / Free, no ads at present</li>
+      </ul>
+      <div class="keypoints">
+        <div class="kp"><strong>회원가입·계정 없음</strong><span>계정을 만들지 않고, 이름·이메일·전화번호 같은 개인정보를 수집하지 않습니다. / No account, no personal data.</span></div>
+        <div class="kp"><strong>대화·파일은 서버에 남지 않음</strong><span>대화 내용과 전송 파일은 기기끼리 직접(P2P) 오가며, 개발자 서버에 저장되지 않습니다. / Messages and files travel directly between devices.</span></div>
+        <div class="kp"><strong>현재 광고 없음</strong><span>현재 앱에는 광고가 포함되어 있지 않습니다. / No advertising is included at present.</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="목차 / Contents">
+      <p>목차 · Contents</p>
+      <ol>
+          <li><a href="#s1">개요</a> <span style="color:#8a9a9c">/ Overview</span></li>
+          <li><a href="#s2">수집하지 않는 정보</a> <span style="color:#8a9a9c">/ Information We Do Not Collect</span></li>
+          <li><a href="#s3">기기 간 직접 통신(P2P)</a> <span style="color:#8a9a9c">/ Direct Device-to-Device (P2P) Chat</span></li>
+          <li><a href="#s4">기기에 저장되는 정보</a> <span style="color:#8a9a9c">/ Information Kept on Your Device</span></li>
+          <li><a href="#s5">앱 권한</a> <span style="color:#8a9a9c">/ App Permissions</span></li>
+          <li><a href="#s6">광고 및 제3자 서비스</a> <span style="color:#8a9a9c">/ Advertising and Third Parties</span></li>
+          <li><a href="#s7">보관 기간과 삭제</a> <span style="color:#8a9a9c">/ Retention and Deletion</span></li>
+          <li><a href="#s8">아동의 개인정보</a> <span style="color:#8a9a9c">/ Children's Privacy</span></li>
+          <li><a href="#s9">보안</a> <span style="color:#8a9a9c">/ Security</span></li>
+          <li><a href="#s10">방침의 변경</a> <span style="color:#8a9a9c">/ Changes to This Policy</span></li>
+          <li><a href="#s11">문의처</a> <span style="color:#8a9a9c">/ Contact</span></li>
+      </ol>
+    </nav>
+
+    <main>
+    <section id="s1">
+      <h2><span class="num">1</span>개요 <em>Overview</em></h2>
+      <div class="ko">
+        <p>시크릿톡 - 기기직접 채팅(이하 &ldquo;앱&rdquo;)은 개발자 조봉기가 Google Play에서 제공하는 1:1 프라이빗 채팅 앱입니다. QR 코드나 초대 링크로 상대에게 대화를 요청하고, 상대가 수락하면 두 기기가 직접 연결되어 메시지와 파일을 주고받습니다.</p>
+        <p>요약하면, 앱은 회원가입이나 로그인이 없고 대화 내용과 전송한 파일을 서버에 저장하지 않습니다. 대화는 연결된 두 기기 사이에서 직접 오가며, 현재 앱에는 광고가 포함되어 있지 않습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>SecretTalk - Private P2P Chat (the &ldquo;App&rdquo;) is a one-to-one private chat app published on Google Play by the developer Bonggi Cho. You invite someone with a QR code or an invite link; once they accept, your two devices connect directly to exchange messages and files.</p>
+        <p>In short: there is no sign-up or login, and your messages and the files you send are not stored on a server. The conversation travels directly between the two connected devices, and the App does not currently include advertising.</p>
+      </div>
+    </section>
+
+    <section id="s2">
+      <h2><span class="num">2</span>수집하지 않는 정보 <em>Information We Do Not Collect</em></h2>
+      <div class="ko">
+        <p>개발자는 이 앱을 통해 이름, 이메일 주소, 전화번호, 주소, 연락처, 위치, 결제 정보와 같이 이용자를 식별할 수 있는 개인정보를 <strong>수집하지 않습니다</strong>. 회원가입, 로그인, 프로필 작성 절차가 없습니다.</p>
+        <p>앱은 대화 내용, 주고받은 파일, 대화 상대의 목록을 개발자의 서버에 보관하지 않습니다. 개발자는 누가 누구와 어떤 대화를 나누었는지 확인할 수 없습니다.</p>
+        <p>개발자는 이용자 정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>We do <strong>not</strong> collect personal information that identifies you &mdash; such as your name, email address, phone number, address, contacts, location, or payment details &mdash; through this App. There is no sign-up, login, or profile.</p>
+        <p>The App does not keep your messages, the files you exchange, or your list of chat partners on our servers. We cannot see who talked with whom or what was said.</p>
+        <p>We do not sell your information or provide it to third parties.</p>
+      </div>
+    </section>
+
+    <section id="s3">
+      <h2><span class="num">3</span>기기 간 직접 통신(P2P) <em>Direct Device-to-Device (P2P) Chat</em></h2>
+      <div class="ko">
+        <p>앱은 대화를 서버에 보관하는 방식이 아니라, 두 기기가 직접 연결되는 <strong>P2P(peer-to-peer) 방식</strong>으로 동작합니다.</p>
+        <ul>
+          <li><strong>초대와 수락</strong>: QR 코드나 초대 링크로 연결을 요청하면 유효시간이 표시되고, 상대방이 <em>수락 · 거절 · 차단</em> 중에서 선택합니다. 상대가 수락하기 전에는 어떤 연결도 만들어지지 않습니다.</li>
+          <li><strong>연결 설정 정보</strong>: 연결을 맺기 위해 초대 정보와 연결 설정에 필요한 최소한의 신호 정보가 일시적으로 중계될 수 있으나, 이 정보는 연결을 돕기 위한 용도로만 쓰이고 대화 내용이나 파일을 포함하지 않으며 서버에 보관되지 않습니다.</li>
+          <li><strong>직접 전송</strong>: 연결된 뒤에는 메시지와 파일이 두 기기 사이에서 직접 오갑니다. 대화 내용과 전송 파일은 개발자 서버를 거쳐 저장되지 않습니다.</li>
+          <li><strong>파일 수신</strong>: 상대가 보낸 파일은 수신 요청 카드로 표시되며, 이용자가 <em>받기</em>를 눌러야만 기기에 저장됩니다. 거절하면 파일은 받지 않습니다.</li>
+          <li><strong>차단</strong>: 상대를 차단하면 이후 그 상대의 요청을 구분할 수 없게 처리됩니다. 차단 목록은 기기에만 저장됩니다.</li>
+        </ul>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>The App does not store conversations on a server. It works <strong>peer-to-peer (P2P)</strong>: your two devices connect directly.</p>
+        <ul>
+          <li><strong>Invite and accept</strong>: when you request a chat with a QR code or invite link, a validity timer is shown and the other person chooses <em>Accept</em>, <em>Decline</em>, or <em>Block</em>. No connection is made until they accept.</li>
+          <li><strong>Connection setup</strong>: to establish the connection, an invite and the minimum signalling information needed may be relayed temporarily. It is used only to help the devices connect, does not contain your messages or files, and is not retained on a server.</li>
+          <li><strong>Direct transfer</strong>: once connected, messages and files travel directly between the two devices. They are not stored on our servers.</li>
+          <li><strong>Receiving files</strong>: a file from the other person appears as a receive request card. The file is saved to your device only when you tap <em>Accept</em>; if you decline, it is not received.</li>
+          <li><strong>Blocking</strong>: when you block someone, their later requests are handled so they cannot be distinguished from a normal decline. Your block list is kept only on your device.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="s4">
+      <h2><span class="num">4</span>기기에 저장되는 정보 <em>Information Kept on Your Device</em></h2>
+      <div class="ko">
+        <p>앱은 대화를 이어 가고 설정을 기억하기 위해 다음 정보를 <strong>이용자의 기기 안에만</strong> 저장합니다.</p>
+        <ul>
+          <li>주고받은 메시지와 대화 기록</li>
+          <li>받기로 선택한 파일</li>
+          <li>차단 목록, 화면 설정 등 앱 설정 값</li>
+        </ul>
+        <p>이 정보는 개발자 서버로 전송되지 않으며, 개발자는 이를 열람할 수 없습니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 함께 삭제됩니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>To continue conversations and remember your settings, the App keeps the following <strong>only on your device</strong>.</p>
+        <ul>
+          <li>Messages and conversation history</li>
+          <li>Files you chose to receive</li>
+          <li>Your block list and app settings</li>
+        </ul>
+        <p>This information is not sent to our servers and we cannot see it. It is removed when you uninstall the App or clear its data in your device settings.</p>
+      </div>
+    </section>
+
+    <section id="s5">
+      <h2><span class="num">5</span>앱 권한 <em>App Permissions</em></h2>
+      <div class="ko">
+        <p>앱은 기능을 수행하는 데 필요한 권한만 요청합니다.</p>
+        <ul>
+          <li><strong>카메라</strong>: 상대방의 QR 코드를 스캔해 연결을 요청할 때 사용합니다.</li>
+          <li><strong>사진·파일 선택 및 저장</strong>: 파일을 전송하거나 받은 파일을 기기에 저장할 때 사용합니다.</li>
+          <li><strong>네트워크</strong>: 기기끼리 직접 연결하고 메시지와 파일을 주고받을 때 사용합니다.</li>
+        </ul>
+        <p>권한은 이용자가 선택한 기능을 사용할 때만 요청하며, 허용하지 않아도 해당 기능을 제외한 나머지 기능은 사용할 수 있습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>The App requests only the permissions it needs to work.</p>
+        <ul>
+          <li><strong>Camera</strong>: to scan the other person's QR code when requesting a connection.</li>
+          <li><strong>Photo and file selection/saving</strong>: to send a file or save a received file to your device.</li>
+          <li><strong>Network</strong>: to connect devices directly and exchange messages and files.</li>
+        </ul>
+        <p>Permissions are requested only when you use the feature that needs them. If you decline, the rest of the App still works.</p>
+      </div>
+    </section>
+
+    <section id="s6">
+      <h2><span class="num">6</span>광고 및 제3자 서비스 <em>Advertising and Third Parties</em></h2>
+      <div class="ko">
+        <p>현재 앱에는 <strong>광고가 포함되어 있지 않으며</strong>, 광고 SDK나 이용자 행태 분석 도구를 사용하지 않습니다.</p>
+        <p>개발자는 앱을 더 나은 방식으로 제공하기 위해 추후 광고를 추가할 수 있습니다. 광고를 도입하는 경우, 광고 SDK가 처리하는 정보의 종류와 목적을 이 방침에 미리 반영하고 시행일을 갱신해 게시합니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>The App <strong>does not currently include advertising</strong> and does not use any advertising SDK or analytics tool.</p>
+        <p>We may add advertising in the future to keep improving the service. If we do, we will first update this policy with the types of information the advertising SDK handles and the purposes, and publish it with a new effective date.</p>
+      </div>
+    </section>
+
+    <section id="s7">
+      <h2><span class="num">7</span>보관 기간과 삭제 <em>Retention and Deletion</em></h2>
+      <div class="ko">
+        <p>개발자는 대화 내용과 전송 파일을 서버에 보관하지 않으므로, 개발자가 보관하는 정보가 없고 개발자에게 삭제를 요청할 데이터도 없습니다.</p>
+        <ul>
+          <li>기기에 저장된 대화 기록·파일·설정: <em>설정 → 앱 → 시크릿톡 → 저장공간 → 데이터 삭제</em>로 지울 수 있습니다.</li>
+          <li>앱을 삭제하면 기기에 저장된 대화 기록과 파일도 함께 삭제됩니다.</li>
+          <li>채팅방에서 나가거나 연결을 종료하면 해당 연결은 끊기며, 이후 상대와 새로 연결하려면 다시 초대와 수락이 필요합니다.</li>
+        </ul>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>We do not keep your messages or transferred files on a server, so we hold no information about you and there is nothing to request deletion of from us.</p>
+        <ul>
+          <li>Conversation history, files, and settings on your device: <em>Settings → Apps → SecretTalk → Storage → Clear data</em>.</li>
+          <li>Uninstalling the App removes the conversation history and files stored on your device.</li>
+          <li>Leaving a chat or ending the connection closes it; to reconnect later, a new invite and acceptance are needed.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="s8">
+      <h2><span class="num">8</span>아동의 개인정보 <em>Children's Privacy</em></h2>
+      <div class="ko">
+        <p>앱은 만 18세 이상 이용자를 대상으로 하며, 만 18세 미만 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 의도적으로 수집하지 않습니다. 앱은 계정을 만들지 않고 개인정보를 요구하지 않으므로, 아동이 이용하더라도 개발자가 수집하는 개인정보는 없습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>The App is intended for users aged 18 and over and is not directed to children under 18. We do not knowingly collect personal information from children. Because the App has no account and asks for no personal details, we collect no personal information from any user, including children.</p>
+      </div>
+    </section>
+
+    <section id="s9">
+      <h2><span class="num">9</span>보안 <em>Security</em></h2>
+      <div class="ko">
+        <p>앱은 대화 내용과 파일을 서버에 보관하지 않으므로, 보관 과정에서 대화가 노출될 위험을 두지 않습니다. 상대를 수락하기 전에는 연결이 만들어지지 않으며, 차단과 거절 기능으로 원치 않는 요청을 거부할 수 있습니다.</p>
+        <p>다만 앱을 통해 주고받는 정보는 연결된 상대방의 기기에 저장되고, 상대방이 화면을 캡처하거나 내용을 전달할 수 있습니다. 비밀번호, 결제 정보처럼 민감한 정보는 보내기 전에 한 번 더 확인해 주세요. 또한 어떤 기술도 완전한 보안을 보장할 수는 없습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>Because the App does not store messages or files on a server, there is no stored copy on our side to be exposed. No connection is made before the other person accepts, and the block and decline options let you refuse unwanted requests.</p>
+        <p>However, information you exchange through the App is stored on the other person's device, and the other person can capture their screen or forward what they received. Please think twice before sending sensitive details such as passwords or payment information. No method of transmission or storage is completely secure.</p>
+      </div>
+    </section>
+
+    <section id="s10">
+      <h2><span class="num">10</span>방침의 변경 <em>Changes to This Policy</em></h2>
+      <div class="ko">
+        <p>이 방침이 바뀌면 이 페이지에 개정된 내용과 시행일을 게시합니다. 이용자에게 중요한 변경이 있는 경우 앱 업데이트 또는 Google Play 스토어 등록정보를 통해 알릴 수 있습니다. 현재 시행일은 2026-12-20입니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>If this policy changes, we will post the revised policy and its effective date on this page. For material changes we may also notify you through an app update or the Google Play store listing. The current effective date is 2026-12-20.</p>
+      </div>
+    </section>
+
+    <section id="s11">
+      <h2><span class="num">11</span>문의처 <em>Contact</em></h2>
+      <div class="ko">
+        <p>개인정보 처리와 관련한 문의, 요청은 아래로 보내 주시기 바랍니다.</p>
+        <ul>
+          <li>개발자: 조봉기 (Bonggi Cho)</li>
+          <li>앱: 시크릿톡 - 기기직접 채팅 (SecretTalk - Private P2P Chat), 패키지 <code>com.cho.chat</code></li>
+          <li>이메일: <a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a></li>
+        </ul>
+        <p>확인하는 대로 답변드리겠습니다.</p>
+      </div>
+      <div class="en">
+        <span class="tag">English</span>
+        <p>For any question or request about this policy or your information, contact:</p>
+        <ul>
+          <li>Developer: Bonggi Cho (조봉기)</li>
+          <li>App: SecretTalk - Private P2P Chat (시크릿톡 - 기기직접 채팅), package <code>com.cho.chat</code></li>
+          <li>Email: <a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a></li>
+        </ul>
+        <p>We will reply as soon as we have reviewed your message.</p>
+      </div>
+    </section>
+    </main>
+
+    <footer>
+      <div class="links">
+        <a href="privacy-bbocam.html">뽀샤캠 / BboshaCam</a>
+        <a href="privacy-photo-read.html">사진 번역 및 음성 안내 / Photo Read</a>
+        <a href="privacy-mirror.html">심플 거울 / Simple Mirror</a>
+        <a href="privacy-presidents.html">세계 대통령 / World Presidents</a>
+        <a href="privacy-salah.html">مواقيت الصلاة / Salah Times</a>
+        <a href="privacy-what-to-eat.html">오늘 뭐 먹지 / What to eat</a>
+        <a href="privacy-chat.html">시크릿톡 / SecretTalk</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+      </div>
+      <div>© 2026 조봉기 (Bonggi Cho) · <a href="mailto:cho1036216@gmail.com">cho1036216@gmail.com</a></div>
+      <a class="totop" href="#top">↑ 맨 위로 / Back to top</a>
+    </footer>
+  </div>
+</body>
+</html>
