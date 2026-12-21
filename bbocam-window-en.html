@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selfie by a window: why your face turns dark (backlight fix, free Android camera)</title>
+  <meta name="description" content="A bright window behind you makes a selfie face a dark silhouette. Why it happens, a 5-step order to fix the light, and what BboshaCam (free Android camera app) does and does not do.">
+  <link rel="canonical" href="https://cho9199.github.io/bbocam-window-en.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/bbocam-window-en.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Selfie by a window: why your face turns dark — and the 5-step order">
+  <meta property="og:description" content="Backlight, metering and framing. BboshaCam free Android camera app.">
+  <meta property="og:url" content="https://cho9199.github.io/bbocam-window-en.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my face turn dark in front of a bright window?", "acceptedAnswer": {"@type": "Answer", "text": "The camera meters the whole frame. A bright window raises the average, so the camera dims the picture and the face goes dark. Turn so the window lights your face, or tap your face on the screen."}}, {"@type": "Question", "name": "Should I turn on the flash instead?", "acceptedAnswer": {"@type": "Answer", "text": "A phone flash is weak against a bright window and makes faces flat. Turning so the window lights the face works better."}}, {"@type": "Question", "name": "The window looks completely white in my photo.", "acceptedAnswer": {"@type": "Answer", "text": "That is normal: the camera is exposing for the face. Slightly white window, clear face is the right trade."}}, {"@type": "Question", "name": "What can BboshaCam do?", "acceptedAnswer": {"@type": "Answer", "text": "Free camera for selfies, travel views and daily photos; free filters and quick touch-ups; brightness, colour and skin-tone adjustments; dog and cat filters; day and night shooting. No manual ISO or exposure controls are listed, and there is no face reshaping."}}, {"@type": "Question", "name": "Does it need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Per Google Play the Data safety section shows no data collected and no data shared. The app is free with ads."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← All apps</a>
+    <span>Bonggi Cho · Android apps</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Free · Android · No account · No face reshaping</span>
+    <h1>Selfie by a window: why your face turns dark<span class="sub">A bright window behind the camera is not the problem — a bright window behind you is. A 5-step order to fix a backlit face with BboshaCam</span></h1>
+    <p>You sit down by a café window in the afternoon, the light looks perfect, you take a selfie — and the window is a glowing white rectangle while your face is a brown shadow. Nothing is broken. Phone cameras set exposure from the <b>whole frame</b>, and a bright window pulls that average up until the face is underexposed. <b>BboshaCam</b> is a free Android camera app for selfies, travel views and everyday shots; the method below uses only where you sit, where you tap and what you frame.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.bbocam">Open on Google Play</a>
+      <a class="btn ghost" href="#steps">See the 5 steps</a>
+    </p>
+    <p class="muted">Free with ads · No sign-up · No manual ISO or exposure controls listed · Day and night shooting</p>
+  </div>
+
+  <h2 id="why">Why a bright window makes faces dark</h2>
+  <p>A window on a bright day can be <b>ten times or more brighter</b> than a face indoors. The camera averages the light across the frame to choose one exposure for the whole picture. With a glowing window in the frame, the average jumps and the camera dims everything — the window still looks white, and the face, which only gets soft indoor light, goes nearly black. <b>The rule: expose for the face, not for the window.</b> A slightly over-bright window is normal and fine.</p>
+
+  <h2 id="steps">Five steps, in this order</h2>
+  <ol>
+    <li><b>Turn your back to the window.</b> Sit or stand so the light from the window falls on your face. If you want the window in the photo, turn 45° so it is at your side, not directly behind you.</li>
+    <li><b>Tap your face on the screen.</b> On most phones a tap sets focus and brightness at that point. Tapping the face alone revives a dark face in many shots.</li>
+    <li><b>Keep the window under half of the frame.</b> Close the curtain or lower the blind to line up the shot. If the curtain would make the room too dark, angle the phone so more of the dark room and less of the window is in frame.</li>
+    <li><b>Do not lift the phone up towards the window.</b> Shooting from below with the phone tilted up pulls more ceiling and window into the frame and puts the face in shadow. Hold the phone at eye level or slightly above.</li>
+    <li><b>Take 3–5 frames, then pick one.</b> Hands and people move. Choose the sharpest frame first, and only then open a free BboshaCam filter and a quick touch-up for brightness, colour or skin tone.</li>
+  </ol>
+
+  <h2>Window-light situations</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Situation</th><th>What happens</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td>Window behind you</td><td>Even, soft light on the face — the best window light</td><td>Shoot normally; step back if the background is too bright</td></tr>
+      <tr><td>Window behind the subject</td><td>The face becomes a silhouette</td><td>Turn around, or move the subject 1–2 steps sideways</td></tr>
+      <tr><td>Overcast day</td><td>The window becomes a soft, even light source</td><td>Stand 1–2 m from the window; the window light is gentler</td></tr>
+      <tr><td>Late afternoon sun</td><td>Direct light creates hard shadows</td><td>Use the curtain as a diffuser, or shoot with the sun at your side</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>What BboshaCam does and does not do</h2>
+  <ul>
+    <li><b>Does:</b> free camera for selfies, travel views and daily photos; free photo filters and quick touch-ups; brightness, colour and skin-tone adjustments; dog and cat filters; day and night shooting.</li>
+    <li><b>Varies by version:</b> shooting and editing features may vary by app version (the app listing says so).</li>
+    <li><b>Not listed:</b> manual ISO, shutter speed or exposure-compensation numbers. So the method above relies on where you sit, where you tap and how you frame.</li>
+    <li><b>No face reshaping:</b> the filters are for colour and mood, not for changing face shape.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Per its Google Play listing, there is no account or login, and the Data safety section shows <b>no data collected and no data shared</b>. The app is free and <b>contains ads</b>.</p>
+
+  <h2>FAQ</h2>
+  <p><b>Should I turn on the flash instead?</b><br>A phone flash is weak against a bright window and makes faces flat. Turning so the window lights the face works better.</p>
+  <p><b>The window looks completely white in my photo.</b><br>That is normal: the camera is exposing for the face. Slightly white window, clear face is the right trade.</p>
+  <p><b>Can I use a filter to save a dark photo?</b><br>Filters help a little, but brightening a dark face also amplifies noise. Fix the light first, filter last.</p>
+  <p class="muted">App: <a href="https://play.google.com/store/apps/details?id=io.cho.bbocam">BboshaCam — Google Play</a> · <a href="bbocam-indoor-en.html">Indoor selfies under office and café lights</a> · <a href="bbocam-selfie-guide.html">Night &amp; selfie skin-tone guide</a> · <a href="bbocam-snow-ko.html">한국어: 눈밭 사진 가이드</a></p>
+
+  <div class="note">
+    This page is about <b>BboshaCam</b>, a free Android camera app. App details are from its Google Play listing (updated 2026-11-10).<br><span class="muted">21 December 2026</span>
+  </div>
+</div>
+</body>
+</html>

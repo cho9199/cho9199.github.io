@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이력서 사진 용량 줄이기 100KB — 413×531 픽셀·3×4cm 증명사진 맞추기 (무료 Android)</title>
+  <meta name="description" content="온라인 이력서·지원서·원서접수에서 사진이 100KB·413×531 픽셀 제한에 걸릴 때, 접수처가 적은 용량·픽셀·형식을 순서대로 맞추는 5단계. 무료 Android 앱 사진 용량 줄이기(Photo Size Reducer) 사용법.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-100kb.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-100kb.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="이력서 사진 용량 줄이기 100KB — 413×531 픽셀·3×4cm 증명사진 맞추는 순서">
+  <meta property="og:description" content="접수처가 적은 용량·픽셀·형식을 맞추는 5단계. 기기 내 처리, 원본 미덮어쓰기, EXIF 제거.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-100kb.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "이력서 사진을 정확히 100KB로 맞춰야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 100KB 이하는 그보다 작으면 통과입니다. 100KB 프리셋으로 목표를 잡고 결과 파일이 그 아래인지 확인하세요."}}, {"@type": "Question", "name": "413×531 픽셀과 100KB를 둘 다 요구하면?", "acceptedAnswer": {"@type": "Answer", "text": "픽셀 칸에 413과 531을 넣고 용량 프리셋에서 100KB를 함께 고르면 됩니다."}}, {"@type": "Question", "name": "증명사진 3×4cm는 몇 픽셀인가요?", "acceptedAnswer": {"@type": "Answer", "text": "3:4 비율의 354×472 픽셀 정도가 흔한 예시입니다. 접수처마다 다르므로 사이트에 적힌 숫자를 그대로 따르세요."}}, {"@type": "Question", "name": "원본 사진이 사라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다."}}, {"@type": "Question", "name": "인터넷이 없어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다."}}, {"@type": "Question", "name": "사진에 찍힌 위치가 남나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환 과정에서 위치 정보(EXIF)가 제거됩니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 가입 없음 · 사진은 기기 안에서만 처리</span>
+    <h1>이력서 사진 용량 줄이기 100KB<span class="sub">지원서·원서접수·증명사진(3×4cm, 413×531) — 접수처가 적은 세 숫자를 순서대로 맞추는 5단계 (사진 용량 줄이기)</span></h1>
+    <p>온라인 이력서에 사진을 올리려는데 <b>“100KB 이하”</b>라는 문구가 떠 있어 한참 멈춰 선 적이 있을 겁니다. 지원서 접수 사이트가 <b>“413×531 픽셀”</b>을 요구할 수도 있습니다. 사진관에서 받은 증명사진이나 휴대폰으로 찍은 사진은 보통 수백 KB에서 수 MB라, 고르는 순간 “용량 초과”가 뜹니다. PC를 켜거나 사진을 다시 찍을 필요는 없습니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 KB와 픽셀을 지정하면 그 숫자에 맞는 새 파일을 만들어 주는 무료 Android 앱입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 원본을 덮어쓰지 않고 새 파일로 저장 · 변환은 인터넷 없이도 가능</p>
+  </div>
+
+  <h2 id="why">이력서·지원서 사진이 반려되는 세 가지 이유</h2>
+  <p>채용 사이트와 원서접수 사이트가 사진 파일을 검사할 때 보는 숫자는 하나가 아닙니다. <b>① 파일 용량(KB)</b>, <b>② 픽셀 크기(가로×세로)</b>, <b>③ 파일 형식(JPG·PNG 등)</b>입니다. “100KB 이하”만 적혀 있어도 픽셀 규정이 함께 붙는 경우가 많고, 셋 중 하나만 어긋나도 업로드가 거절됩니다. 그래서 <b>접수처가 적은 숫자를 읽고 → 그 숫자 그대로 앱에 넣는</b> 순서가 중요합니다.</p>
+  <p>특히 <b>스크린샷(PNG)</b>이나 <b>메신저로 주고받으며 다시 저장한 사진</b>은 생각보다 큽니다. 같은 화면인데도 PNG는 JPG보다 몇 배 무거울 수 있고, 카카오톡에서 받은 사진을 저장해 다시 올리면 원본과 다른 크기가 되어 있을 수 있습니다. 접수 직전에 원본을 새로 변환해 올리는 편이 안전합니다.</p>
+
+  <h2 id="steps">5단계 — 이 순서대로</h2>
+  <ol>
+    <li><b>접수처 문구를 먼저 읽습니다.</b> “100KB 이하”, “사진 3×4cm”, “413×531 픽셀”, “JPG”처럼 적힌 숫자와 형식을 메모합니다. 사이트마다 다르므로 <b>지원하는 사이트의 안내가 항상 우선</b>입니다.</li>
+    <li><b>앱에서 용량 프리셋을 고릅니다.</b> 100KB·200KB·300KB·500KB·1MB·2MB 버튼 중에서 접수처가 적은 숫자와 같거나 그보다 작은 값을 고릅니다. “정확히 100KB”가 아니라 “100KB 이하”이므로, 결과 파일이 100KB 아래로 나오는지만 확인하면 됩니다. 목록에 없는 숫자는 <b>직접 입력</b>합니다.</li>
+    <li><b>픽셀 규정이 있으면 가로×세로를 입력합니다.</b> 예를 들어 “413×531”을 요구하면 두 칸에 413과 531을 그대로 넣습니다. 픽셀 규정이 없으면 이 단계는 건너뜁니다.</li>
+    <li><b>변환하고 전후 용량을 확인합니다.</b> 앱이 품질과 해상도를 단계적으로 조정해 목표에 맞춥니다. 결과 화면의 <b>전 → 후 용량과 절감률</b>을 보고, 접수처 숫자 아래인지 확인합니다. 사진에 따라 목표를 맞추기 위해 <b>해상도가 낮아질 수 있습니다</b>.</li>
+    <li><b>원본은 그대로 두고 새 파일을 저장·첨부합니다.</b> 결과는 새 파일로 저장되며 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>촬영 위치 정보(EXIF)</b>가 제거됩니다. 저장한 파일을 폼에 올리거나 공유 버튼으로 바로 보냅니다.</li>
+  </ol>
+
+  <h2>접수처 문구별로 무엇을 고를까</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>접수처에 적힌 문구</th><th>앱에서 고를 것</th><th>함께 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>“사진 100KB 이하”</td><td class="num">100KB 프리셋</td><td>픽셀 규정이 있으면 함께 입력 · 해상도 저하 가능</td></tr>
+      <tr><td>“200KB 이하”</td><td class="num">200KB 프리셋</td><td>형식(JPG를 요구하는지)</td></tr>
+      <tr><td>“300KB 이하”</td><td class="num">300KB 프리셋</td><td>—</td></tr>
+      <tr><td>“500KB 이하”</td><td class="num">500KB 프리셋</td><td>여권·증명사진은 413×531 같은 픽셀 규정이 붙기도 함</td></tr>
+      <tr><td>“413×531 픽셀”</td><td class="num">픽셀 직접 지정</td><td>용량 제한이 함께 있으면 둘 다 설정</td></tr>
+      <tr><td>“JPG(또는 PNG)로 제출”</td><td class="num">형식 선택</td><td>PNG 스크린샷을 JPG·WebP로 바꾸면 더 여유가 생김</td></tr>
+      <tr><td>“250KB”, “1.5MB”처럼 목록에 없는 숫자</td><td>직접 입력</td><td>접수처 문구를 숫자 그대로 옮겨 적기</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표의 413×531은 접수처에서 흔히 쓰이는 예시 규격입니다. 실제 규격·용량은 지원하는 사이트의 안내를 따르세요.</p>
+
+  <h2>자주 하는 실수</h2>
+  <ul>
+    <li><b>픽셀만 맞추고 용량을 놓침</b> — “413×531, 100KB 이하”처럼 둘 다 요구하는 곳이 많습니다. 두 칸을 함께 채우세요.</li>
+    <li><b>“이하”를 “정확히”로 오해</b> — “100KB 이하”는 그보다 작으면 통과입니다. 결과 파일이 100KB 아래인지 전후 용량으로 확인하세요.</li>
+    <li><b>형식 불일치</b> — JPG를 받는 폼에 PNG를 올리면 용량이 작아도 거절될 수 있습니다.</li>
+    <li><b>메신저로 받은 사진을 그대로 사용</b> — 앱이 임의로 줄여 저장한 사본일 수 있습니다. 가능하면 원본 파일이나 새로 찍은 사진을 변환하세요.</li>
+    <li><b>원본을 지워 버림</b> — 이 앱은 원본을 덮어쓰지 않고 새 파일을 만듭니다. 원본은 그대로 남습니다.</li>
+  </ul>
+
+  <h2>여러 장 한 번에, 형식도 함께</h2>
+  <ul>
+    <li><b>일괄 변환:</b> 여러 지원서에 쓸 사진을 같은 목표로 한 번에 줄일 수 있습니다. <b>5장을 넘는 배치</b>는 짧은 광고를 보고 잠금을 풀 수 있습니다(앱 설명에 명시).</li>
+    <li><b>형식 변환:</b> JPG·PNG·WebP 중 필요한 형식으로 저장합니다. 스크린샷 PNG가 커서 막힐 때 JPG나 WebP로 바꾸면 같은 목표에 더 여유가 생깁니다.</li>
+    <li><b>전후 비교:</b> 변환 전후 용량과 절감률을 확인한 뒤 첨부합니다.</li>
+  </ul>
+
+  <h2>개인정보와 주의</h2>
+  <p>Google Play 페이지 기준으로 이 앱은 사진을 <b>기기 안에서만 처리</b>하고 서버로 올리지 않습니다. 가입과 로그인이 없고, 변환은 인터넷 연결 없이도 됩니다. 변환 과정에서 <b>위치 정보(EXIF)가 제거</b>되고, 원본 파일은 덮어쓰지 않으며 결과는 새 파일로 저장됩니다. Play 데이터 보안에는 <b>수집·공유하는 데이터 없음</b>으로 표시되어 있습니다. 무료 앱이라 <b>광고가 포함</b>되어 있고, 5장을 넘는 일괄 변환은 광고를 보고 열 수 있습니다. 사진에 따라 해상도가 낮아질 수 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>이력서 사진을 정확히 100KB로 맞춰야 하나요?</b><br>아니요. “100KB 이하”는 그보다 작으면 통과입니다. 100KB 프리셋으로 목표를 잡고 결과 파일이 그 아래인지 확인하세요.</p>
+  <p><b>413×531 픽셀과 100KB를 둘 다 요구하면 어떻게 하나요?</b><br>픽셀 칸에 413과 531을 넣고, 용량 프리셋에서 100KB를 함께 고르면 됩니다.</p>
+  <p><b>증명사진 3×4cm는 몇 픽셀인가요?</b><br>비율이 3:4인 354×472 픽셀 정도가 흔한 예시입니다. 다만 접수처마다 적는 숫자가 다르므로 <b>사이트에 적힌 픽셀·cm를 그대로 따르세요</b>.</p>
+  <p><b>원본 사진이 사라지나요?</b><br>아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다.</p>
+  <p><b>인터넷이 없어도 되나요?</b><br>변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다.</p>
+  <p><b>사진에 찍힌 위치가 남나요?</b><br>변환 과정에서 위치 정보(EXIF)가 제거됩니다.</p>
+  <p class="muted">앱 소개: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer — Google Play</a> · <a href="uploadready-ko.html">사진 용량 500KB·100KB 줄이기 (여권·운전면허·이력서)</a> · <a href="uploadready-ko-gov.html">공공기관·비자 100~500KB</a> · <a href="uploadready-ko-2mb.html">1MB·2MB 제한</a></p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(Photo Size Reducer)</b> 앱을 소개합니다. 앱 정보는 Google Play 페이지(2026년 11월 26일 업데이트) 기준입니다.<br><span class="muted">2026년 12월 21일</span>
+  </div>
+</div>
+</body>
+</html>

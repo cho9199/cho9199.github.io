@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>해외 셀프 주문 키오스크·메뉴판 사진 번역 — 알레르기·매운맛·채식 표시 읽기 (포토리드, 무료 Android)</title>
+  <meta name="description" content="해외 식당의 셀프 주문 키오스크와 작은 글씨 메뉴판을 사진 한 장으로 읽는 방법. 알레르기 안내, 매운맛 단계, 채식 표시, 옵션·추가금 용어를 정리했습니다. 포토리드(Photo Read) 4단계 사용법.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ko-kiosk.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko-kiosk.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="해외 셀프 주문 키오스크와 메뉴판, 사진 한 장으로 읽기">
+  <meta property="og:description" content="알레르기·매운맛·채식 표시와 주문 화면 옵션을 읽는 포토리드 사용법.">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ko-kiosk.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "포토리드는 어떤 언어를 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한국어, 영어, 중국어, 일본어 4개 언어입니다."}}, {"@type": "Question", "name": "인터넷이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "그 언어를 처음 쓸 때만 언어 파일을 내려받기 위해 필요합니다. 이후 인식과 번역은 기기 안에서 처리됩니다."}}, {"@type": "Question", "name": "사진이 흐리면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "메뉴판을 수직으로 들고 빛이 반사되지 않는 각도에서 가까이 찍으세요. 잘 안 되면 한 줄씩 나눠 찍습니다."}}, {"@type": "Question", "name": "알레르기 확인에 믿어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "참고용입니다. 알레르기가 있다면 번역 결과만 믿지 말고 매장 직원에게 한 번 더 확인하세요."}}, {"@type": "Question", "name": "개인정보가 서버로 가나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 사진과 인식한 글자는 기기 안에서만 처리되고, Play 데이터 보안에 수집·공유하는 데이터 없음으로 표시되어 있습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 4개 언어(한·영·중·일) · 기기 내 처리</span>
+    <h1>해외 셀프 주문 키오스크와 메뉴판, 사진 한 장으로 읽기<span class="sub">알레르기·매운맛·채식 표시와 주문 화면의 옵션 — 해외 식당에서 못 읽어 당황하지 않는 포토리드 사용법</span></h1>
+    <p>해외 식당에서 종이 메뉴판을 받았는데 글씨가 너무 작거나, 셀프 주문 키오스크 화면에 영어·중국어·일본어만 떠 있으면 주문 버튼 앞에서 멈추게 됩니다. 특히 <b>알레르기 유발 재료, 매운맛 단계, 채식 여부, 사이즈와 추가금</b>처럼 잘못 고르면 곤란한 항목이 작은 글씨로 적혀 있습니다. <b>포토리드(Photo Read)</b>는 사진 속 글자를 찾아 번역하고 읽어 주는 무료 Android 앱입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">4단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 사진과 인식한 글자는 기기 안에서만 처리</p>
+  </div>
+
+  <h2 id="what">이런 화면에서 씁니다</h2>
+  <ul>
+    <li><b>셀프 주문 키오스크:</b> 메뉴 이름, 사이즈(Regular/Large), 옵션(Extra shot, No ice), 추가금 문구.</li>
+    <li><b>종이 메뉴판의 작은 글씨:</b> 재료 설명, 요리 방식, 원산지 표시.</li>
+    <li><b>알레르기 안내:</b> “Contains milk, nuts, gluten” 같은 경고 문구.</li>
+    <li><b>매운맛·채식 표시:</b> Spicy level, Mild, Vegetarian, Vegan 같은 한 단어.</li>
+    <li><b>테이크아웃·홀·영업시간:</b> Takeout, Dine-in, “Last order” 안내.</li>
+  </ul>
+
+  <h2 id="steps">4단계 — 이 순서대로</h2>
+  <ol>
+    <li><b>읽을 언어를 고릅니다.</b> 예를 들어 한국어를 선택합니다. 지원 언어는 <b>한국어·영어·중국어·일본어 4개</b>입니다.</li>
+    <li><b>글자에 카메라를 맞춰 사진을 찍습니다.</b> 화면이나 메뉴판이 <b>정면으로, 흔들리지 않게</b>, 빛이 반사되지 않게 찍습니다. 글자가 잘려 보이면 한 줄씩 나눠 찍어도 됩니다.</li>
+    <li><b>번역 결과를 확인하고 [OK]를 누릅니다.</b> 인식한 글자와 번역을 화면에서 읽고 틀린 부분이 없는지 확인합니다.</li>
+    <li><b>짧은 광고 뒤 번역문을 소리 내어 읽어 줍니다.</b> 큰 버튼과 단순한 화면이라 손이 바쁠 때도 확인하기 쉽습니다.</li>
+  </ol>
+  <p class="muted">처음 그 언어를 쓸 때는 언어 파일을 내려받기 위해 인터넷이 필요합니다. 이후 인식과 번역은 기기 안에서 처리됩니다.</p>
+
+  <h2>메뉴·키오스크에서 자주 만나는 표시</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>화면에 보이는 말</th><th>뜻</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>Allergy notice / Contains …</td><td>알레르기 안내 · … 함유</td><td>땅콩·견과·우유·메밀 등 재료를 확인</td></tr>
+      <tr><td>Spicy / Mild / Extra spicy</td><td>매운맛 단계</td><td>“레벨” 숫자가 있으면 1단계인지 확인</td></tr>
+      <tr><td>Vegetarian / Vegan</td><td>채식 / 비건</td><td>올리브오일인지 육수인지 다를 수 있음</td></tr>
+      <tr><td>Gluten-free</td><td>글루텐 프리</td><td>조리 공간 오염 가능성은 별도 안내 확인</td></tr>
+      <tr><td>Grilled / Fried / Steamed</td><td>구이 / 튀김 / 찜</td><td>조리법에 따라 기름·소금 양이 다름</td></tr>
+      <tr><td>Regular / Large / Extra</td><td>기본 / 큰 사이즈 / 추가</td><td>추가금(Extra charge)이 붙는지 확인</td></tr>
+      <tr><td>Takeout / Dine-in</td><td>포장 / 매장 식사</td><td>키오스크 첫 화면에서 선택하는 경우가 많음</td></tr>
+      <tr><td>No ice / Less ice / Extra shot</td><td>얼음 없이 / 적게 / 샷 추가</td><td>옵션 선택 화면에서 놓치기 쉬움</td></tr>
+      <tr><td>Sold out / Seasonal / Limited</td><td>품절 / 계절 메뉴 / 한정</td><td>버튼이 비활성일 수 있음</td></tr>
+      <tr><td>Last order / Break time</td><td>마지막 주문 / 휴식 시간</td><td>입장 전에 문 앞 안내문 확인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">위 표기는 일반적인 예시이며 식당·국가마다 다릅니다. 알레르기가 있다면 번역 결과만 믿지 말고 매장 직원에게 한 번 더 확인하세요.</p>
+
+  <h2>정직하게 말하는 한계</h2>
+  <ul>
+    <li><b>지원 언어가 4개</b>(한국어·영어·중국어·일본어)로 한정됩니다.</li>
+    <li><b>흐린 사진과 손글씨</b>는 인식 정확도가 떨어집니다(앱 설명에 명시).</li>
+    <li>기기에 따라 <b>소리 내어 읽기용 음성 데이터</b>를 설정에서 설치해야 할 수 있습니다.</li>
+    <li>앱은 <b>광고를 포함</b>하며, 번역문 읽어 주기는 짧은 광고 뒤에 나옵니다.</li>
+    <li>번역은 참고용입니다. 결제 전 금액·옵션은 키오스크 화면의 숫자를 직접 확인하세요.</li>
+  </ul>
+
+  <h2>개인정보</h2>
+  <p>앱 설명과 Google Play 페이지 기준으로 <b>찍은 사진과 인식한 글자는 기기 안에서만 처리</b>되고 서버로 전송되지 않습니다. 회원가입이 없고, Play 데이터 보안에는 <b>수집·공유하는 데이터 없음</b>으로 표시되어 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>인터넷이 필요한가요?</b><br>그 언어를 처음 쓸 때만 언어 파일을 받으려고 필요합니다. 이후에는 기기에서 인식·번역합니다.</p>
+  <p><b>사진이 흐리면 어떻게 하나요?</b><br>메뉴판을 수직으로 들고 빛이 반사되지 않는 각도에서 가까이 찍으세요. 잘 안 되면 한 줄씩 나눠 찍습니다.</p>
+  <p><b>어디서 받나요?</b><br>Google Play에서 <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">포토리드(Photo Read)</a>를 검색하는 것이 가장 빠릅니다. 더 많은 가이드: <a href="photoread-ko.html">해외여행 메뉴판·표지판</a> · <a href="photoread-ko-cosmetics.html">화장품·영양제 성분표</a> · <a href="photoread-ja.html">日本語ガイド</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>포토리드(Photo Read)</b> 앱을 소개합니다. 앱 정보는 Google Play 페이지(2026년 11월 22일 업데이트) 기준입니다.<br><span class="muted">2026년 12월 21일</span>
+  </div>
+</div>
+</body>
+</html>
