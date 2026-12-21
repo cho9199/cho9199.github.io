@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커뮤니티·중고거래·블로그 사진 첨부 — 용량 줄이기와 위치정보(EXIF) 제거 (무료 Android)</title>
+  <meta name="description" content="동호회 카페·지역 커뮤니티·중고거래·블로그에 사진을 올릴 때 걸리는 용량 제한을 맞추는 5단계. 100KB~2MB 프리셋, 픽셀 지정, 변환 시 위치정보(EXIF) 제거, 기기 내 처리. 사진 용량 줄이기(Photo Size Reducer) 사용법.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-community.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-community.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="커뮤니티·중고거래·블로그 첨부 사진 — 용량 줄이기와 위치정보(EXIF) 제거">
+  <meta property="og:description" content="게시판 용량 제한을 맞추는 5단계와 변환 시 위치정보 제거. 기기 내 처리, 원본 미덮어쓰기.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-community.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "게시판에 2MB 이하라고만 적혀 있으면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "2MB 프리셋을 고르고 결과 파일이 2MB 아래인지 전후 용량으로 확인하세요. 픽셀 규정이 있으면 함께 입력합니다."}}, {"@type": "Question", "name": "위치정보(EXIF)가 정말 사라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환 과정에서 위치 정보가 제거된 새 파일이 만들어집니다. 원본 파일은 그대로 남으니 공유할 때는 변환된 파일을 쓰세요."}}, {"@type": "Question", "name": "스크린샷 PNG가 너무 큽니다.", "acceptedAnswer": {"@type": "Answer", "text": "PNG를 JPG나 WebP로 바꿔 저장하면 같은 목표에 더 여유가 생깁니다."}}, {"@type": "Question", "name": "사진이 몇 장이든 한 번에 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "일괄 변환이 되지만 5장을 넘는 배치는 짧은 광고를 본 뒤 이용할 수 있습니다."}}, {"@type": "Question", "name": "인터넷이 없어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다."}}, {"@type": "Question", "name": "원본 사진이 사라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 가입 없음 · 사진은 기기 안에서만 처리 · 위치정보(EXIF) 제거</span>
+    <h1>커뮤니티·중고거래·블로그 첨부 사진, 용량 줄이고 위치정보 지우기<span class="sub">게시판이 “파일이 너무 큽니다”라며 막을 때 — 목표 크기 확인부터 새 파일 저장까지 5단계 (사진 용량 줄이기)</span></h1>
+    <p>동호회 카페, 지역 커뮤니티, 중고거래 앱, 블로그에 사진을 올리는데 <b>“첨부 가능한 용량을 초과했습니다”</b>라는 문구가 뜬 적이 있을 겁니다. 휴대폰으로 찍은 사진 한 장은 보통 수 MB라, 게시판이 정한 숫자를 넘기기 쉽습니다. 또 <b>사진 파일에는 촬영 위치와 기기 정보(EXIF)</b>가 함께 들어 있어, 집이나 직장 근처에서 찍은 사진을 그대로 올리는 게 부담스러울 때도 있습니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 원하는 KB로 줄이고 변환 과정에서 위치정보를 제거해 <b>새 파일</b>로 저장하는 무료 Android 앱입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 원본을 덮어쓰지 않고 새 파일로 저장 · 변환은 인터넷 없이도 가능</p>
+  </div>
+
+  <h2 id="why">게시판이 보는 세 가지: 용량·픽셀·형식</h2>
+  <p>게시판마다 안내 문구는 다르지만 실제로 확인하는 숫자는 비슷합니다. <b>① 파일 용량(KB·MB)</b>, <b>② 가로×세로 픽셀</b>, <b>③ 파일 형식(JPG·PNG 등)</b>입니다. “2MB 이하”만 적혀 있어도 사진 크기가 너무 크면 자동으로 줄여 저장하거나 거절하는 곳이 있고, 프로필·썸네일은 픽셀을 따로 요구하기도 합니다. 그래서 <b>게시판 안내에 적힌 숫자를 먼저 읽고 → 그 숫자를 앱에 그대로 넣는</b> 순서가 가장 빠릅니다.</p>
+  <p><b>스크린샷(PNG)</b>은 특히 주의하세요. 같은 내용이어도 PNG는 JPG보다 몇 배 무거울 수 있습니다. 또 메신저로 주고받으며 다시 저장한 사진은 원본과 크기·용량이 달라져 있을 수 있으니, 올리기 직전에 원본이나 새로 찍은 사진을 변환하는 편이 안전합니다.</p>
+
+  <h2 id="steps">5단계 — 이 순서대로</h2>
+  <ol>
+    <li><b>게시판 안내를 먼저 읽습니다.</b> “1MB 이하”, “2MB까지”, “가로 1000px 권장”, “JPG만 가능”처럼 적힌 숫자와 형식을 확인합니다. 게시판마다 다르므로 <b>그 게시판의 안내가 항상 우선</b>입니다.</li>
+    <li><b>앱에서 용량 프리셋을 고릅니다.</b> 100KB·200KB·300KB·500KB·1MB·2MB 버튼 중에서 게시판이 적은 숫자와 같거나 더 작은 값을 고릅니다. 목록에 없는 숫자는 <b>직접 입력</b>합니다.</li>
+    <li><b>픽셀 규정이 있으면 가로×세로를 입력합니다.</b> 프로필 사진이나 썸네일처럼 크기를 따로 정한 곳은 두 칸에 숫자를 넣습니다. 픽셀 규정이 없으면 이 단계는 건너뜁니다.</li>
+    <li><b>변환하고 전후 용량을 확인합니다.</b> 앱이 품질과 해상도를 단계적으로 조정해 목표에 맞추고 <b>전 → 후 용량과 절감률</b>을 보여 줍니다. 사진에 따라 목표를 맞추기 위해 <b>해상도가 낮아질 수 있습니다</b>.</li>
+    <li><b>새 파일을 저장하거나 공유합니다.</b> 결과는 새 파일로 저장되며 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>촬영 위치 정보(EXIF)</b>가 제거됩니다. 저장한 파일을 게시판에 첨부하거나 공유 버튼으로 바로 보냅니다.</li>
+  </ol>
+
+  <h2>상황별로 무엇을 고를까</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>올리는 곳</th><th>앱에서 고를 것 (예시)</th><th>함께 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>동호회·지역 카페 게시판</td><td class="num">1MB 또는 2MB</td><td>게시판 안내에 적힌 숫자 우선</td></tr>
+      <tr><td>중고거래 상품 사진</td><td class="num">500KB 또는 1MB</td><td>상품 상태가 보이도록 해상도 저하 확인</td></tr>
+      <tr><td>블로그·SNS 첨부</td><td class="num">1MB</td><td>형식(JPG·WebP)과 화질</td></tr>
+      <tr><td>프로필·썸네일</td><td class="num">200KB 이하 + 픽셀 지정</td><td>정사각형 등 비율 규정</td></tr>
+      <tr><td>메신저·이메일 첨부</td><td class="num">1MB 또는 2MB</td><td>받는 사람이 원본 화질을 필요로 하는지</td></tr>
+      <tr><td>안내에 없는 숫자(예: 700KB)</td><td>직접 입력</td><td>안내 문구를 숫자 그대로 옮기기</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표의 값은 흔한 예시일 뿐입니다. 실제 제한은 올리는 게시판·앱의 안내를 따르세요.</p>
+
+  <h2>위치정보(EXIF), 왜 신경 써야 하나</h2>
+  <p>스마트폰 사진에는 눈에 보이지 않는 <b>EXIF</b> 정보가 들어 있습니다. 촬영한 위치(GPS), 기기 종류, 촬영 시각, 때로는 카메라 설정까지 함께 저장됩니다. 집에서 찍은 사진을 그대로 공개 게시판에 올리면 <b>사진만으로 동네나 동선이 드러날 수 있습니다</b>. 이 앱은 변환 과정에서 <b>위치정보를 제거한 새 파일</b>을 만듭니다. 다만 <b>원본 파일 자체는 그대로 남으므로</b>, 원본까지 공유하지 않도록 주의하세요. 변환하지 않은 원본을 그대로 올리면 위치정보가 그대로 남습니다.</p>
+
+  <h2>여러 장 한 번에, 형식도 함께</h2>
+  <ul>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 줄일 수 있습니다. <b>5장을 넘는 배치</b>는 짧은 광고를 보고 잠금을 풀 수 있습니다(앱 설명에 명시).</li>
+    <li><b>형식 변환:</b> JPG·PNG·WebP 중 필요한 형식으로 저장합니다. 스크린샷 PNG가 커서 막힐 때 JPG나 WebP로 바꾸면 같은 목표에 더 여유가 생깁니다.</li>
+    <li><b>전후 비교:</b> 변환 전후 용량과 절감률을 보고 첨부합니다.</li>
+  </ul>
+
+  <h2>개인정보와 주의</h2>
+  <p>Google Play 페이지 기준으로 이 앱은 사진을 <b>기기 안에서만 처리</b>하고 서버로 올리지 않습니다. 가입과 로그인이 없고, 변환은 인터넷 연결 없이도 됩니다. 변환 과정에서 <b>위치 정보(EXIF)가 제거</b>되고, 원본 파일은 덮어쓰지 않으며 결과는 새 파일로 저장됩니다. Play 데이터 보안에는 <b>수집·공유하는 데이터 없음</b>으로 표시되어 있습니다. 무료 앱이라 <b>광고가 포함</b>되어 있고, 5장을 넘는 일괄 변환은 광고를 보고 열 수 있습니다. 사진에 따라 해상도가 낮아질 수 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>게시판에 “2MB 이하”라고만 적혀 있어요.</b><br>2MB 프리셋을 고르고 결과 파일이 2MB 아래로 나오는지 확인하세요. 픽셀 규정이 따로 있으면 함께 입력합니다.</p>
+  <p><b>위치정보가 정말 사라지나요?</b><br>변환 과정에서 위치 정보(EXIF)가 제거된 새 파일이 만들어집니다. 원본 파일은 그대로 남으니 공유할 때는 변환된 파일을 쓰세요.</p>
+  <p><b>스크린샷이 너무 커요.</b><br>PNG를 JPG나 WebP로 바꿔 저장하면 같은 목표에 더 여유가 생깁니다.</p>
+  <p><b>사진이 몇 장이든 한 번에 되나요?</b><br>일괄 변환이 되지만 5장을 넘는 배치는 짧은 광고를 본 뒤 이용할 수 있습니다.</p>
+  <p><b>인터넷이 없어도 되나요?</b><br>변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다.</p>
+  <p><b>원본이 사라지나요?</b><br>아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다.</p>
+  <p class="muted">앱 소개: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer — Google Play</a> · <a href="uploadready-ko.html">사진 용량 500KB·100KB 줄이기 (여권·운전면허·이력서)</a> · <a href="uploadready-ko-gov.html">공공기관·비자 100~500KB</a> · <a href="uploadready-ko-2mb.html">1MB·2MB 제한</a> · <a href="uploadready-ko-100kb.html">이력서 사진 100KB</a></p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(Photo Size Reducer)</b> 앱을 소개합니다. 앱 정보는 Google Play 페이지(2026년 11월 26일 업데이트) 기준입니다.<br><span class="muted">2026년 12월 21일</span>
+  </div>
+</div>
+</body>
+</html>
