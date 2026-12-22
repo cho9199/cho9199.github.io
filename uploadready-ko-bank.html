@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>통장사본·신분증 사본 사진 300KB·1000px로 줄이기 — 픽셀 먼저, KB 나중 (사진 용량 줄이기, 무료 Android)</title>
+  <meta name="description" content="회사 입사 서류·계약·보험 청구에 내는 통장사본·신분증 사본 사진을 300KB·1000px에 맞추는 5단계. 픽셀 먼저 KB 나중, 새 파일 저장, 위치정보(EXIF) 제거, 기기 내 처리·오프라인. 사진 용량 줄이기(Photo Size Reducer) 사용 안내.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-bank.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-bank.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="통장사본·신분증 사본 제출용 사진 300KB·1000px로 줄이기">
+  <meta property="og:description" content="제출처의 픽셀·KB·형식을 순서대로 맞추는 5단계, 용도별 표, EXIF 위치 제거와 민감 서류 주의사항.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-bank.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "300KB보다 작아야 하나요, 정확히 300KB여야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "“300KB 이하”라면 300KB보다 가볍기만 하면 됩니다. 300KB 프리셋을 고르고 결과가 그 이하인지 확인하세요."}}, {"@type": "Question", "name": "통장사본 사진에서 위치정보가 정말 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환 과정에서 위치정보가 제거된 새 파일이 만들어집니다. 원본은 그대로 남으니 제출할 때는 변환된 새 파일을 올리세요."}}, {"@type": "Question", "name": "신분증의 계좌번호를 가릴 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "가림 기능은 앱 안내에 없습니다. 필요하면 다른 편집 앱에서 먼저 가린 뒤, 이 앱으로 픽셀과 KB를 맞추세요."}}, {"@type": "Question", "name": "원본 사진이 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다."}}, {"@type": "Question", "name": "인터넷 없이도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환은 기기 안에서 이루어져 오프라인에서도 됩니다. 설치는 Google Play를 통해 합니다."}}, {"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "일괄 변환이 되며, 5장을 넘는 일괄 변환은 짧은 광고를 본 뒤 이용합니다."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play에서 Photo Size Reducer(사진 용량 줄이기)를 검색하거나 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 기기 내 처리 · 오프라인 · 위치정보(EXIF) 제거 · 원본 덮어쓰기 없음</span>
+    <h1>통장사본·신분증 사본 제출용 사진, 300KB·1000px로 줄이기<span class="sub">픽셀 먼저, KB 나중 — 입사 서류·계약·보험 청구 제출 전에 새 파일로 저장하는 5단계 (사진 용량 줄이기 · Photo Size Reducer)</span></h1>
+    <p>입사 서류, 계약 체결, 보험·카드사 청구, 학원·자격증 등록을 온라인으로 할 때 <b>통장사본이나 신분증 사본</b>을 사진으로 찍어 올리라고 합니다. 그런데 휴대폰으로 찍은 사진은 보통 몇 MB라서 “300KB 이하” 같은 안내에 걸리고, 그대로 올리면 사진 속에 <b>촬영 위치·기기 정보(EXIF)</b>까지 함께 올라갑니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 무료 Android 앱으로, 안내에 적힌 <b>KB·픽셀</b> 숫자를 그대로 입력하면 사진을 그 크기에 맞춘 <b>새 파일</b>로 저장하며, 변환 과정에서 <b>위치정보(EXIF)를 제거</b>합니다. 사진은 기기 안에서만 처리되고 인터넷 없이도 됩니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입·로그인 없음 · 원본 덮어쓰기 없음(새 파일 저장) · 변환은 오프라인 가능</p>
+  </div>
+
+  <h2 id="why">서류 제출처가 확인하는 세 가지</h2>
+  <p>제출처마다 문구는 달라도 실제로 확인하는 숫자는 비슷합니다: <b>① 파일 용량(KB), ② 가로×세로 픽셀, ③ 파일 형식(JPG·PNG 등)</b>. “300KB 이하”만 적혀 있어도 가로세로가 너무 작으면 글자가 안 보인다고 반려될 수 있고, 반대로 픽셀만 맞추고 KB를 안 맞추면 용량 초과로 막힙니다. 순서는 <b>제출처의 안내를 읽고 → 픽셀을 먼저 입력 → KB를 그다음에 맞추는 것</b>입니다.</p>
+  <p><b>사진 그대로 올리지 마세요:</b> 휴대폰 사진에는 촬영 위치(GPS), 기기 모델, 촬영 시각이 EXIF로 들어 있습니다. 통장사본·신분증처럼 민감한 서류일수록 <b>위치정보가 제거된 새 파일</b>을 올리는 것이 안전합니다.</p>
+
+  <h2 id="steps">5단계, 이 순서대로</h2>
+  <ol>
+    <li><b>제출처 안내에서 숫자를 먼저 적습니다.</b> 예: “가로 1000px 이하, 300KB 이하, JPG”. 안내에 없는 숫자를 추측하지 말고 화면의 문구를 그대로 적습니다.</li>
+    <li><b>픽셀이 있으면 먼저 입력합니다.</b> 앱의 픽셀 입력칸에 가로×세로를 넣습니다. 픽셀 규정이 없으면 이 단계는 건너뜁니다.</li>
+    <li><b>KB 프리셋을 고르거나 직접 입력합니다.</b> 100KB·200KB·300KB·500KB·1MB·2MB 버튼 중 안내와 같거나 더 작은 값을 고릅니다. 목록에 없는 숫자(예: 250KB)는 <b>직접 입력</b>합니다.</li>
+    <li><b>변환 후 전·후 용량을 확인합니다.</b> 앱이 품질과 해상도를 단계적으로 조정하며 <b>변환 전/후 용량과 절감률</b>을 보여 줍니다. 사진에 따라 목표에 맞추느라 <b>해상도가 낮아질 수</b> 있으니, 글자가 읽히는지 결과를 확인합니다.</li>
+    <li><b>새 파일로 저장·공유합니다.</b> 결과는 <b>새 파일</b>이라 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>위치정보(EXIF)가 제거</b>됩니다. 제출에는 변환된 새 파일을 올립니다.</li>
+  </ol>
+
+  <h2>제출 용도별 예시</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>제출하는 곳</th><th>앱에서 고를 값 (예)</th><th>함께 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>회사 입사 서류 — 통장사본</td><td class="num">300KB · 가로 1000px</td><td>제출처 안내 숫자가 우선</td></tr>
+      <tr><td>신분증 사본(계약·본인확인)</td><td class="num">300KB 또는 500KB</td><td>글자가 읽히는지, 가림 처리 필요 여부</td></tr>
+      <tr><td>보험·카드사 청구 서류</td><td class="num">500KB · 1MB</td><td>영수증 글자 판독 가능 여부</td></tr>
+      <tr><td>학원·자격증·협회 등록</td><td class="num">200KB 또는 300KB</td><td>JPG만 받는지</td></tr>
+      <tr><td>이메일 첨부</td><td class="num">1MB 또는 2MB</td><td>첨부 용량 제한</td></tr>
+      <tr><td>안내에 없는 숫자(예: 250KB)</td><td>직접 입력</td><td>안내 문구 그대로 입력</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표의 숫자는 흔한 예시일 뿐입니다. 실제 제출처·양식에 적힌 규정이 항상 우선입니다.</p>
+
+  <h2>민감한 서류, 올리기 전에 확인할 것</h2>
+  <ul>
+    <li><b>EXIF 위치 제거:</b> 변환된 새 파일에서 위치정보가 제거됩니다. 원본 파일은 그대로 남으니, 공유할 때는 <b>변환된 파일만</b> 보내고 원본은 따로 보관하세요.</li>
+    <li><b>가림(마스킹)은 별도로:</b> 앱은 용량·픽셀 변환과 위치정보 제거를 하는 도구이며, 계좌번호 일부 가리기 같은 편집 기능은 안내되어 있지 않습니다. 가림이 필요하면 <b>먼저 다른 편집 앱에서 가린 뒤</b> 이 앱으로 크기를 맞추세요.</li>
+    <li><b>제출처 확인:</b> 요구하는 픽셀·KB·형식을 지키고, 꼭 필요한 곳에만 보내세요. 원본 해상도가 낮으면 늘려도 글자가 선명해지지 않습니다.</li>
+  </ul>
+
+  <h2>앱 기능과 한계</h2>
+  <ul>
+    <li><b>목표 용량:</b> 100KB·200KB·300KB·500KB·1MB·2MB 프리셋과 <b>임의 KB 직접 입력</b>.</li>
+    <li><b>픽셀 지정:</b> 가로×세로 픽셀을 직접 입력할 수 있습니다.</li>
+    <li><b>형식:</b> JPG·PNG·WebP로 저장. PNG 캡처가 큰 경우 JPG·WebP가 유리합니다.</li>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 줄일 수 있으며, <b>5장을 넘는 일괄 변환</b>은 짧은 광고를 본 뒤 이용합니다(앱 설명에 명시).</li>
+    <li><b>전/후 비교:</b> 저장 전에 전·후 용량과 절감률을 확인할 수 있습니다.</li>
+    <li><b>한계:</b> 사진에 따라 목표 용량을 맞추느라 <b>해상도가 낮아질 수</b> 있고, 앱이 파일을 늘려 선명하게 만들지는 않습니다.</li>
+  </ul>
+
+  <h2>개인정보와 가격</h2>
+  <p>Google Play 페이지 기준으로 사진은 <b>기기 안에서 처리</b>되고 서버로 올라가지 않습니다. 가입·로그인이 필요 없고, 변환은 <b>인터넷 없이</b> 할 수 있습니다. 변환 시 <b>위치정보(EXIF)가 제거</b>되고 원본은 덮어쓰지 않습니다. Play 데이터 보안에는 <b>수집·공유하는 데이터 없음</b>으로 표시되어 있습니다. 앱은 무료이고 <b>광고가 포함</b>되며, 5장을 넘는 일괄 변환은 짧은 광고 뒤에 이용합니다. 상점 페이지가 영어이고 인터페이스 언어가 명시되어 있지 않아 일부 기기에서는 영어로 보일 수 있으나, 버튼이 숫자(100KB·300KB 등) 중심이라 사용에 지장은 없습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>300KB보다 작아야 하나요, 정확히 300KB여야 하나요?</b><br>“300KB 이하”라면 300KB보다 가볍기만 하면 됩니다. 300KB 프리셋을 고르고 결과가 그 이하인지 확인하세요.</p>
+  <p><b>통장사본 사진에서 위치정보가 정말 지워지나요?</b><br>변환 과정에서 위치정보가 제거된 새 파일이 만들어집니다. 원본은 그대로 남으니 제출할 때는 변환된 새 파일을 올리세요.</p>
+  <p><b>신분증의 계좌번호를 가릴 수 있나요?</b><br>가림 기능은 앱 안내에 없습니다. 필요하면 다른 편집 앱에서 먼저 가린 뒤, 이 앱으로 픽셀과 KB를 맞추세요.</p>
+  <p><b>원본 사진이 지워지나요?</b><br>아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다.</p>
+  <p><b>인터넷 없이도 되나요?</b><br>변환은 기기 안에서 이루어져 오프라인에서도 됩니다. 설치는 Google Play를 통해 합니다.</p>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>일괄 변환이 되며, 5장을 넘는 일괄 변환은 짧은 광고를 본 뒤 이용합니다.</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer — 사진 용량 줄이기</a>. 다른 안내: <a href="uploadready-ko.html">여권·이력서 사진 500KB</a> · <a href="uploadready-ko-100kb.html">이력서 사진 100KB</a> · <a href="uploadready-ko-2mb.html">1MB·2MB에서 막힐 때</a> · <a href="uploadready-ko-community.html">커뮤니티·중고거래 사진</a> · <a href="uploadready-ko-messenger.html">카카오톡·문자로 여러 장 보낼 때</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(Photo Size Reducer)</b>를 소개합니다. 앱 정보는 Google Play 페이지(2026년 11월 26일 업데이트) 기준이며, 제출 규정은 각 제출처 안내가 우선입니다.<br><span class="muted">2026년 12월 22일</span>
+  </div>
+</div>
+</body>
+</html>
