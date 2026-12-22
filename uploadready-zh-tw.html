@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>證件照、簽證、報名表照片 413×531 px、100–500 KB 縮小教學（免費 Android）</title>
+  <meta name="description" content="報名表、簽證、證件照要求 413×531 px 與 100–500 KB 時怎麼在 Android 手機上完成：5 個步驟、用途對照表、PNG 轉 JPG／WebP、批次轉換、移除定位資訊（EXIF）、裝置內處理。照片檔案縮小（Photo Size Reducer）使用說明。">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-zh-tw.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://cho9199.github.io/uploadready-zh-tw.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="證件照、簽證、報名表照片 413×531 px、100–500 KB 縮小教學">
+  <meta property="og:description" content="表單的三個數字、5 個步驟與用途表；PNG 轉 JPG／WebP、批次、EXIF 移除、裝置內處理。">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-zh-tw.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "一定要剛好 100 KB 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。「100 KB 以下」代表比 100 KB 輕就可以。選 100KB 預設值，再確認結果低於這個數字。"}}, {"@type": "Question", "name": "413×531 px 是幾公分？", "acceptedAnswer": {"@type": "Answer", "text": "是 3.5×4.5 cm 證件照的常見例子。每個表單數字不同，請以表單寫的為準。"}}, {"@type": "Question", "name": "定位資訊（EXIF）真的會被移除嗎？", "acceptedAnswer": {"@type": "Answer", "text": "轉換過程會製作已移除定位資訊的新檔；原始檔案不變，分享時請用轉換後的檔案。"}}, {"@type": "Question", "name": "原檔會被刪掉嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。結果另存新檔，原檔不會被覆蓋。"}}, {"@type": "Question", "name": "沒有網路可以嗎？", "acceptedAnswer": {"@type": "Answer", "text": "轉換在手機內完成，離線也能用。安裝 App 需透過 Google Play。"}}, {"@type": "Question", "name": "可以一次處理多張嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以批次轉換，但超過 5 張的批次需看一段短廣告才能使用。"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 所有應用程式</a>
+    <span>조봉기 · Android 應用程式</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">免費 · Android · 免註冊 · 照片只在裝置內處理 · 移除定位資訊（EXIF）</span>
+    <h1>報名表、簽證、證件照要 413×531 px 與 100–500 KB？<span class="sub">表單寫的三個數字：容量、像素、格式 — 從確認數字到另存新檔的 5 個步驟（照片檔案縮小 Photo Size Reducer）</span></h1>
+    <p>上傳證件照到簽證申請、考試報名表、線上履歷或學校系統時，常常看到「檔案大小超過上限」或「尺寸不符」。手機拍的照片動輒好幾 MB，而表單只給 <b>100 KB～500 KB</b>，有時還指定 <b>413×531 px</b>（3.5×4.5 cm 證件照的常見例子）。另外，照片檔裡還藏著<b>拍攝位置與裝置資訊（EXIF）</b>，直接上傳到公開網站會讓住家或公司位置曝光。<b>照片檔案縮小（Photo Size Reducer）</b>是一款免費的 Android App：輸入表單要的 KB 或像素，就會把照片縮成符合數字的新檔案，轉換時並移除定位資訊。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">在 Google Play 開啟</a>
+      <a class="btn ghost" href="#steps">看 5 個步驟</a>
+    </p>
+    <p class="muted">免費 · 含廣告 · 免註冊與登入 · 不覆蓋原檔，另存新檔 · 轉換可離線完成</p>
+  </div>
+
+  <h2 id="why">表單檢查的三個數字：容量、像素、格式</h2>
+  <p>不同表單的說明文字不一樣，但實際檢查的數字大致相同：<b>① 檔案容量（KB、MB）、② 寬×高像素、③ 檔案格式（JPG、PNG 等）</b>。就算只寫「2 MB 以下」，像素太奇怪也可能被退回；證件頭像則常另外規定像素。所以順序是：<b>先讀表單上寫的數字 → 把那個數字原封不動輸入 App</b>。</p>
+  <p><b>PNG 截圖</b>要特別注意：內容相同時，PNG 可能比 JPG 重好幾倍。從通訊軟體轉存過的照片，大小也可能和原始檔不同，所以上傳前直接轉換原檔或新拍的照片比較保險。</p>
+
+  <h2 id="steps">5 個步驟，按順序做</h2>
+  <ol>
+    <li><b>先讀表單的說明。</b>「100 KB 以下」「500 KB 以內」「413×531」「只收 JPG」等數字與格式，每個表單都不一樣，<b>以該表單的說明為準</b>。</li>
+    <li><b>在 App 選擇容量預設值。</b>從 100KB、200KB、300KB、500KB、1MB、2MB 按鈕中，選和表單相同或更小的值。清單沒有的數字（例如 250KB）用<b>直接輸入</b>。</li>
+    <li><b>有像素規定就輸入寬×高。</b>證件照常見例子是 413×531 px；表單沒規定像素時可跳過這一步。</li>
+    <li><b>轉換後確認前後容量。</b>App 會逐步調整畫質與解析度，顯示<b>轉換前／後容量與縮減比例</b>。依照片不同，為了達到目標<b>解析度可能會降低</b>。</li>
+    <li><b>另存新檔或分享。</b>結果是新的檔案，原檔不會被覆蓋；轉換過程會<b>移除拍攝位置資訊（EXIF）</b>。把新檔上傳到表單，或用分享鍵直接送出。</li>
+  </ol>
+
+  <h2>不同用途該選什麼</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>上傳的地方</th><th>在 App 選什麼（例子）</th><th>一起確認的事</th></tr></thead>
+    <tbody>
+      <tr><td>簽證、居留、外國人登錄證</td><td class="num">413×531 px ＋ 100–500 KB</td><td>以申請表寫的數字為準</td></tr>
+      <tr><td>考試、證照、課程報名表</td><td class="num">100 KB、200 KB 或 300 KB</td><td>表單是否限定 JPG</td></tr>
+      <tr><td>線上履歷、求職表</td><td class="num">100 KB 或 200 KB</td><td>頭像比例（正方形、3:4 等）</td></tr>
+      <tr><td>學校作業、作品集系統</td><td class="num">500 KB 或 1 MB</td><td>文字是否還清楚可讀</td></tr>
+      <tr><td>社群、部落格、論壇頭像</td><td class="num">200 KB 以下＋指定像素</td><td>縮圖會不會被裁切</td></tr>
+      <tr><td>表單寫了清單沒有的數字（例：250KB）</td><td>直接輸入</td><td>照抄表單上的數字</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">表格中的數字只是常見例子。實際上傳的網站、表單寫的規定永遠優先；413×531 px 也只是 3.5×4.5 cm 證件照的常見例子。</p>
+
+  <h2>為什麼要移除定位資訊（EXIF）</h2>
+  <p>智慧型手機的照片裡有肉眼看不到的 <b>EXIF</b> 資訊：拍攝位置（GPS）、裝置型號、拍攝時間，有時還包括相機設定。把在家裡拍的照片原封不動傳到公開論壇，<b>只看照片就可能曝光住家附近的街道</b>。這個 App 轉換時會製作<b>已移除定位資訊的新檔</b>；但<b>原始檔案本身不會改變</b>，所以不要直接把原檔也分享出去。</p>
+
+  <h2>一次處理多張，格式也能一起換</h2>
+  <ul>
+    <li><b>批次轉換：</b>多張照片可用同一個目標一次縮小。<b>超過 5 張</b>的批次需看一段短廣告才能解鎖（App 說明有寫明）。</li>
+    <li><b>格式轉換：</b>可存成 JPG、PNG 或 WebP。PNG 截圖太大時，改成 JPG 或 WebP 就能在同一目標下多出空間。</li>
+    <li><b>前後比較：</b>儲存前先看容量與縮減比例，再決定是否上傳。</li>
+  </ul>
+
+  <h2>隱私與限制</h2>
+  <p>依 Google Play 頁面，App 的照片<b>只在裝置內處理</b>、不會上傳到伺服器。不需要註冊或登入，轉換<b>沒有網路也能做</b>。轉換會<b>移除定位資訊（EXIF）</b>，原檔不會被覆蓋，結果存成新檔。Play「資料安全」標示為<b>未收集、未分享任何資料</b>。App 免費且<b>含廣告</b>；超過 5 張的批次轉換需看短廣告；依照片不同解析度可能降低。商店頁面為英文，未列介面語言：在部分手機上介面文字可能顯示為英文，但按鈕以數字為主（100KB、200KB、413、531），操作上不受影響。</p>
+
+  <h2>常見問題</h2>
+  <p><b>一定要剛好 100 KB 嗎？</b><br>不用。「100 KB 以下」代表比 100 KB 輕就可以。選 100KB 預設值，確認結果低於這個數字即可。</p>
+  <p><b>413×531 px 是幾公分？</b><br>是 3.5×4.5 cm 證件照的常見例子。每個表單數字不同，請以表單寫的為準。</p>
+  <p><b>定位資訊真的會被移除嗎？</b><br>轉換過程會製作移除定位資訊的新檔。原始檔案不變，分享時請用轉換後的檔案。</p>
+  <p><b>原檔會被刪掉嗎？</b><br>不會。結果另存新檔，原檔不會被覆蓋。</p>
+  <p><b>沒有網路可以嗎？</b><br>轉換在手機內完成，離線也能用。安裝 App 需透過 Google Play。</p>
+  <p><b>可以一次處理多張嗎？</b><br>可以批次轉換，但超過 5 張的批次需看一段短廣告。</p>
+  <p class="muted">App：<a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer — Google Play</a> · 其他指南：<a href="uploadready-zh-cn.html">简体中文</a> · <a href="uploadready-ja.html">日本語</a> · <a href="uploadready-ko-messenger.html">한국어</a> · <a href="uploadready-passport-en.html">English</a></p>
+
+  <div class="note">
+    本頁介紹 <b>照片檔案縮小（Photo Size Reducer）</b>。App 資訊以 Google Play 頁面（2026 年 11 月 26 日更新）為準。<br><span class="muted">2026 年 12 月 22 日</span>
+  </div>
+</div>
+</body>
+</html>

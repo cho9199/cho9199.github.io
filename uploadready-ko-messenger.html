@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>카카오톡·문자로 사진 여러 장 보낼 때 500KB·1MB로 줄이기 — 일괄 변환 5단계 (무료 Android)</title>
+  <meta name="description" content="카카오톡·문자·밴드·게시판에 사진 여러 장을 보낼 때 걸리는 용량 제한을 맞추는 5단계. 500KB·1MB 프리셋, 직접 입력, 일괄 변환(5장 초과 배치 광고), PNG→JPG/WebP, 변환 시 위치정보(EXIF) 제거, 기기 내 처리. 사진 용량 줄이기(Photo Size Reducer) 사용법.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-messenger.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-messenger.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="카카오톡·문자로 사진 여러 장 보낼 때 500KB·1MB로 줄이기">
+  <meta property="og:description" content="목표 용량 정하기, 일괄 변환 5단계와 상황별 표, EXIF 제거, 기기 내 처리.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-messenger.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "일괄 변환이 됩니다. 다만 5장을 넘는 배치는 짧은 광고를 본 뒤 이용할 수 있습니다."}}, {"@type": "Question", "name": "500KB와 1MB 중 뭘 고르나요?", "acceptedAnswer": {"@type": "Answer", "text": "먼저 500KB로 시도하고, 글자가 작아 보이면 1MB로 다시 변환하세요. 보내는 곳의 안내가 있으면 그 숫자를 따릅니다."}}, {"@type": "Question", "name": "보낸 사진의 화질이 나빠 보입니다.", "acceptedAnswer": {"@type": "Answer", "text": "목표를 맞추기 위해 품질과 해상도가 조정되기 때문입니다. 목표를 1MB·2MB로 높이거나 픽셀 지정을 확인하세요."}}, {"@type": "Question", "name": "위치정보(EXIF)가 정말 사라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환 과정에서 위치 정보가 제거된 새 파일이 만들어집니다. 원본 파일은 그대로 남으니 보낼 때는 변환된 파일을 쓰세요."}}, {"@type": "Question", "name": "인터넷이 없어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다."}}, {"@type": "Question", "name": "원본 사진이 사라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 가입 없음 · 사진은 기기 안에서만 처리 · 원본 덮어쓰지 않음</span>
+    <h1>카카오톡·문자·밴드로 사진 여러 장 보낼 때 — 500KB·1MB로 줄여 보내기<span class="sub">한 번에 여러 장을 고르고, 같은 목표 용량으로 일괄 변환한 뒤 새 파일로 저장하는 5단계 (사진 용량 줄이기)</span></h1>
+    <p>카카오톡이나 문자(MMS), 밴드·동호회 단체방에 사진을 여러 장 붙여 보내면 “전송 용량을 초과했습니다”라며 일부가 빠지거나, 상대방이 열기 전에 오래 기다리게 됩니다. 휴대폰으로 찍은 사진 한 장은 보통 수 MB라 몇 장만 붙여도 금방 한도를 넘습니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 여러 장을 같은 목표(KB)로 <b>일괄 변환</b>해 새 파일로 저장하는 무료 Android 앱입니다. 사진은 <b>기기 안에서만</b> 처리되고, 변환 과정에서 위치정보(EXIF)도 제거됩니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 원본을 덮어쓰지 않고 새 파일로 저장 · 변환은 인터넷 없이도 가능</p>
+  </div>
+
+  <h2 id="why">메신저가 막히는 이유는 “한 장의 용량 × 장수”</h2>
+  <p>메신저마다 첨부 한도는 다르지만, 보통은 <b>한 장당 용량</b>과 <b>한 번에 보내는 총량</b>을 함께 봅니다. 사진 10장을 그대로 고르면 한 장이 3~4MB인 경우 총 30~40MB가 되어, 일부만 전송되거나 화질을 낮춰 다시 압축하라는 안내가 나옵니다. 이때 <b>사진을 500KB나 1MB로 미리 줄여 두면</b> 같은 장수를 보내도 총량이 확 줄어듭니다.</p>
+  <p>또 메신저로 주고받으며 다시 저장한 사진은 원본과 크기·용량이 달라져 있을 수 있습니다. 보내기 직전에 <b>원본 사진</b>을 변환하는 편이 결과가 예측하기 쉽습니다.</p>
+
+  <h2 id="steps">5단계 — 이 순서대로</h2>
+  <ol>
+    <li><b>목표 용량을 정합니다.</b> 단체방·문자 첨부가 막히면 <b>500KB</b>, 웬만한 곳은 <b>1MB</b>부터 시도해 보세요. 어디에 얼마까지 가능한지는 <b>그 앱이나 게시판의 안내가 우선</b>입니다.</li>
+    <li><b>사진 여러 장을 고릅니다.</b> 앱에서 보낼 사진들을 한 번에 선택합니다. 여러 장을 같은 목표로 <b>일괄 변환</b>합니다.</li>
+    <li><b>프리셋 또는 직접 입력으로 용량을 정합니다.</b> 100KB·200KB·300KB·500KB·1MB·2MB 버튼 중에서 고르거나, 700KB처럼 목록에 없는 숫자는 <b>직접 입력</b>합니다.</li>
+    <li><b>변환하고 전후 용량을 확인합니다.</b> 앱이 품질과 해상도를 단계적으로 조정해 목표에 맞추고, <b>전 → 후 용량과 절감률</b>을 보여 줍니다. 사진에 따라 <b>해상도가 낮아질 수 있으니</b> 결과를 확인하세요.</li>
+    <li><b>새 파일을 공유하거나 저장합니다.</b> 결과는 <b>새 파일</b>로 저장되고 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>촬영 위치 정보(EXIF)</b>가 제거됩니다. 공유 버튼으로 바로 카카오톡·문자로 보내거나, 저장한 파일을 첨부합니다.</li>
+  </ol>
+
+  <h2>상황별로 무엇을 고를까</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>보내는 곳</th><th>앱에서 고를 것 (예시)</th><th>함께 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>카카오톡·문자 여러 장 첨부</td><td class="num">500KB</td><td>총 용량과 장수, 상대가 원본 화질을 필요로 하는지</td></tr>
+      <tr><td>밴드·단체방 공지 사진</td><td class="num">1MB</td><td>공지 본문에서 글자가 읽히는지</td></tr>
+      <tr><td>동호회·카페 게시판 첨부</td><td class="num">1MB 또는 2MB</td><td>게시판 안내에 적힌 숫자 우선</td></tr>
+      <tr><td>프로필·썸네일</td><td class="num">200KB 이하 + 픽셀 지정</td><td>정사각형 등 비율 규정</td></tr>
+      <tr><td>이메일 첨부</td><td class="num">1MB 또는 2MB</td><td>받는 사람이 원본 화질을 필요로 하는지</td></tr>
+      <tr><td>안내에 없는 숫자(예: 700KB)</td><td>직접 입력</td><td>안내 문구를 숫자 그대로 옮기기</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표의 값은 흔한 예시일 뿐입니다. 실제 한도는 보내는 앱·게시판의 안내를 따르세요.</p>
+
+  <h2>일괄 변환과 형식 변환</h2>
+  <ul>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 줄일 수 있습니다. 다만 <b>5장을 넘는 배치</b>는 짧은 광고를 보고 잠금을 풀 수 있습니다(앱 설명에 명시).</li>
+    <li><b>형식 변환:</b> JPG·PNG·WebP 중 필요한 형식으로 저장합니다. 스크린샷 PNG가 커서 막힐 때 JPG나 WebP로 바꾸면 같은 목표에 더 여유가 생깁니다.</li>
+    <li><b>전후 비교:</b> 변환 전후 용량과 절감률을 보고 첨부합니다.</li>
+  </ul>
+
+  <h2>위치정보(EXIF)도 함께 정리</h2>
+  <p>스마트폰 사진에는 촬영 위치(GPS), 기기 종류, 촬영 시각 같은 <b>EXIF</b> 정보가 함께 들어 있습니다. 사진을 변환하면 <b>위치정보가 제거된 새 파일</b>이 만들어집니다. 다만 <b>원본 파일은 그대로 남으므로</b>, 원본을 그대로 보내지 않도록 주의하세요.</p>
+
+  <h2>개인정보와 주의</h2>
+  <p>Google Play 페이지 기준으로 이 앱은 사진을 <b>기기 안에서만 처리</b>하고 서버로 올리지 않습니다. 가입과 로그인이 없고, 변환은 인터넷 연결 없이도 됩니다. 변환 과정에서 <b>위치 정보(EXIF)가 제거</b>되고, 원본 파일은 덮어쓰지 않으며 결과는 새 파일로 저장됩니다. Play 데이터 보안에는 <b>수집·공유하는 데이터 없음</b>으로 표시되어 있습니다. 무료 앱이라 <b>광고가 포함</b>되어 있고, 5장을 넘는 일괄 변환은 광고를 보고 열 수 있습니다. 사진에 따라 해상도가 낮아질 수 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>일괄 변환이 됩니다. 다만 5장을 넘는 배치는 짧은 광고를 본 뒤 이용할 수 있습니다.</p>
+  <p><b>500KB와 1MB 중 뭘 고르나요?</b><br>먼저 500KB로 시도하고, 글자가 작아 보이면 1MB로 다시 변환하세요. 보내는 곳의 안내가 있으면 그 숫자를 따릅니다.</p>
+  <p><b>보낸 사진의 화질이 나빠 보입니다.</b><br>목표를 맞추기 위해 품질과 해상도가 조정되기 때문입니다. 목표를 1MB·2MB로 높이거나 픽셀 지정을 확인하세요.</p>
+  <p><b>위치정보가 정말 사라지나요?</b><br>변환 과정에서 위치 정보(EXIF)가 제거된 새 파일이 만들어집니다. 원본 파일은 그대로 남으니 보낼 때는 변환된 파일을 쓰세요.</p>
+  <p><b>인터넷이 없어도 되나요?</b><br>변환은 기기 안에서 하므로 오프라인에서도 됩니다. 앱 설치는 Play 스토어에서 해야 합니다.</p>
+  <p><b>원본이 사라지나요?</b><br>아니요. 결과는 새 파일로 저장되고 원본은 덮어쓰지 않습니다.</p>
+  <p class="muted">앱 소개: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer — Google Play</a> · <a href="uploadready-ko.html">여권·운전면허·이력서 500KB·100KB</a> · <a href="uploadready-ko-2mb.html">1MB·2MB 제한</a> · <a href="uploadready-ko-100kb.html">이력서 사진 100KB</a> · <a href="uploadready-ko-community.html">커뮤니티 첨부와 EXIF 제거</a> · <a href="uploadready-ko-gov.html">공공기관·비자 100~500KB</a></p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(Photo Size Reducer)</b> 앱을 소개합니다. 앱 정보는 Google Play 페이지(2026년 11월 26일 업데이트) 기준입니다.<br><span class="muted">2026년 12월 22일</span>
+  </div>
+</div>
+</body>
+</html>
