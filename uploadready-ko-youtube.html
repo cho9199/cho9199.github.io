@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>유튜브 썸네일 1280×720·2MB 제한 — 사진·캡처를 2MB 이하로 줄이는 방법 (무료 Android)</title>
+  <meta name="description" content="유튜브 맞춤 썸네일 기준: 최대 2MB, 권장 1280×720(16:9), JPG·PNG·GIF. 스크린샷·사진을 픽셀 먼저 1280×720, KB 나중 2MB로 맞추는 4단계. PNG vs JPG, 일괄 변환(5장 초과 광고), EXIF 위치 제거. 사진 용량 줄이기(무료 Android).">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-youtube.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-youtube.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="유튜브 썸네일 1280×720·2MB 이하로 맞추기">
+  <meta property="og:description" content="픽셀 1280×720 → 2MB → JPG/PNG, 4단계로 썸네일 용량 맞추기 (무료 Android).">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-youtube.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "썸네일이 계속 거절돼요.", "acceptedAnswer": {"@type": "Answer", "text": "1280×720 픽셀인지, 2MB 이하인지, 형식이 JPG/PNG인지 세 가지를 순서대로 확인하세요."}}, {"@type": "Question", "name": "픽셀을 1280×720보다 크게 해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "유튜브 도움말의 권장값은 1280×720입니다. 그대로 맞추는 것이 안전합니다."}}, {"@type": "Question", "name": "글자가 뭉개졌어요.", "acceptedAnswer": {"@type": "Answer", "text": "JPG 품질이 낮아졌을 수 있습니다. PNG로 저장하거나 2MB 예산 안에서 픽셀을 유지한 채 다시 변환해 보세요."}}, {"@type": "Question", "name": "원본이 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 새 파일로 저장되며 원본은 그대로 남습니다."}}, {"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 일괄 변환이 있고, 5장을 넘으면 짧은 광고 뒤에 열립니다."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play에서 사진 용량 줄이기를 검색하거나 이 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 픽셀·KB 지정 · JPG/PNG/WebP · 기기 내 처리 · 원본 유지</span>
+    <h1>유튜브 썸네일 1280×720, 2MB 이하로 맞추기<span class="sub">썸네일이 「파일 크기 초과」로 거절될 때 — 픽셀 먼저, KB 나중, 형식 마지막. 사진 용량 줄이기(무료 Android)로 4단계.</span></h1>
+    <p>유튜브 도움말은 맞춤 썸네일에 대해 <b>최대 2MB</b>, 권장 해상도 <b>1280×720</b>(16:9), 형식 <b>JPG·PNG·GIF</b>를 안내합니다. 휴대폰으로 찍거나 캡처한 이미지는 3~8MB가 넘기 쉬워서 「용량 초과」 메시지를 보게 됩니다. <b>사진 용량 줄이기</b>는 <b>픽셀(가로×세로)</b>과 <b>KB(프리셋 100KB~2MB 또는 직접 입력)</b>을 지정해 이미지를 줄이는 무료 Android 앱입니다. JPG·PNG·WebP로 저장할 수 있고, 모든 처리는 기기 안에서 이루어집니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">4단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 계정 없음 · 기기 내 처리 · 원본 덮어쓰지 않음 · EXIF 위치정보 제거</p>
+  </div>
+
+  <h2 id="why">썸네일이 거절되는 세 가지 이유</h2>
+  <p>썸네일 업로드가 실패하는 까닭은 보통 셋 중 하나입니다. ① <b>파일 크기</b>가 2MB를 넘음, ② <b>해상도</b>가 1280×720 권장값과 다르거나 너무 작음, ③ <b>형식</b>이 지원되지 않음(JPG·PNG·GIF가 아닌 경우). 휴대폰 스크린샷은 대개 PNG로 3~8MB라서 첫 번째에 걸리기 쉽고, 카메라 사진은 해상도가 너무 커서 두 번째까지 함께 걸립니다. 그래서 순서는 <b>① 픽셀을 1280×720으로, ② KB를 2MB 이하로, ③ 형식을 JPG 또는 PNG로</b>입니다.</p>
+
+  <h2 id="steps">4단계</h2>
+  <ol>
+    <li><b>유튜브 도움말에서 기준을 확인합니다.</b> 맞춤 썸네일 기준은 최대 2MB·1280×720·JPG/PNG/GIF입니다. 기준이 바뀔 수 있으니 업로드 화면에 뜨는 안내도 함께 봅니다.</li>
+    <li><b>먼저 비율을 16:9로 맞춥니다.</b> 원본이 16:9가 아니면 갤러리나 편집 앱에서 <b>16:9로 잘라 둔 뒤</b> 앱에 넣습니다. 비율이 다른 이미지를 그대로 1280×720으로 바꾸면 늘어나 보일 수 있습니다.</li>
+    <li><b>픽셀에 1280×720을 입력합니다.</b> 앱의 픽셀 입력란에 가로 1280, 세로 720을 넣습니다. 세로 영상(Shorts)을 가로 썸네일로 쓸 때도 같은 1280×720을 씁니다.</li>
+    <li><b>KB를 2MB 프리셋으로 맞추고, 결과를 확인합니다.</b> 2MB 버튼을 선택하거나 직접 입력합니다. 저장 전에 <b>변환 전/후 용량과 절감률</b>이 표시되므로 2MB 이하인지 확인하고, 썸네일 글자가 깨지지 않았는지 미리보기를 확대해 봅니다. 만족하면 <b>새 파일로 저장</b>하고 유튜브 스튜디오에 올립니다.</li>
+  </ol>
+
+  <h2>용도별 예시 설정</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상황</th><th>픽셀</th><th>KB</th><th>형식</th><th>메모</th></tr></thead>
+    <tbody>
+      <tr><td>유튜브 썸네일 (표준)</td><td>1280×720</td><td>2MB</td><td>JPG</td><td>유튜브 도움말 기준</td></tr>
+      <tr><td>글자가 많은 썸네일</td><td>1280×720</td><td>2MB</td><td>PNG</td><td>글자 가장자리가 깔끔</td></tr>
+      <tr><td>스크린샷이 3~8MB일 때</td><td>1280×720</td><td>2MB</td><td>JPG</td><td>PNG에서 JPG로 바꾸는 것만으로도 크게 줄어듦</td></tr>
+      <tr><td>가볍게 올리고 싶을 때</td><td>1280×720</td><td>500KB</td><td>JPG</td><td>2MB보다 여유 있게</td></tr>
+      <tr><td>게시판·블로그 대표 이미지</td><td>1200×630</td><td>200KB</td><td>JPG</td><td>사이트가 요구하는 픽셀에 맞춤</td></tr>
+      <tr><td>쇼츠용 세로 커버</td><td>1080×1920</td><td>2MB</td><td>JPG</td><td>세로 비율 유지</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>유튜브 이외의 서비스는 기준이 다르므로 <b>업로드 화면의 안내가 항상 우선</b>입니다.</p>
+
+  <h2>PNG와 JPG — 썸네일에 어느 쪽이 좋을까</h2>
+  <ul>
+    <li><b>JPG:</b> 같은 화질 대비 가장 작습니다. 사진 썸네일에 적합합니다. 품질을 너무 낮추면 글자 주변에 얼룩이 생깁니다.</li>
+    <li><b>PNG:</b> 글자·로고의 가장자리가 선명합니다. 2MB 안에 들어간다면 PNG가 깔끔합니다. 다만 스크린샷 PNG는 용량이 크므로 2MB를 넘으면 JPG로 바꾸는 것이 빠릅니다.</li>
+    <li><b>WebP:</b> 웹용으로 매우 작지만, 유튜브 도움말이 안내하는 썸네일 형식은 JPG·PNG·GIF이므로 썸네일에는 JPG나 PNG를 고르세요.</li>
+    <li><b>해상도 저하 가능:</b> 목표 KB를 맞추기 위해 앱이 품질과 해상도를 단계적으로 낮출 수 있습니다. 그래서 <b>픽셀 먼저</b> 정해 두고 KB를 맞추는 것이 안전합니다.</li>
+  </ul>
+
+  <h2>일괄 변환과 세부 기능</h2>
+  <ul>
+    <li><b>프리셋:</b> 100KB, 200KB, 300KB, 500KB, 1MB, 2MB 버튼과 <b>임의 KB 직접 입력</b>.</li>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 바꿀 수 있고, <b>5장을 넘으면 짧은 광고</b>를 본 뒤 일괄 처리가 열립니다(앱 설명 기준). 썸네일 후보 여러 장을 한 번에 돌릴 때 편합니다.</li>
+    <li><b>전후 용량 표시:</b> 저장 전에 변환 전/후 용량과 절감률을 보여 줍니다.</li>
+    <li><b>원본 유지·EXIF 제거:</b> 결과는 새 파일로 저장되어 원본 위에 덮어쓰지 않고, 변환본에서는 <b>EXIF 위치정보가 제거</b>됩니다.</li>
+    <li><b>인터넷 없이 변환:</b> 처리가 기기 안에서 이루어져 오프라인에서도 됩니다.</li>
+  </ul>
+
+  <h2>개인정보와 가격</h2>
+  <p>Google Play 설명에 따르면 사진은 <b>기기 안에서만 처리</b>되고 서버로 업로드되지 않습니다. 계정·로그인이 없으며 Play 「데이터 보안」은 <b>수집하는 데이터 없음, 공유하는 데이터 없음</b>으로 표시되어 있습니다. 앱은 무료이고 <b>광고를 포함</b>합니다. 상점 페이지는 영어이며 인터페이스 언어가 명시되어 있지 않아 일부 기기에서는 화면이 영어로 보일 수 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>썸네일이 계속 거절돼요.</b><br>1280×720 픽셀인지, 2MB 이하인지, 형식이 JPG/PNG인지 세 가지를 순서대로 확인하세요.</p>
+  <p><b>픽셀을 1280×720보다 크게 해도 되나요?</b><br>유튜브 도움말의 권장값은 1280×720입니다. 그대로 맞추는 것이 안전합니다.</p>
+  <p><b>글자가 뭉개졌어요.</b><br>JPG 품질이 낮아졌을 수 있습니다. PNG로 저장하거나 2MB 예산 안에서 픽셀을 유지한 채 다시 변환해 보세요.</p>
+  <p><b>원본이 바뀌나요?</b><br>아니요. 새 파일로 저장되며 원본은 그대로 남습니다.</p>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>네. 일괄 변환이 있고, 5장을 넘으면 짧은 광고 뒤에 열립니다.</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>. 다른 가이드: <a href="uploadready-ko-docs.html">계약서·영수증 스캔</a> · <a href="uploadready-ko-2mb.html">1MB·2MB</a> · <a href="uploadready-ko-100kb.html">이력서 100KB</a> · <a href="uploadready-ko-messenger.html">카카오톡 일괄</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(Photo Size Reducer)</b> 앱을 소개합니다. 유튜브 썸네일 기준은 유튜브 도움말(2026년 12월 확인) 기준이며, 실제 업로드 화면의 안내가 우선입니다.<br><span class="muted">2026년 12월 22일</span>
+  </div>
+</div>
+</body>
+</html>
