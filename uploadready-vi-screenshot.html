@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ảnh chụp màn hình nặng: chuyển PNG sang JPG và giảm còn 500 KB — pixel trước, KB sau (miễn phí Android)</title>
+  <meta name="description" content="Ảnh chụp màn hình PNG nặng 2–5 MB: thu pixel trước (ngang 1000–1600 px), chọn KB (500 KB, 1 MB) rồi xuất JPG. Nén hàng loạt, xử lý trên máy, ảnh gốc không bị ghi đè, xóa EXIF, không có cắt/che/PDF. Ứng dụng miễn phí Android.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-vi-screenshot.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/uploadready-vi-screenshot.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ảnh chụp màn hình nặng: chuyển PNG sang JPG và giảm còn 500 KB">
+  <meta property="og:description" content="Pixel trước → KB sau → JPG — 5 bước cho ảnh chụp màn hình (miễn phí Android).">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-vi-screenshot.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vì sao ảnh chụp màn hình thành 3 MB?", "acceptedAnswer": {"@type": "Answer", "text": "Vì là PNG không mất dữ liệu với độ phân giải màn hình cao. Chuyển sang JPG và thu pixel trước — KB sau."}}, {"@type": "Question", "name": "Có cần mạng không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ứng dụng nén trên máy, dùng offline."}}, {"@type": "Question", "name": "Ảnh gốc có bị mất không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ứng dụng không ghi đè ảnh gốc; ảnh mới được lưu riêng."}}, {"@type": "Question", "name": "Có che được thông tin cá nhân không?", "acceptedAnswer": {"@type": "Answer", "text": "Ứng dụng không có chức năng che (masking) hay cắt. Hãy che hoặc chọn khung trước khi chụp. Ứng dụng xóa vị trí EXIF khi xuất."}}, {"@type": "Question", "name": "Giảm xong chữ bị mờ?", "acceptedAnswer": {"@type": "Answer", "text": "Bạn giảm pixel quá thấp. Giữ chiều ngang vừa đủ (1000–1600 px với ảnh chụp màn hình) và chỉ chỉnh KB."}}, {"@type": "Question", "name": "Có chuyển được sang PDF không?", "acceptedAnswer": {"@type": "Answer", "text": "Không — ứng dụng không có chức năng chuyển PDF."}}, {"@type": "Question", "name": "Có được bao nhiêu ảnh một lúc?", "acceptedAnswer": {"@type": "Answer", "text": "Nén hàng loạt được, nhưng quá 5 ảnh sẽ có quảng cáo."}}, {"@type": "Question", "name": "Tải ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: tìm 사진 용량 줄이기 hoặc mở liên kết Google Play trên trang này."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng</a>
+    <span>조봉기 · Ứng dụng Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · xử lý trên máy · không cần mạng · ảnh gốc không bị ghi đè · xóa vị trí EXIF</span>
+    <h1>Ảnh chụp màn hình nặng: chuyển PNG sang JPG và giảm còn 500 KB<span class="sub">Tạo ảnh trước (pixel) → sau đo KB → cuối cùng JPG — 5 bước với ứng dụng 사진 용량 줄이기 (miễn phí Android)</span></h1>
+    <p>Ảnh chụp màn hình trên điện thoại thường là <b>PNG</b>: chữ sắc và nền phẳng, nên PNG nén kém và mỗi ảnh có thể nặng 2–5 MB. Khi gửi qua <b>email, biểu mẫu, Zalo/Messenger hay cổng nộp hồ sơ</b> có giới hạn 500 KB hoặc 1 MB, ảnh bị từ chối. <b>사진 용량 줄이기</b> (Photo Size Reducer) là ứng dụng Android miễn phí: chọn mốc 100 KB–2 MB hoặc tự nhập KB, nhập kích thước pixel, xuất JPG/PNG/WebP, nén hàng loạt và xem dung lượng trước/sau — tất cả <b>trên máy, không cần mạng</b>. <b>Thứ tự đúng: pixel trước — KB sau — định dạng cuối cùng.</b></p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Mở trên Google Play</a>
+      <a class="btn ghost" href="#steps">Xem 5 bước</a>
+    </p>
+    <p class="muted">Miễn phí · có quảng cáo · không tài khoản · nén trên máy · nén hàng loạt quá 5 ảnh có quảng cáo · không có cắt/che/PDF</p>
+  </div>
+
+  <h2 id="why">Vì sao ảnh chụp màn hình lại nặng</h2>
+  <p>PNG lưu <b>không mất dữ liệu</b>: mỗi chữ, mỗi đường viền là dữ liệu đầy đủ. Với màn hình điện thoại độ phân giải cao (1080×2400), một ảnh chụp màn hình rất dễ có 1,5–4 MB. JPG thì nén theo mức chất lượng nên cùng một tấm ảnh có thể xuống còn vài trăm KB. <b>Nhưng giảm KB không thay thế cho việc giảm pixel</b>: nếu giữ 1080×2400 mà ép xuống 200 KB, chữ nhỏ sẽ bị nhòe. Vậy nên khi chỉ cần đọc chữ hoặc đăng lên biểu mẫu, hãy thu <b>pixel</b> về ngưỡng vừa đủ trước, rồi mới chỉnh KB và cuối cùng chọn <b>JPG</b>.</p>
+  <div class="warn"><b>Lưu ý:</b> dung lượng, kích thước pixel và định dạng mà <b>trang nộp hồ sơ yêu cầu là quy chuẩn cuối cùng</b>. Ứng dụng chỉ giúp đạt các con số đó; ảnh gốc không bị ghi đè nên bạn đối chiếu được trước khi nộp.</div>
+
+  <h2 id="steps">5 bước giảm ảnh chụp màn hình</h2>
+  <ol>
+    <li><b>Xem yêu cầu của nơi nhận.</b> Trang biểu mẫu thường ghi rõ: định dạng (JPG/PNG), pixel (ví dụ 1000–1600 px theo chiều ngang) hoặc chỉ ghi KB tối đa (500 KB, 1 MB). Hãy chụp lại màn hình yêu cầu đó nếu cần đối chiếu.</li>
+    <li><b>Đặt pixel trước.</b> Trong ứng dụng, nhập chiều ngang (hoặc chiều cao) cho vừa ngưỡng. Ảnh chụp màn hình để đọc chữ: giữ chiều ngang khoảng <b>1000–1600 px</b>. Nếu biểu mẫu chỉ quy định KB thì vẫn nên thu pixel trước khi ép KB.</li>
+    <li><b>Chọn KB và định dạng.</b> Chọn mốc <b>500 KB</b> (hoặc 1 MB / 2 MB), hoặc tự nhập KB — nên để thấp hơn ngưỡng một chút, ví dụ <b>480–490 KB</b> cho ngưỡng 500 KB. Định dạng xuất: <b>JPG</b>.</li>
+    <li><b>Xem trước/sau rồi lưu.</b> Ứng dụng hiển thị dung lượng trước và sau, mức tiết giảm. Ảnh gốc không bị ghi đè — ảnh mới được lưu riêng.</li>
+    <li><b>Nhiều ảnh cùng lúc.</b> Dùng <b>nén hàng loạt</b> để áp cùng một mốc cho cả loạt (quá 5 ảnh sẽ có quảng cáo). Vị trí (EXIF) được ỨNG DỤNG loại bỏ khi xuất.</li>
+  </ol>
+
+  <h2>Chọn con số nào?</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tình huống</th><th>Pixel (tham khảo)</th><th>KB</th><th>Định dạng</th></tr></thead>
+    <tbody>
+      <tr><td>Ảnh chụp màn hình để đọc chữ, nộp biểu mẫu</td><td>ngang 1000–1600 px</td><td>500 KB</td><td>JPG</td></tr>
+      <tr><td>Gửi email/Zalo/Messenger nhiều ảnh</td><td>ngang 1000–1600 px</td><td>500 KB–1 MB</td><td>JPG</td></tr>
+      <tr><td>Biểu mẫu chỉ ghi tối đa 1 MB</td><td>ngang 1200–1600 px</td><td>900–980 KB</td><td>JPG</td></tr>
+      <tr><td>Biểu mẫu chỉ ghi tối đa 2 MB</td><td>giữ nguyên pixel gốc</td><td>1,8–1,9 MB</td><td>JPG</td></tr>
+      <tr><td>Ảnh nhỏ 100 KB (ảnh thẻ, đại diện)</td><td>ngang 600–1000 px</td><td>100 KB</td><td>JPG</td></tr>
+      <tr><td>Ảnh có nền trong suốt cần giữ</td><td>giữ pixel gốc</td><td>tùy</td><td>PNG</td></tr>
+      <tr><td>Cần dung lượng nhỏ nhất, chấp nhận mất nét nhẹ</td><td>giữ pixel</td><td>tự nhập</td><td>WebP</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Ứng dụng làm được gì và không làm gì</h2>
+  <ul>
+    <li><b>Mốc 100 KB–2 MB</b> và <b>tự nhập KB</b>; nhập <b>pixel</b> trước khi nén.</li>
+    <li><b>Xuất JPG/PNG/WebP</b>; hiển thị dung lượng trước/sau và tỷ lệ tiết giảm.</li>
+    <li><b>Nén hàng loạt</b>; quá 5 ảnh sẽ có quảng cáo.</li>
+    <li><b>Xử lý trên máy, không cần mạng</b>; <b>ảnh gốc không bị ghi đè</b>.</li>
+    <li><b>Xóa vị trí (EXIF)</b> khi xuất.</li>
+    <li><b>Không có cắt (crop), che (masking) hay chuyển PDF</b> — hãy chọn khung và che dữ liệu trước khi chụp.</li>
+    <li><b>Giảm quá tay sẽ giảm độ phân giải</b> — chữ nhỏ có thể mờ.</li>
+  </ul>
+
+  <h2>Quyền riêng tư và giá</h2>
+  <p>Theo trang Google Play, ảnh được xử lý <b>trên máy</b>, không tải lên máy chủ; không cần tài khoản hay đăng nhập. Mục «An toàn dữ liệu» của Play ghi <b>không thu thập, không chia sẻ dữ liệu</b>. Ứng dụng miễn phí và <b>có quảng cáo</b>. Tên hiển thị trên Google Play (tiếng Hàn): «사진 용량 줄이기 - 여권·이력서·이미지 압축·KB». Các mốc KB, pixel và định dạng mà trang nhận hồ sơ yêu cầu là quy chuẩn cuối cùng.</p>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <p><b>Vì sao ảnh chụp màn hình thành 3 MB?</b><br>Vì là PNG không mất dữ liệu với độ phân giải màn hình cao. Chuyển sang JPG và thu pixel trước — KB sau.</p>
+  <p><b>Có cần mạng không?</b><br>Không. Ứng dụng nén trên máy, dùng offline.</p>
+  <p><b>Ảnh gốc có bị mất không?</b><br>Không. Ứng dụng không ghi đè ảnh gốc; ảnh mới được lưu riêng.</p>
+  <p><b>Có che được thông tin cá nhân không?</b><br>Ứng dụng không có chức năng che (masking) hay cắt. Hãy che hoặc chọn khung trước khi chụp. Ứng dụng xóa vị trí EXIF khi xuất.</p>
+  <p><b>Giảm xong chữ bị mờ?</b><br>Bạn giảm pixel quá thấp. Giữ chiều ngang vừa đủ (1000–1600 px với ảnh chụp màn hình) và chỉ chỉnh KB.</p>
+  <p><b>Có chuyển được sang PDF không?</b><br>Không — ứng dụng không có chức năng chuyển PDF.</p>
+  <p><b>Có được bao nhiêu ảnh một lúc?</b><br>Nén hàng loạt được, nhưng quá 5 ảnh sẽ có quảng cáo.</p>
+  <p><b>Tải ở đâu?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>. Các hướng dẫn khác: <a href="uploadready-visa-vi.html">Ảnh thẻ visa Hàn Quốc 3,5×4,5 cm</a> · <a href="uploadready-ko-family.html">ảnh gia đình in ấn (한국어)</a> · <a href="uploadready-email-en.html">email 1 MB·2 MB (English)</a> · <a href="uploadready-th.html">แบบฟอร์ม (ไทย)</a>.</p>
+
+  <div class="note">
+    Trang này giới thiệu ứng dụng <b>사진 용량 줄이기</b> (Photo Size Reducer). Thông tin ứng dụng theo trang Google Play (12/2026); mốc KB, pixel và định dạng mà trang nhận hồ sơ yêu cầu là quy chuẩn cuối cùng.<br><span class="muted">Ngày 23 tháng 12 năm 2026</span>
+  </div>
+</div>
+</body>
+</html>
