@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>상품 리뷰·구매평·체험단 후기 사진 첨부: 1000px·500KB로 줄이기 — 픽셀 먼저, KB 나중 (사진 용량 줄이기, 무료 Android)</title>
+  <meta name="description" content="쇼핑몰 리뷰·구매평·체험단 후기 사진이 “용량 초과”로 거절될 때: 게시판 안내 확인, 500KB·1MB·1000px 설정, JPG 저장, EXIF 위치 제거, 원본 보존. 사진 용량 줄이기(무료 Android, 오프라인).">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-review.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-review.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="상품 리뷰·구매평·체험단 후기 사진 첨부: 1000px·500KB로 줄이기 — 픽셀 먼저, KB 나중">
+  <meta property="og:description" content="리뷰 게시판 “용량 초과” 해결 — 목표 확인부터 새 파일 저장까지 5단계 (무료 Android).">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-review.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "리뷰 사진이 “용량 초과”로 안 올라가요.", "acceptedAnswer": {"@type": "Answer", "text": "게시판이 적은 숫자(예: 500KB, 1MB)를 확인하고, 앱에서 그 값 이하로 프리셋을 고른 뒤 JPG로 저장하세요. 픽셀 규정이 있으면 가로×세로도 함께 넣습니다."}}, {"@type": "Question", "name": "픽셀과 KB 중 뭘 먼저 맞추나요?", "acceptedAnswer": {"@type": "Answer", "text": "픽셀 먼저, KB 나중입니다. 가로×세로를 정한 뒤 목표 KB를 넣어야 결과가 안정적입니다."}}, {"@type": "Question", "name": "위치정보가 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "변환 과정에서 위치정보(EXIF)가 제거된 새 파일이 저장됩니다. 원본에는 그대로 남으니 원본을 올리지 마세요."}}, {"@type": "Question", "name": "얼굴이나 주소를 가릴 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 앱에는 가림·자르기 기능이 없습니다. 갤러리에서 먼저 자르거나 가린 뒤 변환하세요."}}, {"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 5장을 넘는 일괄 변환은 짧은 광고를 본 뒤 계속할 수 있습니다."}}, {"@type": "Question", "name": "인터넷이 없어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 변환은 기기 안에서 오프라인으로 처리됩니다."}}, {"@type": "Question", "name": "무료인가요? 어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "무료이고 광고가 포함됩니다. Google Play에서 사진 용량 줄이기 (링크는 이 페이지에 있음)를 받으세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 가입 없음 · 사진은 기기 안에서만 처리 · 위치정보(EXIF) 제거 · 100 KB–2 MB</span>
+    <h1>상품 리뷰·구매평·체험단 후기 사진 첨부: 1000px·500KB로 줄이기 — 픽셀 먼저, KB 나중<span class="sub">리뷰 게시판이 “파일이 너무 큽니다”라며 막을 때 — 목표 확인부터 새 파일 저장까지 5단계 (사진 용량 줄이기, 무료 Android)</span></h1>
+    <p>쇼핑몰 리뷰, 구매평, 체험단 후기, 블로그 후기에 사진을 올리다 보면 “이미지 용량 초과”, “최대 5장”, “파일이 너무 큽니다” 같은 문구를 만납니다. 휴대폰으로 찍은 사진 한 장은 보통 수 MB라, 리뷰 게시판이 정한 숫자를 넘기기 쉽습니다. 또 사진에는 촬영 위치와 기기 정보(EXIF)가 함께 들어 있어, 집에서 찍은 사진을 그대로 올리는 게 부담스러울 때도 있습니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 원하는 KB와 픽셀로 줄이고 변환 과정에서 위치정보를 제거해 <b>새 파일로 저장</b>하는 무료 Android 앱입니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 원본을 덮어쓰지 않고 새 파일로 저장 · 변환은 인터넷 없이도 가능 · 자르기·가림·PDF 변환 기능 없음</p>
+  </div>
+
+  <h2 id="why">리뷰 게시판이 보는 세 가지: 용량·픽셀·형식</h2>
+  <p>리뷰 게시판마다 안내 문구는 다르지만 실제로 확인하는 숫자는 비슷합니다. ① <b>파일 용량(KB·MB)</b>, ② <b>가로×세로 픽셀</b>, ③ <b>파일 형식(JPG·PNG 등)</b>입니다. “2MB 이하”만 적혀 있어도 리뷰 사진의 미리보기 크기를 줄이려고 픽셀을 따로 요구하는 곳이 있습니다. 그래서 <b>게시판 안내에 적힌 숫자를 먼저 읽고 → 그 숫자를 앱에 그대로 넣는 순서</b>가 가장 빠릅니다. 스크린샷(PNG)은 특히 주의하세요. 같은 내용이어도 PNG는 JPG보다 몇 배 무거울 수 있습니다.</p>
+  <div class="note"><b>주의:</b> 리뷰 사진에 <b>얼굴, 주소, 전화번호, 운송장, 영수증</b>이 찍혀 있을 수 있습니다. 이 앱은 가림(모자이크)과 자르기 기능이 없으므로, 필요하면 먼저 갤러리에서 잘라내거나 가린 뒤 앱에 넣으세요. 정확한 용량·픽셀 제한은 리뷰 게시판·체험단 안내가 항상 우선입니다.</div>
+
+  <h2 id="steps">5단계</h2>
+  <ol>
+    <li><b>리뷰 게시판 안내를 먼저 읽습니다.</b> “500KB 이하”, “1MB”, “가로 1000px 권장”, “JPG만 가능”, “최대 5장”처럼 적힌 숫자와 형식을 확인합니다. 게시판마다 다르므로 그 안내가 우선입니다.</li>
+    <li><b>앱에서 용량 프리셋을 고릅니다.</b> 100KB·200KB·300KB·500KB·1MB·2MB 버튼 중에서 게시판이 적은 숫자와 같거나 더 작은 값을 고릅니다. 목록에 없는 숫자는 직접 입력합니다.</li>
+    <li><b>픽셀 규정이 있으면 가로×세로를 입력합니다.</b> 리뷰 미리보기나 썸네일처럼 크기를 따로 정한 곳은 두 칸에 숫자를 넣습니다. 픽셀 규정이 없으면 이 단계는 건너뜁니다.</li>
+    <li><b>변환하고 전후 용량을 확인합니다.</b> 앱이 품질과 해상도를 단계적으로 조정해 목표에 맞추고 <b>전 → 후 용량과 절감률</b>을 보여 줍니다. 사진에 따라 목표를 맞추기 위해 해상도가 낮아질 수 있습니다.</li>
+    <li><b>새 파일을 저장하거나 공유합니다.</b> 결과는 새 파일로 저장되며 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>촬영 위치 정보(EXIF)</b>가 제거됩니다. 저장한 파일을 리뷰 게시판에 첨부하세요.</li>
+  </ol>
+
+  <h2>올리는 곳별로 무엇을 고를까</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>올리는 곳</th><th>앱에서 고를 것 (예시)</th><th>함께 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>쇼핑몰 상품 리뷰</td><td>500KB 또는 1MB, JPG</td><td>게시판 안내에 적힌 숫자 우선</td></tr>
+      <tr><td>체험단·후기 게시판</td><td>1MB 또는 2MB, 가로 1000px</td><td>첨부 장수 제한(예: 5장)</td></tr>
+      <tr><td>블로그·SNS 후기</td><td>1MB, JPG 또는 WebP</td><td>화질과 형식</td></tr>
+      <tr><td>해외 쇼핑몰 리뷰</td><td>500KB–2MB, JPG</td><td>영문 페이지의 숫자·단위 확인</td></tr>
+      <tr><td>리뷰 썸네일·프로필</td><td>200KB 이하 + 픽셀 지정</td><td>정사각형 등 비율 규정</td></tr>
+      <tr><td>판매자 상품 사진</td><td>1000×1000px, 1MB 이하</td><td>플랫폼 권장 크기</td></tr>
+      <tr><td>안내에 없는 숫자(예: 700KB)</td><td>직접 입력</td><td>안내 문구를 숫자 그대로 옮기기</td></tr>
+      <tr><td>스크린샷(PNG) 첨부</td><td>JPG 또는 WebP로 변환</td><td>형식 변환 후 용량</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">표의 값은 흔한 예시일 뿐입니다. 실제 제한은 리뷰를 올리는 쇼핑몰·게시판의 안내를 따르세요.</p>
+
+  <h2>위치정보(EXIF), 왜 신경 써야 하나</h2>
+  <p>스마트폰 사진에는 눈에 보이지 않는 EXIF 정보가 들어 있습니다. 촬영한 <b>위치(GPS)</b>, 기기 종류, 촬영 시각, 때로는 카메라 설정까지 함께 저장됩니다. 집에서 찍은 리뷰 사진을 그대로 공개 게시판에 올리면 사진만으로 동네나 동선이 드러날 수 있습니다. 이 앱은 변환 과정에서 <b>위치정보를 제거한 새 파일</b>을 만듭니다. 다만 원본 파일 자체는 그대로 남으므로, <b>원본을 그대로 올리지 않도록</b> 주의하세요.</p>
+
+  <h2>앱이 하는 일</h2>
+  <ul>
+    <li><b>KB 프리셋과 직접 입력:</b> 100KB~2MB 프리셋, 목록에 없는 값은 직접 입력.</li>
+    <li><b>픽셀 입력:</b> 가로×세로를 지정해 리뷰 미리보기·썸네일 규정에 맞춥니다.</li>
+    <li><b>형식 변환:</b> JPG·PNG·WebP 중 필요한 형식으로 저장합니다.</li>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 줄입니다. <b>5장을 넘는 배치</b>는 짧은 광고를 보고 잠금을 풀 수 있습니다(앱 설명에 명시).</li>
+    <li><b>전후 비교:</b> 변환 전후 용량과 절감률을 보고 첨부합니다.</li>
+    <li><b>없는 기능:</b> 자르기, 가림(모자이크), PDF 변환은 없습니다. 필요하면 갤러리에서 먼저 처리하세요.</li>
+  </ul>
+
+  <h2>개인정보와 주의</h2>
+  <p>Google Play 페이지 기준으로 이 앱은 사진을 <b>기기 안에서만 처리</b>하고 서버로 올리지 않습니다. 가입과 로그인이 없고, 변환은 인터넷 연결 없이도 됩니다. 변환 과정에서 위치 정보(EXIF)가 제거되고, 원본 파일은 덮어쓰지 않습니다. Data safety 섹션에는 <b>수집·공유하는 데이터가 없음</b>으로 표시되어 있습니다. 앱 정보는 버전에 따라 바뀔 수 있으니 설치 전에 Play 페이지에서 확인하세요.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>리뷰 사진이 “용량 초과”로 안 올라가요.</b><br>게시판이 적은 숫자(예: 500KB, 1MB)를 확인하고, 앱에서 그 값 이하로 프리셋을 고른 뒤 JPG로 저장하세요. 픽셀 규정이 있으면 가로×세로도 함께 넣습니다.</p>
+  <p><b>픽셀과 KB 중 뭘 먼저 맞추나요?</b><br>픽셀 먼저, KB 나중입니다. 가로×세로를 정한 뒤 목표 KB를 넣어야 결과가 안정적입니다.</p>
+  <p><b>위치정보가 지워지나요?</b><br>변환 과정에서 위치정보(EXIF)가 제거된 새 파일이 저장됩니다. 원본에는 그대로 남으니 원본을 올리지 마세요.</p>
+  <p><b>얼굴이나 주소를 가릴 수 있나요?</b><br>이 앱에는 가림·자르기 기능이 없습니다. 갤러리에서 먼저 자르거나 가린 뒤 변환하세요.</p>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>네. 5장을 넘는 일괄 변환은 짧은 광고를 본 뒤 계속할 수 있습니다.</p>
+  <p><b>인터넷이 없어도 되나요?</b><br>네. 변환은 기기 안에서 오프라인으로 처리됩니다.</p>
+  <p><b>무료인가요? 어디서 받나요?</b><br>무료이고 광고가 포함됩니다. Google Play에서 <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>를 받으세요. 다른 가이드: <a href="uploadready-ko-shop.html">스마트스토어 상품 사진</a> · <a href="uploadready-ko-community.html">커뮤니티·중고거래</a> · <a href="uploadready-ko.html">전체 가이드</a>.</p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>사진 용량 줄이기(Photo Size Reducer)</b> 가이드입니다. 앱 정보는 Google Play 페이지(2026년 12월)를 기준으로 했으며, 리뷰 게시판·쇼핑몰의 정확한 용량·픽셀 제한이 항상 우선입니다.<br><span class="muted">2026년 12월 23일</span>
+  </div>
+</div>
+</body>
+</html>
