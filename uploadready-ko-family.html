@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>가족사진·결혼식 사진, 인화 주문·전송용으로 줄이기 — 픽셀 먼저, KB 나중 (사진 용량 줄이기, 무료 Android)</title>
+  <meta name="description" content="가족사진·결혼식·돌잔치 사진을 인화 주문·단체방 전송용으로 줄이는 순서: 인화 크기별 가로 픽셀(3×5 900×1500, 4×6 1200×1800, 5×7 1500×2100, 300dpi 참고값) → 1MB·500KB → JPG. 일괄 변환, 원본 유지, EXIF 위치 정보 제거, 무료 Android.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-family.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-family.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="가족사진·결혼식 사진, 인화 주문·전송용으로 줄이기">
+  <meta property="og:description" content="인화 크기별 가로 픽셀 → 1MB·500KB → JPG — 픽셀 먼저, KB 나중 (무료 Android).">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-family.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인화 주문에서 뭘 먼저 맞춰야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "가로 픽셀입니다. 4×6인치는 약 1200×1800px(300dpi 기준)가 참고값이고, 그 다음 KB, 마지막이 JPG 형식입니다. 주문 화면 안내가 우선입니다."}}, {"@type": "Question", "name": "픽셀을 줄이면 얼굴이 뭉개지나요?", "acceptedAnswer": {"@type": "Answer", "text": "너무 낮추면 그렇습니다. 인화 크기에 맞는 가로 픽셀을 유지하고 KB만 줄이세요. 원본은 덮어쓰지 않습니다."}}, {"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 일괄 변환(5장 초과 시 광고)으로 같은 목표에 맞춥니다."}}, {"@type": "Question", "name": "위치 정보가 남나요?", "acceptedAnswer": {"@type": "Answer", "text": "앱이 EXIF 위치 정보를 제거합니다."}}, {"@type": "Question", "name": "자르기나 가림(마스킹)이 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "안내되어 있지 않습니다. 구도와 가림은 촬영 전에 정하세요."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play에서 사진 용량 줄이기를 검색하거나 이 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 픽셀 입력 · KB 지정 · JPG/PNG/WebP · 일괄 변환 · 기기 내 처리 · 원본 유지</span>
+    <h1>가족사진·결혼식 사진, 인화 주문·전송용으로 줄이기<span class="sub">인화 주문 화면의 “장당 1~2MB 이하·JPG”에 맞추는 순서 — 가로 픽셀 먼저(1200~1800px), KB 나중(1MB·500KB), JPG 마지막 (사진 용량 줄이기, 무료 Android)</span></h1>
+    <p>가족사진이나 결혼식·돌잔치 사진을 인화 주문하거나 가족 단체방·이메일로 보낼 때 “파일당 1~2MB 이하”, “JPG만”, “가로 1200px 이상” 같은 안내에 막히는 경우가 있습니다. <b>사진 용량 줄이기</b>(Play 제목 <b>사진 용량 줄이기 - 여권·이력서·이미지 압축·KB</b>)는 목표 <b>KB</b>와 <b>가로×세로 픽셀</b>을 직접 입력해 사진을 줄이는 무료 Android 앱입니다. <b>100KB·200KB·500KB·1MB·2MB</b> 프리셋과 임의 KB, JPG·PNG·WebP 변환, 일괄 변환(5장 초과 시 광고)을 <b>기기 안에서</b> 처리하고, 원본을 덮어쓰지 않으며 <b>EXIF 위치 정보</b>를 제거합니다.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a></p>
+  </div>
+
+  <h2>인화 사진은 “KB”보다 “픽셀”이 먼저입니다</h2>
+  <p>인화 주문에서 결과물을 좌우하는 숫자는 파일 용량(KB)이 아니라 <b>가로×세로 픽셀</b>입니다. 인화 크기와 300dpi를 기준으로 하면 대략 이렇게 됩니다(참고값): 3×5인치(76×127mm) ≈ <b>900×1500px</b>, 4×6인치(102×152mm) ≈ <b>1200×1800px</b>, 5×7인치(127×178mm) ≈ <b>1500×2100px</b>. 픽셀을 너무 낮추면 액자에 넣었을 때 사진이 뭉개지고, KB만 맞추려고 픽셀을 줄이는 것이 가장 흔한 실수입니다. 그래서 순서는 <b>가로 픽셀 먼저 → KB 나중 → 형식 JPG 마지막</b>입니다. 정확한 기준은 <b>인화 주문 화면에 적힌 안내</b>가 우선입니다.</p>
+
+  <h2>5단계</h2>
+  <ol>
+    <li><b>주문 화면의 숫자를 적어 둡니다.</b> 예: “JPG, 장당 2MB 이하, 가로 1200px 이상 권장, 최대 20장”. 한 장씩 올리는지 여러 장 한 번에 올리는지도 확인합니다.</li>
+    <li><b>원본 비율을 유지합니다.</b> 가족사진은 대부분 가로로 긴 3:2 또는 4:3입니다. 세로 값은 비율에 맞춰 자동으로 줄어드는 값을 그대로 두면 얼굴이 늘어나지 않습니다. 이 앱에는 자르기·가림(마스킹) 기능이 없으니 구도는 촬영·선택 단계에서 정합니다.</li>
+    <li><b>가로 픽셀을 먼저 맞춥니다.</b> 4×6인치 인화에는 가로 <b>1200~1800</b>, 5×7인치에는 가로 <b>1500~2100</b> 정도를 넣습니다. 화면 공유·단체방 전송용은 가로 <b>1600</b> 정도면 충분합니다.</li>
+    <li><b>목표 KB를 정합니다.</b> <b>1MB 프리셋</b> 또는 <b>500KB 프리셋</b>, 더 작게는 <b>임의 KB</b>에 480~490을 입력합니다. 변환 후 <b>전·후 용량과 절감률</b>을 보고 상한을 넘지 않았는지 확인합니다.</li>
+    <li><b>JPG로 저장하고 미리보기를 확인합니다.</b> 새 파일로 저장되어 원본을 덮어쓰지 않습니다. 얼굴·글자(액자·케이크 문구·날짜)를 확대해서 확인하고, 여러 장이면 <b>일괄 변환</b>(5장 초과 시 광고)으로 같은 목표로 한 번에 줄입니다.</li>
+  </ol>
+
+  <h2>자주 나오는 숫자 정리(참고값)</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>인화·용도</th><th>가로 픽셀(300dpi 기준)</th><th>파일 크기 예</th><th>메모</th></tr></thead>
+    <tbody>
+      <tr><td>3×5인치(76×127mm)</td><td>약 900×1500px</td><td>500KB ~ 1MB</td><td>작은 액자·선물용</td></tr>
+      <tr><td>4×6인치(102×152mm)</td><td>약 1200×1800px</td><td>1MB 이하</td><td>가장 흔한 인화 크기</td></tr>
+      <tr><td>5×7인치(127×178mm)</td><td>약 1500×2100px</td><td>1~2MB</td><td>액자·부모님 선물</td></tr>
+      <tr><td>단체방·이메일 공유</td><td>가로 1600px 내외</td><td>500KB ~ 1MB</td><td>화면 보기 충분</td></tr>
+      <tr><td>원본 보관(백업)</td><td>원본 그대로</td><td>—</td><td>줄인 파일은 사본</td></tr>
+      <tr><td>프리셋</td><td>—</td><td>100KB·200KB·500KB·1MB·2MB</td><td>임의 KB 입력 가능</td></tr>
+      <tr><td>형식</td><td>—</td><td>JPG / PNG / WebP</td><td>PDF 변환 없음</td></tr>
+      <tr><td>위치 정보</td><td>—</td><td>제거</td><td>EXIF GPS 삭제</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>상황별 메모</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상황</th><th>목표</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>온라인 인화 주문</td><td>가로 1200~1800px, 1MB</td><td>주문 화면 최소 픽셀·최대 용량</td></tr>
+      <tr><td>사진관 현장 인화</td><td>가로 1500~2100px, 2MB</td><td>카카오톡·USB로 전달</td></tr>
+      <tr><td>가족 단체방 공유</td><td>가로 1600px, 500KB</td><td>여러 장이면 일괄 변환</td></tr>
+      <tr><td>이메일 첨부</td><td>1~2MB</td><td>메일 서버 상한</td></tr>
+      <tr><td>결혼식 앨범 원본</td><td>원본 유지</td><td>줄인 파일과 원본을 구분</td></tr>
+      <tr><td>부모님 폰에 저장</td><td>가로 1600px, 500KB</td><td>원본은 따로 백업</td></tr>
+      <tr><td>PNG 스크린샷</td><td>JPG로 변환</td><td>확장자 확인</td></tr>
+      <tr><td>위치 정보가 걱정될 때</td><td>EXIF 제거</td><td>변환 후 위치 정보 없음</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>앱이 하는 것과 하지 않는 것</h2>
+  <ul>
+    <li><b>픽셀 입력:</b> 가로·세로 픽셀을 직접 입력.</li>
+    <li><b>KB 지정:</b> 100KB~2MB 프리셋과 임의 KB.</li>
+    <li><b>형식:</b> JPG, PNG, WebP (PDF 변환 없음).</li>
+    <li><b>일괄 변환:</b> 여러 장 같은 목표로 한 번에 (5장 초과 시 광고).</li>
+    <li><b>결과 표시:</b> 전·후 용량과 절감률.</li>
+    <li><b>해상도:</b> 목표에 맞추느라 줄어들 수 있음 — 원본은 그대로 남음.</li>
+    <li><b>기기 내·오프라인 처리, 원본 덮어쓰지 않음, EXIF 위치 정보 제거.</b></li>
+    <li><b>하지 않는 것:</b> 자르기·배경 제거·가림(마스킹)·색 보정은 안내되어 있지 않습니다.</li>
+  </ul>
+
+  <h2>개인정보와 가격</h2>
+  <p>Google Play 기준으로 앱은 <b>무료이며 광고가 포함</b>되고 계정·로그인이 없습니다. 사진은 <b>기기에서 처리</b>되며 Play의 “데이터 보안”에는 <b>수집하는 데이터 없음, 공유하는 데이터 없음</b>으로 표시되어 있습니다. 5장을 넘는 일괄 변환 시 광고가 나옵니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>인화 주문에서 뭘 먼저 맞춰야 하나요?</b><br>가로 픽셀입니다. 4×6인치는 약 1200×1800px(300dpi 기준)가 참고값이고, 그 다음 KB, 마지막이 JPG 형식입니다. 주문 화면 안내가 우선입니다.</p>
+  <p><b>픽셀을 줄이면 얼굴이 뭉개지나요?</b><br>너무 낮추면 그렇습니다. 인화 크기에 맞는 가로 픽셀을 유지하고 KB만 줄이세요. 원본은 덮어쓰지 않습니다.</p>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>네. 일괄 변환(5장 초과 시 광고)으로 같은 목표에 맞춥니다.</p>
+  <p><b>위치 정보가 남나요?</b><br>앱이 EXIF 위치 정보를 제거합니다.</p>
+  <p><b>자르기나 가림(마스킹)이 되나요?</b><br>안내되어 있지 않습니다. 구도와 가림은 촬영 전에 정하세요.</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>. 다른 가이드: <a href="uploadready-ko-license.html">국제운전면허증 사진</a> · <a href="uploadready-ko-shop.html">스마트스토어 상품 사진</a> · <a href="uploadready-ko-return.html">온라인 반품·교환 증빙</a> · <a href="uploadready-ko-univ.html">대학 원서·편입</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기</b> 앱 안내입니다. 앱 정보는 Google Play 페이지(2026년 12월) 기준이고, 인화 크기별 픽셀 수치는 300dpi 기준 참고값입니다 — 실제 기준은 인화 주문 화면 안내가 우선입니다.<br><span class="muted">2026년 12월 23일</span>
+  </div>
+</div>
+</body>
+</html>

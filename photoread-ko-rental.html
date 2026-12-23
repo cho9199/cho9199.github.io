@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>해외 렌터카 계약서·주유소 표지판, 사진 한 장으로 읽기 — 포토리드(Photo Read) 무료 Android</title>
+  <meta name="description" content="해외 렌터카 계약서(Insurance, Excess, Deposit, Full to Full, Daily rate, Late return fee)와 주유소 표지판(Gasoline/Diesel, Pump number, Litre/Gallon, Receipt) 용어를 사진으로 읽고 한국어로 번역·읽어 주는 포토리드 사용법 5단계. 한국어·영어·중국어·일본어 4개 언어, 기기 내 처리, 무료·광고 포함.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ko-rental.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko-rental.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="해외 렌터카 계약서·주유소 표지판, 사진 한 장으로 읽기">
+  <meta property="og:description" content="Rental Agreement · Full to Full · Excess · Deposit · Gasoline/Diesel · Pump Number — 용어표와 5단계 (무료 Android).">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ko-rental.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "한국어로 번역되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 포토리드의 한국어를 선택하면 사진 속 현지어를 번역해 주고 소리 내어 읽어 줍니다."}}, {"@type": "Question", "name": "인터넷이 없어도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "언어 파일을 처음 한 번만 내려받으면 이후에는 기기에서 처리됩니다."}}, {"@type": "Question", "name": "사진이 서버로 가나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play 기준으로 기기에서 처리되고 전송되지 않습니다."}}, {"@type": "Question", "name": "자기부담금이 뭔가요?", "acceptedAnswer": {"@type": "Answer", "text": "사고 시 보험으로 처리되지 않고 내가 내는 금액(Excess/Deductible)입니다. 계약서 조항을 확인하세요."}}, {"@type": "Question", "name": "Full to Full이 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "받을 때 연료가 가득이면 반납할 때도 가득 채워 돌려주는 조건입니다. 반납 전에 주유해야 추가 요금을 피할 수 있습니다."}}, {"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 광고 포함 무료; 계정·구독 없음."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play에서 포토리드(Photo Read)를 검색하거나 이 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 한국어 지원 · 4개 언어 · 기기 내 처리 · 소리 내어 읽기 · 계정 없음</span>
+    <h1>해외 렌터카 계약서·주유소 표지판, 사진 한 장으로 읽기<span class="sub">Rental Agreement · Full to Full · Insurance · Excess · Deposit · Gasoline/Diesel · Pump Number · Return — 용어표와 5단계 (포토리드, 무료 Android)</span></h1>
+    <p>해외에서 렌터카를 빌리면 계약서와 주유소 표지판이 모두 현지 언어입니다. <b>Daily rate</b>(일일 요금), <b>Insurance</b>(보험), <b>Excess</b>(자기부담금), <b>Deposit</b>(보증금), <b>Full to Full</b>(받을 때 가득, 반납 때 가득), <b>Gasoline / Diesel</b>(휘발유/경유), <b>Pump number</b>(주유기 번호). 여기서 <b>연료 정책과 자기부담금</b>을 잘못 알면 반납 때 추가 요금이 붙습니다. <b>포토리드(Photo Read)</b>는 무료 Android 앱으로, 사진 속 글자를 읽어 <b>한국어로 번역</b>하고 <b>소리 내어 읽어</b> 줍니다. <b>한국어·영어·중국어·일본어</b> 4개 언어를 지원하며, 사진과 인식한 글자는 <b>기기 안에서만</b> 처리됩니다. 무료이고 광고가 포함됩니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">TinyLaunch에서 포토리드</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 계정 없음 · 4개 언어 · 기기 내 처리 · 사진은 서버로 보내지 않음</p>
+  </div>
+
+  <h2 id="why">렌터카 계약서에서 먼저 봐야 할 세 가지</h2>
+  <p>렌터카 비용은 <b>일일 요금 × 일수</b>만으로 끝나지 않습니다. ① <b>Insurance / Coverage</b>와 <b>Excess / Deductible</b>(사고 시 내가 내는 자기부담금), ② <b>Fuel policy</b>(Full to Full인지, 선불 연료인지), ③ <b>Deposit</b>(보증금, 카드에 블록되는 금액)이 추가됩니다. 계약서에 <b>Currency</b>(통화)와 <b>VAT / Tax</b>(세금)가 표시되어 있으니 숫자를 그대로 확인하세요. <b>계약서의 조항, 카운터 직원의 설명, 대여사의 이메일 확인서가 우선</b>이며, 앱은 읽기를 도울 뿐입니다. 현지 긴급번호(경찰·구급)는 나라마다 다르므로 <b>119/112 같은 번호를 그대로 가정하지 말고</b> 대여사 안내 카드와 주재원/영사관 안내를 확인하세요.</p>
+  <div class="warn"><b>주의:</b> 차량을 인수할 때 <b>긁힘·파손을 사진으로 남기고</b> 계약서에 표시하세요. <b>보험 가입 여부·자기부담금은 계약서와 카운터 확인서</b>가 기준입니다. 번역 결과는 참고용으로만 쓰세요.</div>
+
+  <h2 id="steps">포토리드로 읽는 5단계</h2>
+  <ol>
+    <li><b>읽을 언어를 고릅니다.</b> 포토리드의 <b>한국어</b>를 선택합니다. 다른 언어를 처음 쓸 때는 앱이 언어 파일을 내려받아 <b>인터넷은 한 번만</b> 필요하고, 그 뒤에는 기기에서 처리됩니다.</li>
+    <li><b>문서를 펴서 정면에서 찍습니다.</b> 계약서는 접힌 부분을 펴고, 그림자와 손가락을 치우세요. 작은 조항은 <b>조항별로 나눠</b> 찍으면 더 잘 읽힙니다.</li>
+    <li><b>번역을 확인하고 [OK]를 누릅니다.</b> 특히 <b>숫자</b>(일일 요금, 일수, 자기부담금, 보증금, 연료량)와 <b>통화</b>, <b>영업시간</b>, <b>반납 시간</b>을 꼭 확인하세요. 흐리게 읽혔으면 다시 찍습니다.</li>
+    <li><b>소리 내어 읽기를 듣습니다(짧은 광고 후).</b> 카운터나 주유소에서 <b>화면을 보여 주며</b> "이 조항이 맞나요?"라고 묻는 데 쓸 수 있습니다.</li>
+    <li><b>중요한 건 대여사 확인서로 한 번 더.</b> 계약서 원본과 이메일 확인서를 보관하고, 사진 속 수치와 비교하세요.</li>
+  </ol>
+
+  <h2>렌터카 계약서 용어표</h2>
+  <p>아래 단어는 <b>일반 예시</b>이며 나라·대여사마다 표기가 다릅니다. <b>계약서와 카운터 설명이 우선입니다.</b></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>현지어(예시)</th><th>한국어</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>Rental Agreement / Contract</td><td>렌터카 계약서</td><td>이름·차종·기간</td></tr>
+      <tr><td>Driver / Additional driver</td><td>운전자 / 추가 운전자</td><td>운전면허·나이 조건</td></tr>
+      <tr><td>Pick-up / Return</td><td>인수 / 반납</td><td>지점·시간</td></tr>
+      <tr><td>Daily rate / Day</td><td>일일 요금 / 일수</td><td>총액과 통화</td></tr>
+      <tr><td>Insurance / Coverage</td><td>보험 / 보장</td><td>무엇이 포함인지</td></tr>
+      <tr><td>CDW / LDW</td><td>차량 손해 면책(보험)</td><td>면책 범위</td></tr>
+      <tr><td>Excess / Deductible</td><td>자기부담금</td><td>사고 시 내는 금액</td></tr>
+      <tr><td>Deposit / Pre-authorisation</td><td>보증금 / 카드 한도 블록</td><td>금액·해제 시점</td></tr>
+      <tr><td>Fuel policy — Full to Full</td><td>연료 정책 — 받을 때·반납 때 가득</td><td>반납 전 주유 필요</td></tr>
+      <tr><td>Fuel / Petrol / Gasoline</td><td>연료 / 휘발유</td><td>주유구 라벨 확인</td></tr>
+      <tr><td>Diesel</td><td>경유(디젤)</td><td>휘발유와 섞으면 큰 손해</td></tr>
+      <tr><td>Unleaded / Premium</td><td>일반 휘발유 / 고급</td><td>권장 연료 등급</td></tr>
+      <tr><td>Electric / Charging</td><td>전기 / 충전</td><td>EV일 때 충전 방식</td></tr>
+      <tr><td>Mileage / Unlimited</td><td>주행거리 / 무제한</td><td>한도 여부</td></tr>
+      <tr><td>Toll / Vignette</td><td>통행료 / 고속도로 스티커</td><td>별도인지 포함인지</td></tr>
+      <tr><td>Parking / Fine</td><td>주차 / 과태료</td><td>금지 구역</td></tr>
+      <tr><td>Vehicle condition report</td><td>차량 상태 점검표</td><td>기존 긁힘 표시</td></tr>
+      <tr><td>Late return fee</td><td>반납 지연 요금</td><td>시간 유예</td></tr>
+      <tr><td>VAT / Tax</td><td>부가세</td><td>포함 여부</td></tr>
+      <tr><td>Currency</td><td>통화</td><td>환율·결제 통화</td></tr>
+      <tr><td>Emergency number</td><td>긴급 연락처</td><td>대여사·보험사 번호</td></tr>
+      <tr><td>Roadside assistance</td><td>긴급 출동 지원</td><td>전화번호·조건</td></tr>
+      <tr><td>Drop-off fee</td><td>다른 지점 반납 수수료</td><td>편도 반납 가능 여부</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>주유소 표지판 용어표</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>현지어(예시)</th><th>한국어</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>Self service / Full service</td><td>셀프 주유 / 직원 주유</td><td>직원 주유는 팁·요금</td></tr>
+      <tr><td>Pump number</td><td>주유기 번호</td><td>계산대에 알려 주는 번호</td></tr>
+      <tr><td>Unleaded / 95 / 98</td><td>휘발유 / 옥탄가</td><td>차량 권장 등급</td></tr>
+      <tr><td>Diesel / Gasoil</td><td>경유</td><td>검정·노랑 노즐</td></tr>
+      <tr><td>Litre / Gallon</td><td>리터 / 갤런</td><td>단위(미국은 갤런)</td></tr>
+      <tr><td>Price per litre</td><td>리터당 가격</td><td>숫자 확인</td></tr>
+      <tr><td>Pre-pay / Pay at pump</td><td>선불 / 주유기 결제</td><td>주의 안내문</td></tr>
+      <tr><td>Cash / Card</td><td>현금 / 카드</td><td>카드 전용·현금 전용</td></tr>
+      <tr><td>Receipt</td><td>영수증</td><td>반납 증빙용</td></tr>
+      <tr><td>Car wash / Vacuum</td><td>세차 / 청소기</td><td>별도 요금</td></tr>
+      <tr><td>Air / Water</td><td>공기 / 물</td><td>타이어 공기압</td></tr>
+      <tr><td>Shop / Toilet</td><td>편의점 / 화장실</td><td>영업시간</td></tr>
+      <tr><td>Closed / Out of order</td><td>영업 종료 / 고장</td><td>다른 주유소 확인</td></tr>
+      <tr><td>No service</td><td>영업 안 함</td><td>시간대</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>상황별 메모</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상황</th><th>무엇을 찍을까</th><th>확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>인수할 때</td><td>계약서·차량 상태 점검표</td><td>기존 긁힘·연료량·주행거리</td></tr>
+      <tr><td>보험 고를 때</td><td>Insurance·Excess 부분</td><td>자기부담금 금액</td></tr>
+      <tr><td>보증금 확인</td><td>Deposit·Pre-authorisation</td><td>금액·해제 시점</td></tr>
+      <tr><td>주유할 때</td><td>주유구 라벨·주유기 표시</td><td>휘발유/경유·단위</td></tr>
+      <tr><td>반납 전</td><td>Full to Full·Late return fee</td><td>주유 필요 여부·시간</td></tr>
+      <tr><td>통행료 고속도로</td><td>Toll·Vignette 안내</td><td>스티커/자동 결제</td></tr>
+      <tr><td>주차 금지 구역</td><td>Parking·Fine 표지</td><td>견인 안내</td></tr>
+      <tr><td>차가 고장 났을 때</td><td>Roadside assistance 카드</td><td>전화번호</td></tr>
+      <tr><td>편도 반납</td><td>Drop-off fee</td><td>다른 지점 반납 가능 여부</td></tr>
+      <tr><td>계약 연장</td><td>Daily rate·Extension 안내</td><td>추가 요금</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>포토리드가 할 수 있는 것과 없는 것</h2>
+  <ul>
+    <li><b>지원 4개 언어:</b> 한국어, 영어, 중국어, 일본어. 한국어로 번역해 읽어 줍니다.</li>
+    <li><b>첫 인터넷:</b> 언어 파일을 한 번만 내려받고, 이후 인식·번역·읽기는 기기에서 처리.</li>
+    <li><b>흐린 사진·손글씨</b>는 정확도가 떨어질 수 있음(앱 자체 안내).</li>
+    <li><b>음성 데이터:</b> 일부 기기는 소리 내어 읽기용 음성 팩 설치가 필요할 수 있음.</li>
+    <li><b>무료·광고 포함:</b> 소리 내어 읽기 전 짧은 광고. 계정·구독 없음.</li>
+    <li><b>계약 판단은 아님:</b> 앱은 글자를 읽어 줄 뿐, 보험·요금·면책의 최종 해석은 계약서와 대여사가 결정합니다.</li>
+  </ul>
+
+  <h2>개인정보와 가격</h2>
+  <p>Google Play 페이지 기준으로 사진과 인식한 글자는 <b>기기에서 처리</b>되며 서버로 보내지 않습니다. 계정·로그인이 없습니다. Play “데이터 보안”에는 <b>수집하는 데이터 없음, 공유하는 데이터 없음</b>으로 표시되어 있습니다. 앱은 무료이며 <b>광고가 포함</b>되어 있습니다.</p>
+  <p><b>TinyLaunch:</b> 포토리드는 2026년 12월 21일 17:00(한국 시간) TinyLaunch에 공개되었습니다 — <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a>.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>한국어로 번역되나요?</b><br>네. 포토리드의 한국어를 선택하면 사진 속 현지어를 번역해 주고 소리 내어 읽어 줍니다.</p>
+  <p><b>인터넷이 없어도 되나요?</b><br>언어 파일을 처음 한 번만 내려받으면 이후에는 기기에서 처리됩니다.</p>
+  <p><b>사진이 서버로 가나요?</b><br>Google Play 기준으로 기기에서 처리되고 전송되지 않습니다.</p>
+  <p><b>자기부담금이 뭔가요?</b><br>사고 시 보험으로 처리되지 않고 내가 내는 금액(Excess/Deductible)입니다. 계약서 조항을 확인하세요.</p>
+  <p><b>Full to Full이 무슨 뜻인가요?</b><br>받을 때 연료가 가득이면 반납할 때도 가득 채워 돌려주는 조건입니다. 반납 전에 주유해야 추가 요금을 피할 수 있습니다.</p>
+  <p><b>무료인가요?</b><br>네, 광고 포함 무료; 계정·구독 없음.</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">포토리드(Photo Read)</a>. 다른 가이드: <a href="photoread-ko-airport.html">해외 공항 안내 읽기</a> · <a href="photoread-ko-kiosk.html">해외 키오스크·메뉴판</a> · <a href="photoread-ko-medicine.html">해외 약국 약봉투</a> · <a href="photoread-ko-receipt.html">면세점·약국 영수증</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>포토리드(Photo Read)</b> 안내입니다. 앱 정보는 Google Play 페이지(2026년 12월) 기준이며, 렌터카 계약·보험·요금은 대여사 계약서와 카운터 확인서가 우선합니다.<br><span class="muted">2026년 12월 23일</span>
+  </div>
+</div>
+</body>
+</html>
