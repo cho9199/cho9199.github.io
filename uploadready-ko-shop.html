@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스마트스토어 상품 사진 1000×1000·1MB 이하로 줄이기 — 사진 용량 줄이기 (무료 Android)</title>
+  <meta name="description" content="스마트스토어·오픈마켓 상품 사진을 1000×1000 픽셀, 500KB~1MB로 줄이는 5단계. 픽셀 먼저, KB 나중, JPG. 일괄 변환, EXIF 위치 제거, 기기 내 처리. 사진 용량 줄이기: 100KB~2MB 프리셋·임의 KB, 무료·광고 포함.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-shop.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-shop.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="스마트스토어 상품 사진 1000×1000·1MB로 줄이기">
+  <meta property="og:description" content="대표 이미지·추가 컷·상세 페이지 사진을 픽셀 먼저, KB 나중, JPG 마지막 순서로.">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-shop.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "상품 사진은 몇 픽셀로 줄여야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "플랫폼 등록 화면의 권장 픽셀이 우선입니다. 대표 이미지는 정사각형 1000×1000 이상을 권장하는 경우가 많으니, 안내를 확인한 뒤 그 숫자를 입력하세요."}}, {"@type": "Question", "name": "원본이 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 새 파일로 저장하며 원본은 덮어쓰지 않습니다."}}, {"@type": "Question", "name": "위치 정보도 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 사진 파일의 EXIF 위치 정보를 제거합니다."}}, {"@type": "Question", "name": "사진을 잘라 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 자르기·가림 기능은 안내되어 있지 않습니다. 비율은 먼저 갤러리에서 맞춘 뒤 가져오세요."}}, {"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 무료이며 광고를 포함합니다. 일괄 변환은 5장을 넘으면 광고가 표시됩니다."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play에서 사진 용량 줄이기를 검색하거나 이 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 100KB~2MB 프리셋 · 임의 KB · 픽셀 입력 · JPG/PNG/WebP · 일괄 변환 · 기기 내 처리</span>
+    <h1>스마트스토어·오픈마켓 상품 사진, 1000×1000 픽셀·1MB 이하로 줄이기<span class="sub">폰으로 찍은 3~8MB 상품 사진이 등록 화면에서 막힐 때 — 픽셀 먼저, KB 나중, JPG 마지막 5단계 (사진 용량 줄이기, 무료 Android)</span></h1>
+    <p>스마트스토어·오픈마켓·중고거래 앱에 상품 사진을 올리면 대표 이미지는 보통 <b>정사각형</b>에 일정 픽셀 이상, 파일은 <b>1MB·2MB 이하</b>를 권장합니다. 폰으로 찍은 사진은 3~8MB가 대부분이라 그대로는 느리게 올라가거나 용량 초과로 거절됩니다. <b>사진 용량 줄이기</b>(Play 제목 <b>사진 용량 줄이기 - 여권·이력서·이미지 압축·KB</b>)는 <b>가로×세로 픽셀</b>과 <b>목표 KB</b>를 직접 입력해 상품 사진을 한 번에 줄이는 무료 Android 앱입니다. <b>100KB·200KB·500KB·1MB·2MB</b> 프리셋과 임의 KB, JPG·PNG·WebP, <b>일괄 변환</b>(5장 초과 시 광고), 전·후 용량 표시를 <b>기기 안에서</b> 처리합니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 계정 없음 · 기기 내·오프라인 · 원본 덮어쓰지 않음 · EXIF 위치 정보 제거</p>
+  </div>
+
+  <h2 id="why">상품 사진은 왜 픽셀과 KB를 따로 봐야 하나</h2>
+  <p>등록 화면이 상품 사진에 대해 묻는 것은 세 가지입니다: <b>비율·픽셀</b>, <b>파일 용량(KB·MB)</b>, <b>형식(JPG·PNG)</b>. 이 셋은 서로 다른 숫자입니다. 픽셀을 줄이면 파일 크기도 대체로 줄지만, <b>픽셀을 그대로 두고 KB만 낮추면</b> 압축률이 높아져 글자·테두리가 뭉개지고, <b>픽셀만 줄이고 KB를 안 보면</b> 여전히 용량 초과로 막힙니다. 그래서 순서는 <b>정사각형으로 자르기 → 픽셀(예: 1000×1000) → 목표 KB(예: 500KB·1MB) → 형식(JPG)</b>. 앱은 <b>자르기 기능은 제공하지 않으므로</b> 비율은 먼저 갤러리 편집에서 맞춘 뒤 가져옵니다. 플랫폼이 안내하는 정확한 권장 픽셀·최대 용량은 <b>등록 화면의 안내와 플랫폼 정책</b>이 우선입니다.</p>
+
+  <h2 id="steps">5단계</h2>
+  <ol>
+    <li><b>등록 화면의 숫자를 확인합니다.</b> 권장 픽셀(예: 정사각형 1000×1000 이상)과 최대 용량(예: 1MB·2MB 이하), 허용 형식(JPG)을 적어 둡니다.</li>
+    <li><b>비율을 먼저 맞춥니다.</b> 갤러리에서 1:1 정사각형으로 자르거나, 세로 사진이면 상품이 가운데 오도록 자릅니다. 앱은 자르기를 하지 않으므로 이 단계가 먼저입니다.</li>
+    <li><b>픽셀을 입력합니다.</b> 앱에서 가로·세로에 예: <b>1000 × 1000</b>. 너무 작게(예: 500px) 잡으면 상세 화면에서 흐려 보입니다.</li>
+    <li><b>목표 KB를 고릅니다.</b> <b>500KB</b> 또는 <b>1MB 프리셋</b>, 또는 임의 KB. 변환 뒤 <b>전·후 용량과 절감률</b>을 확인합니다.</li>
+    <li><b>여러 장은 일괄 변환으로.</b> 같은 목표로 한 번에 바꾸고(5장 초과 시 광고), 새 파일로 저장된 결과가 <b>원본을 덮어쓰지 않는지</b> 확인합니다. 파일의 <b>EXIF 위치 정보</b>는 앱이 제거합니다.</li>
+  </ol>
+
+  <h2>상품 사진 유형별 메모</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>유형</th><th>흔한 문제</th><th>제안</th></tr></thead>
+    <tbody>
+      <tr><td>대표 이미지(정사각형)</td><td>3~8MB로 용량 초과</td><td>1000×1000, JPG, 500KB~1MB</td></tr>
+      <tr><td>추가 컷(각도별)</td><td>여러 장이라 하나씩 줄이기 번거로움</td><td>일괄 변환으로 같은 목표 적용</td></tr>
+      <tr><td>상세 페이지 이미지</td><td>글자가 많은데 압축이 세면 뭉개짐</td><td>픽셀을 작성 원본 크기로 두고 KB만 조정</td></tr>
+      <tr><td>옵션·색상 비교 컷</td><td>색이 밋밋해짐</td><td>과도한 압축 피하고 1MB 프리셋 사용</td></tr>
+      <tr><td>중고거래 사진</td><td>용량 제한 + 위치 정보 노출</td><td>500KB~1MB, EXIF 제거</td></tr>
+      <tr><td>PNG로 캡처한 도안</td><td>PNG가 더 큼</td><td>JPG 또는 WebP로 변환</td></tr>
+      <tr><td>세로 상품 사진</td><td>정사각형 등록에서 잘림</td><td>먼저 1:1로 자르기(앱은 자르기 없음)</td></tr>
+      <tr><td>원본 보관</td><td>다시 편집할 원본이 사라짐</td><td>원본은 덮어쓰지 않음 — 새 파일만 저장</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>앱이 하는 것과 하지 않는 것</h2>
+  <ul>
+    <li><b>픽셀 입력:</b> 가로·세로를 직접 입력합니다.</li>
+    <li><b>KB 지정:</b> 100KB~2MB 프리셋과 임의 KB.</li>
+    <li><b>형식:</b> JPG, PNG, WebP.</li>
+    <li><b>일괄 변환:</b> 여러 장을 같은 목표로 한 번에 (5장 초과 시 광고가 표시됨).</li>
+    <li><b>결과 표시:</b> 전·후 용량과 절감률.</li>
+    <li><b>해상도:</b> 목표에 맞추느라 줄어들 수 있습니다.</li>
+    <li><b>기기 내·오프라인 처리</b>, <b>원본 덮어쓰지 않음</b>, <b>EXIF 위치 정보 제거</b>.</li>
+    <li><b>하지 않는 것:</b> 자르기, 배경 제거, 가림(마스킹) 기능은 안내되어 있지 않습니다.</li>
+  </ul>
+
+  <h2>개인정보와 가격</h2>
+  <p>Google Play 페이지 기준으로 앱은 <b>무료이며 광고를 포함</b>하고, 계정이나 로그인이 없습니다. 사진은 <b>기기 안에서</b> 처리되며 오프라인에서도 작동합니다. Play의 「데이터 보안」에는 <b>수집하는 데이터 없음, 공유하는 데이터 없음</b>으로 표시되어 있습니다. 상점 페이지에는 인터페이스 언어 안내가 없어 일부 기기에서 영어로 보일 수 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>상품 사진은 몇 픽셀로 줄여야 하나요?</b><br>플랫폼 등록 화면의 권장 픽셀이 우선입니다. 대표 이미지는 정사각형 1000×1000 이상을 권장하는 경우가 많으니, 안내를 확인한 뒤 그 숫자를 입력하세요.</p>
+  <p><b>원본이 지워지나요?</b><br>아니요. 새 파일로 저장하며 원본은 덮어쓰지 않습니다.</p>
+  <p><b>위치 정보도 지워지나요?</b><br>네. 사진 파일의 EXIF 위치 정보를 제거합니다.</p>
+  <p><b>사진을 잘라 주나요?</b><br>아니요. 자르기·가림 기능은 안내되어 있지 않습니다. 비율은 먼저 갤러리에서 맞춘 뒤 가져오세요.</p>
+  <p><b>무료인가요?</b><br>네. 무료이며 광고를 포함합니다. 일괄 변환은 5장을 넘으면 광고가 표시됩니다.</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>. 다른 가이드: <a href="uploadready-ko-messenger.html">카톡·문자로 사진 여러 장 보내기</a> · <a href="uploadready-ko-community.html">커뮤니티·중고거래·블로그 첨부</a> · <a href="uploadready-ko-youtube.html">유튜브 썸네일 1280×720</a> · <a href="uploadready-ko-docs.html">계약서·영수증 스캔</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기(사진 용량 줄이기 - 여권·이력서·이미지 압축·KB)</b>를 소개합니다. 앱 정보는 Google Play 페이지(2026년 12월) 기준이며, 실제 등록 기준은 각 플랫폼의 안내를 따릅니다.<br><span class="muted">2026년 12월 23일</span>
+  </div>
+</div>
+</body>
+</html>
