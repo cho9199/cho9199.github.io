@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>온라인 반품·교환 신청 사진, 500KB·1000px로 줄이기 — 파손·오배송 증빙 (무료 Android)</title>
+  <meta name="description" content="쇼핑몰 반품·교환 신청 화면에 올릴 증빙 사진(파손, 오배송, 구성품 누락, 배송 라벨, 주문서)을 500KB·가로 1000~1600px·JPG로 맞추는 5단계. 픽셀 먼저, KB 나중, 형식 마지막. 사진 용량 줄이기: 프리셋 100KB~2MB, 임의 KB, 일괄 변환, EXIF 제거, 기기 내 처리, 무료·광고.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-return.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-return.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="온라인 반품·교환 신청 사진, 500KB로 줄이기">
+  <meta property="og:description" content="파손 · 오배송 · 구성품 누락 · 배송 라벨 — 가로 1000~1600px 먼저, 500KB 나중 (무료 Android).">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-return.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "반품 사진은 몇 KB로 줄여야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "신청 화면에 적힌 상한이 우선입니다. 흔히 파일당 500KB 이하, JPG를 요구합니다."}}, {"@type": "Question", "name": "글자가 뭉개지지 않게 하려면?", "acceptedAnswer": {"@type": "Answer", "text": "KB보다 가로 픽셀을 먼저 지키세요. 가로 1000~1600px로 둔 뒤 500KB에 맞추고, 확대해 글자를 확인합니다."}}, {"@type": "Question", "name": "원본이 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 새 파일로 저장하며 원본은 덮어쓰지 않습니다."}}, {"@type": "Question", "name": "위치 정보도 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 사진 파일의 EXIF 위치 정보를 제거합니다."}}, {"@type": "Question", "name": "주민번호를 가려 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 가림(마스킹) 기능은 없습니다. 촬영 전에 먼저 가리세요."}}, {"@type": "Question", "name": "무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 무료이며 광고를 포함합니다. 일괄 변환은 5장을 넘으면 광고가 표시됩니다."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: 사진 용량 줄이기를 검색하거나 이 페이지의 Google Play 링크를 여세요."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 픽셀 입력 · KB 지정 · JPG/PNG/WebP · 기기 내 처리 · 원본 유지</span>
+    <h1>온라인 반품·교환 신청 사진, 500KB로 줄이기<span class="sub">파손·오배송·구성품 누락 증빙 사진 — 가로 1000~1600px 먼저, 500KB 나중, JPG 마지막 (사진 용량 줄이기, 무료 Android)</span></h1>
+    <p>쇼핑몰·앱 반품(교환) 신청 화면에서 “사진을 첨부해 주세요”라고 하는데, “파일당 500KB 이하” 또는 “JPG만”이라는 안내에 막히는 경우가 많습니다. <b>사진 용량 줄이기</b>(Play 제목 <b>사진 용량 줄이기 - 여권·이력서·이미지 압축·KB</b>)는 목표 <b>KB</b>와 <b>가로×세로 픽셀</b>을 직접 입력해 사진을 줄이는 무료 Android 앱입니다. <b>100KB·200KB·500KB·1MB·2MB</b> 프리셋과 임의 KB, JPG·PNG·WebP 변환, 일괄 변환(5장 초과 시 광고)을 <b>기기 안에서</b> 처리하고, 원본을 덮어쓰지 않으며 <b>EXIF 위치 정보</b>를 제거합니다.</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a></p>
+  </div>
+
+  <h2>반품 증빙 사진은 “사진 크기”보다 “사실 확인”이 먼저입니다</h2>
+    <p>반품·교환 심사에서 보는 것은 예쁜 사진이 아니라 <b>파손 부위·오배송 상품·택배 송장·주문서</b>가 분명히 보이는지입니다. 여기서 흔한 실수는 <b>KB만 맞추려고 픽셀을 너무 낮추는 것</b>입니다. 상품 라벨의 글씨나 파손 부위가 뭉개지면 “사진이 선명하지 않다”는 답을 받기 쉽습니다. 그래서 순서는 <b>가로 픽셀 먼저(1000~1600px 정도) → KB 나중(500KB) → 형식 JPG 마지막</b>입니다. 정확한 기준은 <b>반품 신청 화면에 적힌 안내</b>가 우선입니다.</p>
+    <h2>5단계</h2>
+    <ol>
+      <li><b>반품 화면의 숫자를 적어 둡니다.</b> 예: “JPG, 파일당 500KB 이하, 최대 3장”. 사진을 몇 장까지 올릴 수 있는지도 확인합니다.</li>
+      <li><b>증빙을 반듯하게 찍습니다.</b> 상품 전체(포장·구성품), 파손·오염 부위의 접사, 배송 라벨(운송장), 주문서·영수증을 각각 찍습니다. 그림자가 없게 위에서 찍습니다. 앱은 자르기·가림(마스킹) 기능이 없으므로, 필요하면 촬영 전에 가려 두거나 먼저 잘라 둡니다.</li>
+      <li><b>가로 픽셀을 먼저 맞춥니다.</b> 예를 들어 가로 <b>1000~1600</b>, 세로는 비율에 맞춰 줄어드는 값. 문서·라벨 사진은 원본 비율 그대로 두는 것이 글자가 덜 찌그러집니다.</li>
+      <li><b>목표 KB를 정합니다.</b> <b>500KB 프리셋</b> 또는 <b>임의 KB</b>에 480~490을 입력합니다. 변환 후 <b>전·후 용량과 절감률</b>을 보고 결과가 500KB 이하인지 확인합니다.</li>
+      <li><b>JPG로 저장하고 미리보기를 확인합니다.</b> 새 파일로 저장되며 원본을 덮어쓰지 않습니다. 반품 화면에 올린 뒤 <b>확대해서 글씨와 파손 부위가 보이는지</b> 꼭 확인하세요. EXIF 위치 정보는 앱이 제거합니다.</li>
+    </ol>
+    <h2>자주 나오는 숫자 정리</h2>
+    <table>
+      <thead><tr><th>항목</th><th>흔히 보이는 값</th><th>메모</th></tr></thead>
+      <tbody>
+        <tr><td>파일 크기</td><td>500KB ~ 5MB 이하</td><td>신청 화면의 상한 우선</td></tr>
+        <tr><td>형식</td><td>JPG / PNG</td><td>앱은 PDF 변환 없음</td></tr>
+        <tr><td>가로 픽셀</td><td>1000 ~ 1600 px</td><td>라벨·글자 선명도 유지용 참고값</td></tr>
+        <tr><td>프리셋</td><td>100KB·200KB·500KB·1MB·2MB</td><td>임의 KB 입력 가능</td></tr>
+        <tr><td>장수</td><td>1 ~ 5장</td><td>여러 장이면 일괄 변환(5장 초과 시 광고)</td></tr>
+        <tr><td>위치 정보</td><td>제거</td><td>EXIF GPS 삭제</td></tr>
+        <tr><td>가림 / 자르기</td><td>없음</td><td>촬영 전에 직접 가리거나 잘라 둘 것</td></tr>
+        <tr><td>원본</td><td>덮어쓰지 않음</td><td>새 파일로 저장</td></tr>
+      </tbody>
+    </table>
+    <h2>상황별 메모</h2>
+    <table>
+      <thead><tr><th>상황</th><th>찍을 것</th><th>확인할 점</th></tr></thead>
+      <tbody>
+        <tr><td>상품 파손</td><td>전체 + 파손 부위 접사</td><td>파손이 선명하게 보이는지</td></tr>
+        <tr><td>오배송·다른 상품</td><td>상품 전체 + 라벨 + 주문서</td><td>모델명·색상·사이즈</td></tr>
+        <tr><td>구성품 누락</td><td>박스·포장·내용물 전체</td><td>빠진 구성품이 무엇인지</td></tr>
+        <tr><td>배송 라벨</td><td>운송장 전체가 보이게</td><td>운송장 번호·날짜</td></tr>
+        <tr><td>식품·유통기한</td><td>유통기한과 제품명</td><td>날짜가 읽히는지</td></tr>
+        <tr><td>의류 사이즈 불만</td><td>사이즈 라벨 + 상품 전체</td><td>택·라벨 글자</td></tr>
+        <tr><td>여러 장 첨부</td><td>일괄 변환</td><td>5장 초과 시 광고</td></tr>
+        <tr><td>“JPG만” 안내</td><td>PNG·WebP면 JPG로 변환</td><td>파일 확장자 확인</td></tr>
+      </tbody>
+    </table>
+    <h2>앱이 하는 것과 하지 않는 것</h2>
+    <ul>
+      <li><b>픽셀 입력:</b> 가로·세로를 직접 입력.</li>
+      <li><b>KB 지정:</b> 100KB~2MB 프리셋과 임의 KB.</li>
+      <li><b>형식:</b> JPG, PNG, WebP (PDF 변환 없음).</li>
+      <li><b>일괄 변환:</b> 여러 장 같은 목표로 한 번에 (5장 초과 시 광고).</li>
+      <li><b>결과 표시:</b> 전·후 용량과 절감률.</li>
+      <li><b>해상도:</b> 목표에 맞추느라 줄어들 수 있음.</li>
+      <li><b>기기 내·오프라인 처리, 원본 덮어쓰지 않음, EXIF 위치 정보 제거.</b></li>
+      <li><b>하지 않는 것:</b> 자르기·배경 제거·가림(마스킹) 기능은 안내되어 있지 않습니다.</li>
+    </ul>
+    <h2>개인정보와 가격</h2>
+    <p>Google Play 페이지 기준으로 앱은 <b>무료이며 광고를 포함</b>하고 계정·로그인이 없습니다. 사진은 <b>기기 안에서</b> 처리되며 오프라인에서도 작동합니다. Play의 「데이터 보안」에는 <b>수집하는 데이터 없음, 공유하는 데이터 없음</b>으로 표시되어 있습니다. 상점 페이지에 인터페이스 언어 안내가 없어 일부 기기에서 영어로 보일 수 있습니다.</p>
+    <h2>자주 묻는 질문</h2>
+    <p><b>반품 사진은 몇 KB로 줄여야 하나요?</b><br>신청 화면에 적힌 상한이 우선입니다. 흔히 파일당 500KB 이하, JPG를 요구합니다.</p>
+    <p><b>글자가 뭉개지지 않게 하려면?</b><br>KB보다 <b>가로 픽셀</b>을 먼저 지키세요. 가로 1000~1600px로 둔 뒤 500KB에 맞추고, 확대해 글자를 확인합니다.</p>
+    <p><b>원본이 지워지나요?</b><br>아니요. 새 파일로 저장하며 원본은 덮어쓰지 않습니다.</p>
+    <p><b>위치 정보도 지워지나요?</b><br>네. 사진 파일의 EXIF 위치 정보를 제거합니다.</p>
+    <p><b>주민번호를 가려 주나요?</b><br>아니요. 가림(마스킹) 기능은 없습니다. 촬영 전에 먼저 가리세요.</p>
+    <p><b>무료인가요?</b><br>네. 무료이며 광고를 포함합니다. 일괄 변환은 5장을 넘으면 광고가 표시됩니다.</p>
+    <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기</a>. 다른 가이드: <a href="uploadready-ko-docs.html">계약서·영수증 사진</a> · <a href="uploadready-ko-shop.html">스마트스토어 상품 사진</a> · <a href="uploadready-ko-community.html">커뮤니티·중고거래 사진</a> · <a href="uploadready-ko-messenger.html">카톡·문자 여러 장</a>.</p>
+
+  <div class="note">
+    이 페이지는 <b>사진 용량 줄이기</b> 앱 안내입니다. 앱 정보는 Google Play 페이지(2026년 12월) 기준이며, 반품·교환 기준은 각 쇼핑몰의 신청 화면 안내가 우선입니다.<br><span class="muted">2026년 12월 23일</span>
+  </div>
+</div>
+</body>
+</html>
