@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>พัสดุถึงแต่ไม่อยู่บ้าน: อ่านข้อความ택배, ตู้พัสดุอัตโนมัติ (무인택배함) และ편의점รับพัสดุจากภาพ — Photo Read (Android ฟรี)</title>
+  <meta name="description" content="택배 · 운송장 · 송장번호 · 배송 · 부재 · 문 앞 · 경비실 · 무인택배함 · 보관함 · 비밀번호 · 편의점 · 반품 — ตารางคำศัพท์ 20 คำ สถานการณ์ 10 แบบ และ 4 ขั้นตอนกับ Photo Read (Android ฟรี ประมวลผลในเครื่อง)">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-th-parcel.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/photoread-th-parcel.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="พัสดุถึงแต่ไม่อยู่บ้าน: อ่านข้อความ택배·무인택배함 จากภาพ">
+  <meta property="og:description" content="택배 · 운송장 · 무인택배함 · 편의점 — คำศัพท์และ 4 ขั้นตอน (Photo Read, Android ฟรี)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-th-parcel.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Photo Read มีภาษาไทยไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ มี 4 ภาษา: เกาหลี อังกฤษ จีนกลาง ญี่ปุ่น — เลือก English แล้วอ่านคำแปลภาษาอังกฤษ"}}, {"@type": "Question", "name": "ต้องใช้อินเทอร์เน็ตไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ครั้งแรกต้องใช้ 1 ครั้งเพื่อดาวน์โหลดไฟล์ภาษา หลังจากนั้นประมวลผลในเครื่อง"}}, {"@type": "Question", "name": "ภาพถูกส่งขึ้นเซิร์ฟเวอร์ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ ประมวลผลในเครื่อง ตาม Google Play «Data safety» แอปไม่เก็บและไม่แบ่งปันข้อมูล"}}, {"@type": "Question", "name": "ฟรีไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ฟรี มีโฆษณา (โฆษณาสั้นก่อนอ่านออกเสียง)"}}, {"@type": "Question", "name": "ถ้าอ่านเลขพัสดุไม่ชัด?", "acceptedAnswer": {"@type": "Answer", "text": "ถ่ายใหม่ให้ใกล้ขึ้น วางโทรศัพท์ขนานกับข้อความ และหลีกเลี่ยงแสงสะท้อนบนจอ แล้วตรวจตัวเลขทุกหลัก"}}, {"@type": "Question", "name": "ดาวน์โหลดที่ไหน?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Read · TinyLaunch: tinylaunch.com/launch/33726-photo-read (ลิงก์อยู่ตอนต้นหน้า)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← แอปทั้งหมด</a>
+    <span>조봉기 · แอป Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">ฟรี · Android · 4 ภาษา · ประมวลผลในเครื่อง · อ่านออกเสียง · ไม่ต้องมีบัญชี</span>
+    <h1>พัสดุถึงแล้วแต่อยู่บ้านไม่ได้: อ่านข้อความ택배, ตู้พัสดุอัตโนมัติ (무인택배함) และ편의점รับพัสดุจากภาพ<span class="sub">택배 · 운송장 · 송장번호 · 배송 · 부재 · 문 앞 · 경비실 · 무인택배함 · 보관함 · 비밀번호 · 수령 · 편의점 · 반품 — ตารางคำศัพท์และ 4 ขั้นตอน (Photo Read, Android ฟรี)</span></h1>
+    <p>ในเกาหลี พัสดุที่ส่งถึงตอนไม่มีคนอยู่บ้านมักถูกนำไปไว้ที่ <b>문 앞</b> (หน้าประตู), <b>경비실</b> (ป้อมยาม), <b>무인택배함</b> (ตู้รับพัสดุอัตโนมัติ) หรือ <b>편의점</b> (ร้านสะดวกซื้อ เช่น CU, GS25) และจะมีการส่งข้อความ <b>알림톡</b> มาบอกเลขพัสดุกับรหัสผ่านตู้ ข้อความและป้ายบนตู้เขียนเป็น<b>ภาษาเกาหลี</b>ทั้งหมด: <b>운송장번호</b> (เลขพัสดุ), <b>보관함</b> (ช่องเก็บ), <b>비밀번호</b> (รหัส) <b>Photo Read</b> เป็นแอป Android ฟรีที่อ่านข้อความในภาพ แปล และอ่านออกเสียง — <b>ในโทรศัพท์เครื่องนั้น</b></p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">เปิดใน Google Play</a>
+      <a class="btn ghost" href="#steps">ดู 4 ขั้นตอน</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">Photo Read — TinyLaunch</a>
+    </p>
+    <p class="muted">ฟรี · มีโฆษณา (โฆษณาสั้นก่อนอ่านออกเสียง) · ไม่มีบัญชี · 4 ภาษา (เกาหลี อังกฤษ จีน ญี่ปุ่น) · ไม่มีภาษาไทย — เลือก English · ประมวลผลในเครื่อง · ต้องโหลดไฟล์ภาษา 1 ครั้งตอนใช้ครั้งแรก</p>
+  </div>
+
+  <h2 id="why">ทำไมต้องอ่านข้อความ택배ให้ละเอียด</h2>
+  <p>ข้อความแจ้งพัสดุสั้นแต่มี<b>ตัวเลขที่ผิดพลาดง่าย</b>: <b>운송장번호</b> (เลขพัสดุ 10–13 หลัก), <b>보관함</b> (ช่องเก็บหมายเลข), <b>비밀번호</b> (รหัส 4–6 หลัก) และ <b>보관 기간</b> (ระยะเวลาฝาก เช่น 24 หรือ 48 ชั่วโมง) ถ้าเลยกำหนด พัสดุจะถูกส่งคืนหรือย้ายไปที่อื่น รหัสผ่านตู้ห้ามส่งต่อให้ใคร — <b>ข้อความแจ้งพัสดุ</b>มักมีคำอย่าง <b>운송장</b> (ใบส่งของ) และ <b>배송기사</b> (พนักงานส่ง) พร้อมคำย่อ: <b>부재</b> (ไม่อยู่), <b>문 앞</b> (หน้าประตู), <b>경비실</b> (ป้อมยาม), <b>편의점</b> (ร้านสะดวกซื้อ) การถ่ายภาพข้อความหรือป้ายบนตู้แล้วแปลเร็ว ๆ ช่วยให้รู้ว่าต้องไปที่ไหนและต้องกรอกรหัสอะไร</p>
+  <div class="warn"><b>ข้อควรระวัง:</b> คำและตัวอย่างในหน้านี้เป็น <b>ตัวอย่างทั่วไป</b> — แต่ละบริษัทขนส่ง (택배사) และแต่ละอาคารเขียนต่างกัน <b>ข้อความจากบริษัทขนส่ง แอปพัสดุ และป้ายหน้าตู้คือข้อมูลจริง</b> อย่าให้รหัสผ่านตู้หรือเลขพัสดุกับคนอื่น และอย่าไปเปิดตู้ก่อนตรวจชื่อผู้รับ</div>
+
+  <h2 id="steps">4 ขั้นตอนกับ Photo Read</h2>
+  <ol>
+    <li><b>เลือกภาษาที่อ่าน</b> ใน Photo Read เลือก <b>English</b> (ไม่มีภาษาไทยใน 4 ภาษาที่รองรับ: เกาหลี อังกฤษ จีนกลาง ญี่ปุ่น) ครั้งแรกแอปจะ<b>ดาวน์โหลดไฟล์ภาษา</b> — ต้องใช้อินเทอร์เน็ต 1 ครั้ง หลังจากนั้นทำงานในเครื่อง</li>
+    <li><b>ถ่ายข้อความหรือป้ายตู้ให้ชัดและใกล้</b> จัดให้ตัวเลข (เลขพัสดุ, ช่อง, รหัส) อยู่ในกรอบ หลีกเลี่ยงแสงจอสะท้อนบนหน้าจอโทรศัพท์และเงามือ</li>
+    <li><b>ตรวจคำแปลแล้วกด [OK]</b> ดูที่ <b>หมายเลข</b>: <b>운송장번호</b>, <b>보관함</b>, <b>비밀번호</b>, <b>보관 기간</b> และ <b>무인택배함</b> หรือ <b>편의점</b> หากไม่ชัด ให้ถ่ายใหม่ใกล้ขึ้นหรือจากอีกมุม</li>
+    <li><b>ฟังเสียงอ่าน (หลังโฆษณาสั้น)</b> สะดวกเมื่อมือถือพัสดุหรือยืนอยู่หน้าตู้ และตรวจเลขบนหน้าจออีกครั้งก่อนกรอกรหัส</li>
+  </ol>
+
+  <h2>คำศัพท์พัสดุในภาษาเกาหลี (ตัวอย่าง)</h2>
+  <p>คำต่อไปนี้เป็น <b>ตัวอย่างทั่วไป</b>; การเขียนของแต่ละบริษัทขนส่งอาจต่างกัน <b>ข้อความจริงและป้ายหน้าตู้เป็นเกณฑ์สุดท้าย</b></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>ภาษาเกาหลี (ตัวอย่าง)</th><th>ภาษาไทย</th><th>สิ่งที่ต้องตรวจ</th></tr></thead>
+    <tbody>
+      <tr><td>택배 / 택배사</td><td>พัสดุ / บริษัทขนส่ง</td><td>ชื่อบริษัทและเลขที่ติดตาม</td></tr>
+      <tr><td>운송장 / 송장번호</td><td>ใบส่งของ / เลขพัสดุ</td><td>ตัวเลขทุกหลัก</td></tr>
+      <tr><td>배송 / 배달</td><td>การจัดส่ง</td><td>วันที่และช่วงเวลา</td></tr>
+      <tr><td>배송기사 / 기사님</td><td>พนักงานส่ง</td><td>เบอร์ติดต่อในข้อความ</td></tr>
+      <tr><td>집하 / 간선 / 터미널</td><td>รับพัสดุ / สายหลัก / ศูนย์คัดแยก</td><td>สถานะปัจจุบัน</td></tr>
+      <tr><td>배송 완료</td><td>ส่งถึงแล้ว</td><td>เวลาที่ถึงและสถานที่</td></tr>
+      <tr><td>부재 / 부재중</td><td>ไม่อยู่ / ไม่มีคนรับ</td><td>จะนำไปไว้ที่ไหน</td></tr>
+      <tr><td>문 앞</td><td>หน้าประตู</td><td>ระบุห้องหรือไม่</td></tr>
+      <tr><td>경비실 / 관리사무소</td><td>ป้อมยาม / สำนักงานนิติบุคคล</td><td>เวลาเปิด-ปิด</td></tr>
+      <tr><td>무인택배함 / 택배함</td><td>ตู้พัสดุอัตโนมัติ</td><td>ตำแหน่งตู้และช่อง</td></tr>
+      <tr><td>보관함 / 보관 번호</td><td>ช่องเก็บ / หมายเลขช่อง</td><td>หมายเลขช่องและชั้น</td></tr>
+      <tr><td>비밀번호 / 인증번호</td><td>รหัสผ่าน / รหัสยืนยัน</td><td>ห้ามบอกผู้อื่น</td></tr>
+      <tr><td>보관 기간 / 보관료</td><td>ระยะเวลาฝาก / ค่าฝาก</td><td>วันหมดอายุและค่าธรรมเนียม</td></tr>
+      <tr><td>수령 / 픽업 / 찾다</td><td>รับของ / ไปรับ</td><td>ต้องใช้บัตรหรือชื่อผู้รับหรือไม่</td></tr>
+      <tr><td>편의점 (CU·GS25)</td><td>ร้านสะดวกซื้อ</td><td>ชื่อร้านและที่อยู่</td></tr>
+      <tr><td>반품 / 교환 / 환불</td><td>คืนสินค้า / เปลี่ยน / คืนเงิน</td><td>กำหนดเวลาและสาเหตุ</td></tr>
+      <tr><td>선불 / 착불</td><td>จ่ายก่อน / เก็บเงินปลายทาง</td><td>ยอดที่ต้องจ่าย</td></tr>
+      <tr><td>도착 예정 / 지연</td><td>คาดว่าจะถึง / ล่าช้า</td><td>วันที่ใหม่</td></tr>
+      <tr><td>파손 / 분실</td><td>แตกระหว่างส่ง / สูญหาย</td><td>ต้องถ่ายภาพหลักฐาน</td></tr>
+      <tr><td>고객센터 / 1588-○○○○</td><td>ศูนย์บริการลูกค้า</td><td>เบอร์และเวลาทำการ</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>สถานการณ์ที่พบบ่อย</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>สถานการณ์</th><th>คำที่ต้องอ่าน</th><th>สิ่งที่ต้องตรวจ</th></tr></thead>
+    <tbody>
+      <tr><td>พัสดุถึงตอนไม่อยู่บ้าน</td><td>부재, 문 앞, 경비실</td><td>ข้อความบอกให้ไปที่ไหน</td></tr>
+      <tr><td>มีข้อความให้ไปรับที่ตู้</td><td>무인택배함, 보관함, 비밀번호</td><td>ตำแหน่งตู้ ช่อง และรหัส</td></tr>
+      <tr><td>ให้ไปรับที่ร้านสะดวกซื้อ</td><td>편의점, CU, GS25</td><td>ชื่อสาขาและเวลาที่ให้มาถึง</td></tr>
+      <tr><td>ใกล้หมดเวลาฝาก</td><td>보관 기간, 보관료</td><td>วันสุดท้ายก่อนส่งคืน</td></tr>
+      <tr><td>ต้องจ่ายเงินปลายทาง</td><td>착불, 결제</td><td>ยอดเงินและวิธีจ่าย</td></tr>
+      <tr><td>จะส่งของคืน</td><td>반품, 교환</td><td>เลขคืนสินค้าและกำหนดเวลา</td></tr>
+      <tr><td>พัสดุหายหรือแตก</td><td>분실, 파손</td><td>ถ่ายภาพและแจ้งศูนย์บริการลูกค้า</td></tr>
+      <tr><td>พัสดุล่าช้า</td><td>지연, 도착 예정</td><td>วันที่คาดว่าจะถึงใหม่</td></tr>
+      <tr><td>ติดต่อพนักงานส่ง</td><td>배송기사, 기사님</td><td>เบอร์โทรในข้อความ</td></tr>
+      <tr><td>ตรวจสถานะพัสดุ</td><td>운송장번호, 배송 조회</td><td>เลขพัสดุทุกหลัก</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Photo Read ทำอะไรได้และทำอะไรไม่ได้</h2>
+  <ul>
+    <li><b>อ่านตัวอักษรในภาพ</b>แล้วแปลเป็นภาษาเกาหลี อังกฤษ จีน หรือญี่ปุ่น (เลือกได้ 4 ภาษา)</li>
+    <li><b>อ่านออกเสียง</b> — มีโฆษณาสั้นก่อนอ่าน</li>
+    <li><b>ประมวลผลในเครื่อง</b>: ภาพไม่ถูกส่งขึ้นเซิร์ฟเวอร์; ครั้งแรกต้องโหลดไฟล์ภาษา (อินเทอร์เน็ต 1 ครั้ง)</li>
+    <li><b>ภาพเบลอหรือลายมือ</b>อาจอ่านผิด — โดยเฉพาะตัวเลข ให้ตรวจซ้ำ</li>
+    <li><b>ไม่มีภาษาไทย</b>ใน 4 ภาษาที่รองรับ — เลือก English</li>
+    <li><b>ไม่มีบัญชีและไม่เก็บข้อมูล</b> — Google Play «Data safety» ระบุว่าไม่เก็บและไม่แบ่งปันข้อมูล</li>
+  </ul>
+
+  <h2>ราคา โฆษณา และความเป็นส่วนตัว</h2>
+  <p>Photo Read <b>ฟรี</b>และ<b>มีโฆษณา</b> (โฆษณาสั้นก่อนอ่านออกเสียง) ไม่มีบัญชีหรือการล็อกอิน Google Play «Data safety» ระบุว่าแอป<b>ไม่เก็บและไม่แบ่งปันข้อมูล</b> รายละเอียดอาจเปลี่ยนตามเวอร์ชัน — โปรดตรวจหน้า Play ก่อนติดตั้ง</p>
+  <p><b>TinyLaunch:</b> Photo Read อยู่บน <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> (เปิดตัว 21 ธันวาคม 2026 17:00 น. เกาหลี) — เข้าไปดูและสนับสนุนได้</p>
+
+  <h2>คำถามที่พบบ่อย</h2>
+  <p><b>Photo Read มีภาษาไทยไหม?</b><br>ไม่ มี 4 ภาษา: เกาหลี อังกฤษ จีนกลาง ญี่ปุ่น — เลือก English แล้วอ่านคำแปลภาษาอังกฤษ</p>
+  <p><b>ต้องใช้อินเทอร์เน็ตไหม?</b><br>ครั้งแรกต้องใช้ 1 ครั้งเพื่อดาวน์โหลดไฟล์ภาษา หลังจากนั้นประมวลผลในเครื่อง</p>
+  <p><b>ถ้ายอดเลขพัสดุอ่านไม่ชัด?</b><br>ถ่ายใหม่ให้ใกล้ขึ้น วางโทรศัพท์ให้ขนานกับข้อความ และหลีกเลี่ยงแสงสะท้อนบนจอ</p>
+  <p><b>ภาพถูกส่งขึ้นเซิร์ฟเวอร์ไหม?</b><br>ไม่ ประมวลผลในเครื่อง ตาม Google Play «Data safety» แอปไม่เก็บและไม่แบ่งปันข้อมูล</p>
+  <p><b>ฟรีไหม?</b><br>ฟรี มีโฆษณา (โฆษณาสั้นก่อนอ่านออกเสียง)</p>
+  <p><b>ดาวน์โหลดที่ไหน?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a> · TinyLaunch: <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> หน้าอื่น: <a href="photoread-th.html">คู่มือภาษาไทย</a> · <a href="photoread-ko-kiosk.html">คีออสก์</a> · <a href="photoread-menu-en.html">เมนู (EN)</a></p>
+
+  <div class="note">
+    หน้านี้เป็นคู่มือของแอป Android ฟรี <b>Photo Read</b> คำศัพท์เป็นตัวอย่างทั่วไป; ข้อความจากบริษัทขนส่งและป้ายหน้าตู้คือข้อมูลจริง และห้ามเปิดเผยรหัสผ่านตู้กับผู้อื่น<br><span class="muted">24 ธันวาคม 2026</span>
+  </div>
+</div>
+</body>
+</html>
