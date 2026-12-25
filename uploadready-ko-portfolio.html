@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>취업 포트폴리오·작품집 이미지 첨부: 500KB·1600px로 줄이기 — 픽셀 먼저, KB 나중 (사진 용량 줄이기, 무료 Android)</title>
+  <meta name="description" content="포트폴리오·작품집 이미지 10~20장을 500KB·1600px로 줄이는 순서. 픽셀 먼저 KB 나중, JPG, 일괄 변환(5장 초과 광고), EXIF 위치 제거, 원본 보존, PDF 불가 명시 (사진 용량 줄이기, 무료 Android).">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ko-portfolio.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko-portfolio.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="포트폴리오 이미지 500KB·1600px로 줄이기">
+  <meta property="og:description" content="픽셀 먼저, KB 나중 — 일괄 변환과 EXIF 제거 (사진 용량 줄이기, 무료 Android)">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ko-portfolio.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "PDF 포트폴리오도 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 이미지(JPG·PNG·WebP)만 다룹니다. PDF만 받는 곳이면 원본 PDF를 그대로 올리세요."}}, {"@type": "Question", "name": "픽셀과 KB 중 무엇을 먼저 맞추나요?", "acceptedAnswer": {"@type": "Answer", "text": "픽셀을 먼저 맞추고 KB를 나중에 맞춥니다. 픽셀을 너무 낮추면 작은 글씨가 뭉개집니다."}}, {"@type": "Question", "name": "원본 사진이 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 결과는 새 파일로 저장되고 원본은 그대로 남습니다. 변환 과정에서 위치정보(EXIF)가 제거됩니다."}}, {"@type": "Question", "name": "여러 장을 한 번에 줄일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 일괄 변환이 가능하며 5장을 넘으면 광고가 표시됩니다."}}, {"@type": "Question", "name": "인터넷 없이 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 변환은 기기 안에서 처리됩니다."}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: 사진 용량 줄이기 — 여권·이력서·이미지 압축·KB (링크는 페이지 위쪽)."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 가입 없음 · 사진은 기기 안에서만 처리 · 위치정보(EXIF) 제거 · 100 KB–2 MB</span>
+    <h1>취업 포트폴리오·작품집 이미지 첨부: 500KB·1600px로 줄이기 — 픽셀 먼저, KB 나중<span class="sub">지원 폼·노션·블로그·이메일에 작품 이미지 10~20장을 올릴 때 — 목표 확인부터 새 파일 저장까지 5단계 (사진 용량 줄이기, 무료 Android)</span></h1>
+    <p>디자이너·개발자·사진작가의 취업 포트폴리오나 작품집은 <b>이미지가 여러 장</b>입니다. 휴대폰으로 찍은 작품 사진과 캡처는 보통 2–5MB라서 지원 폼의 “첨부 파일 500KB 이하”, “가로 1600px”, “JPG만”, “한 번에 10장까지” 같은 제한에 잘 걸립니다. <b>사진 용량 줄이기(Photo Size Reducer)</b>는 원하는 KB와 픽셀을 입력해 줄이고, 변환 과정에서 위치정보를 제거해 <b>새 파일로 저장</b>하는 무료 Android 앱입니다. 여러 장은 <b>일괄 변환</b>으로 한 번에 처리합니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 가입 없음 · 원본을 덮어쓰지 않고 새 파일로 저장 · 변환은 인터넷 없이도 가능 · 자르기·가림·PDF 변환 기능 없음</p>
+  </div>
+
+  <h2 id="why">첨부 칸이 보는 세 가지: 용량·픽셀·형식</h2>
+  <p>채용 지원 폼, 노션 페이지, 블로그, 이메일마다 안내 문구는 달라도 실제로 확인하는 숫자는 비슷합니다. ① <b>파일 용량(KB·MB)</b>, ② <b>가로×세로 픽셀</b>, ③ <b>파일 형식(JPG·PNG·PDF 등)</b>입니다. 포트폴리오는 <b>글자와 디테일이 보여야</b> 하므로 픽셀을 너무 작게 줄이면 화면 속 글씨와 UI가 뭉개집니다. 그래서 <b>안내에 적힌 숫자를 먼저 읽고 → 픽셀을 먼저, KB를 나중에</b> 맞추는 순서가 가장 빠릅니다.</p>
+  <div class="note"><b>먼저 확인하세요:</b> 이 앱은 <b>이미지(JPG·PNG·WebP)만</b> 다룹니다. PDF 포트폴리오는 줄이거나 변환할 수 없습니다. PDF만 받는 곳이면 원본 PDF를 그대로 올리고, 이미지 첨부가 허용될 때만 이 앱을 쓰세요. 작품 이미지에 <b>이름·연락처·주소·사내 자료</b>가 찍혀 있을 수 있으니 공개 게시판에는 올리지 마세요. 앱에는 가림·자르기 기능이 없으므로 필요하면 갤러리에서 먼저 가리세요.</div>
+
+  <h2 id="steps">5단계</h2>
+  <ol>
+    <li><b>첨부 칸의 안내를 먼저 읽습니다.</b> “500KB 이하”, “1MB 이하”, “가로 1600px”, “JPG만”, “장당 2MB, 총 20MB”처럼 적힌 숫자와 형식을 확인합니다. 지원 폼마다 다르므로 그 안내가 우선입니다.</li>
+    <li><b>작품 이미지를 고릅니다.</b> 지원 폼이 정한 장수(예: 10장)에 맞춰 대표작만 고릅니다. 스크린샷(PNG)은 같은 내용이어도 JPG보다 몇 배 무거울 수 있고, 세로로 긴 캡처는 핵심 부분이 한 화면에 오도록 나눠 캡처합니다.</li>
+    <li><b>앱에서 픽셀과 용량을 넣습니다.</b> 가로×세로 규정이 있으면 두 칸에 숫자를 넣고, 없으면 100KB·200KB·500KB·1MB·2MB 프리셋 중 안내보다 같거나 작은 값을 고릅니다. 목록에 없는 숫자는 직접 입력합니다. 포트폴리오는 보통 <b>가로 1600px 안팎, 500KB–1MB</b>면 화면에서 충분히 선명합니다.</li>
+    <li><b>형식을 고르고 변환합니다.</b> JPG·PNG·WebP 중 첨부 칸이 허용하는 형식을 고릅니다. <b>일괄 변환</b>으로 여러 장을 한 번에 줄이며, <b>5장을 넘으면 광고가 표시</b>됩니다. 변환 후 <b>전 → 후 용량과 절감률</b>을 확인하고, 글자가 읽히는지 미리보기로 확인합니다.</li>
+    <li><b>새 파일을 저장해 첨부합니다.</b> 결과는 새 파일로 저장되며 원본은 덮어쓰지 않습니다. 변환 과정에서 <b>촬영 위치 정보(EXIF)</b>가 제거됩니다. 저장한 파일을 지원 폼에 첨부하세요.</li>
+  </ol>
+
+  <h2>작품 유형별로 무엇을 고를까</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>이미지</th><th>권장 목표(예시)</th><th>확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td>UI·웹 화면 캡처</td><td>가로 1600px · 500KB</td><td>작은 글씨가 읽히는지</td></tr>
+      <tr><td>앱 화면 세로 캡처</td><td>가로 1080px · 300–500KB</td><td>핵심 화면이 한 장에 오는지</td></tr>
+      <tr><td>사진 작품(풍경·인물)</td><td>긴 변 1600px · 500KB–1MB</td><td>디테일과 색이 유지되는지</td></tr>
+      <tr><td>일러스트·그래픽</td><td>긴 변 1600px · PNG 또는 JPG</td><td>선이 깨지지 않는지</td></tr>
+      <tr><td>발표 슬라이드 이미지</td><td>가로 1920px · 500KB</td><td>본문 글씨가 읽히는지</td></tr>
+      <tr><td>이력서·경력 요약 이미지</td><td>가로 1000px · 300KB</td><td>날짜·회사명이 정확한지</td></tr>
+      <tr><td>썸네일·대표 이미지</td><td>가로 800px · 200KB</td><td>인물이 잘리지 않았는지</td></tr>
+      <tr><td>전체 작품집 한 장 요약</td><td>가로 1600px · 1MB</td><td>전체가 한눈에 보이는지</td></tr>
+      <tr><td>영상 스틸컷</td><td>가로 1280px · 300KB</td><td>자막·로고가 보이는지</td></tr>
+      <tr><td>지원 폼의 미리보기용</td><td>가로 600px · 100KB</td><td>용량만 맞추면 되는지</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">위 숫자는 <b>일반적인 예시</b>입니다. 각 지원 폼·플랫폼의 안내가 최종이며, 인물 사진에는 <b>초상권</b>과 <b>비밀유지</b> 조건을 함께 확인하세요.</p>
+
+  <h2>사진 용량 줄이기의 기능</h2>
+  <ul>
+    <li><b>목표 용량</b>: 100KB·200KB·500KB·1MB·2MB 프리셋과 직접 입력(임의 KB)</li>
+    <li><b>픽셀 지정</b>: 가로×세로 픽셀 두 칸에 숫자 입력</li>
+    <li><b>형식</b>: JPG · PNG · WebP</li>
+    <li><b>일괄 변환</b>: 여러 장을 한 번에 — 5장을 넘으면 광고가 표시됩니다</li>
+    <li><b>결과 확인</b>: 전 → 후 용량과 절감률, 미리보기 — 해상도가 낮아질 수 있고 품질이 다소 떨어질 수 있습니다</li>
+    <li><b>기기 안에서 처리</b>: 오프라인에서도 변환, 원본은 덮어쓰지 않음, 변환 과정에서 <b>EXIF 위치정보 제거</b></li>
+    <li><b>없는 기능</b>: 가림(마스킹)·자르기·PDF 변환·PDF 압축</li>
+    <li><b>가입 없음 · 무료 · 광고 포함</b> — Google Play «Data safety»에 수집·공유 없음으로 표시</li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>PDF 포트폴리오도 줄일 수 있나요?</b><br>아니요. 이미지(JPG·PNG·WebP)만 다룹니다. PDF만 받는 곳이면 원본 PDF를 그대로 올리세요</p>
+  <p><b>픽셀과 KB 중 무엇을 먼저 맞추나요?</b><br>픽셀을 먼저 맞추고 KB를 나중에 맞춥니다. 픽셀을 너무 낮추면 작은 글씨가 뭉개집니다</p>
+  <p><b>원본 사진이 바뀌나요?</b><br>아니요. 결과는 새 파일로 저장되고 원본은 그대로 남습니다. 변환 과정에서 위치정보(EXIF)가 제거됩니다</p>
+  <p><b>여러 장을 한 번에 줄일 수 있나요?</b><br>네. 일괄 변환이 가능하며 5장을 넘으면 광고가 표시됩니다</p>
+  <p><b>인터넷 없이 되나요?</b><br>네. 변환은 기기 안에서 처리됩니다</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기 — 여권·이력서·이미지 압축·KB</a> 다른 안내: <a href="uploadready-ko-shop.html">쇼핑몰 상품 사진</a> · <a href="uploadready-ko-univ.html">대학 제출 서류</a> · <a href="uploadready-ko.html">사진 용량 줄이기 (한국어)</a> · <a href="uploadready.html">Photo Size Reducer</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>사진 용량 줄이기(Photo Size Reducer)</b> 안내입니다. 권장 목표는 일반적인 예시이며, 각 지원 폼·플랫폼의 첨부 안내가 최종입니다. 이 앱은 이미지 전용이고 PDF는 줄이거나 변환할 수 없습니다.<br><span class="muted">2026년 12월 25일</span>
+  </div>
+</div>
+</body>
+</html>

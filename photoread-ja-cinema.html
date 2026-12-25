@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>韓国の映画館で上映時間・座席・字幕を写真から読み取る — Photo Read (Android 無料)</title>
+  <meta name="description" content="映画館の韓国語: 영화관 · 상영시간 · 상영관 · 좌석 · 지정석 · 자막 · 더빙 · 요금 · 할인 · 예매 · 발권 · 관람등급 — 20語の表、10場面、4ステップ (Photo Read, Android 無料・端末内処理)">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-ja-cinema.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja-cinema.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="韓国の映画館: 券売機と上映案内を写真で読む">
+  <meta property="og:description" content="영화관 · 상영시간 · 자막 · 좌석 · 관람등급 — 韓国語20語と4ステップ (Photo Read, Android 無料)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-ja-cinema.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "日本語に対応していますか？", "acceptedAnswer": {"@type": "Answer", "text": "4言語（韓国語・英語・中国語・日本語）に対応しています"}}, {"@type": "Question", "name": "インターネットは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "初回のみ言語パックのダウンロードに1回必要。その後は端末内で処理"}}, {"@type": "Question", "name": "写真はサーバーに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。端末内処理。Google Play「Data safety」で収集・共有なしと記載"}}, {"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "無料・広告あり（読み上げ前に短い広告）"}}, {"@type": "Question", "name": "数字が読みにくいときは？", "acceptedAnswer": {"@type": "Answer", "text": "近づいて、画面に正対し、反射を避けて撮り直し、時刻・料金を一つずつ確認"}}, {"@type": "Question", "name": "ダウンロードは？", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Read · TinyLaunch: tinylaunch.com/launch/33726-photo-read（リンクは上部）"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← すべてのアプリ</a>
+    <span>조봉기 · Android アプリ</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">無料 · Android · 4言語 · 端末内処理 · 読み上げ · アカウント不要</span>
+    <h1>韓国の映画館で「上映時間・座席・字幕」を読み取る<span class="sub">영화관 · 상영시간 · 상영관 · 좌석 · 지정석 · 자막 · 더빙 · 요금 · 할인 · 예매 · 발권 · 관람등급 — 20語の表と4ステップ (Photo Read, Android 無料)</span></h1>
+    <p>韓国の映画館では、券売機の画面も上映案内も<b>韓国語</b>が中心です。<b>영화관</b>（映画館）、<b>상영시간</b>（上映時間）、<b>상영관</b>（スクリーン）、<b>좌석</b>（座席）、<b>지정석</b>（指定席）、<b>자막</b>（字幕）、<b>더빙</b>（吹き替え）、<b>요금</b>（料金）、<b>할인</b>（割引）、<b>예매</b>（予約）、<b>발권</b>（発券）、<b>관람등급</b>（年齢区分）。<b>Photo Read</b> は写真の文字を読み取って日本語に翻訳し、読み上げる無料の Android アプリです。<b>端末内で処理</b>します。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Google Play で開く</a>
+      <a class="btn ghost" href="#steps">4ステップを見る</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">Photo Read — TinyLaunch</a>
+    </p>
+    <p class="muted">無料 · 広告あり（読み上げ前に短い広告） · アカウント不要 · 4言語（韓国語・英語・中国語・日本語） · 端末内処理 · 初回のみ言語パックをダウンロード</p>
+  </div>
+
+  <h2 id="why">券を買う前に画面を読む</h2>
+  <p>券売機と案内には<b>数字と条件が並びます</b>：<b>상영시간</b>（開始時刻）と<b>상영관</b>（何番スクリーン）、<b>좌석</b>（座席番号）、<b>요금</b>（一般・青少年・シニア）、<b>할인</b>（割引）と<b>조조</b>（早朝割引）、<b>자막</b> か <b>더빙</b> か、<b>관람등급</b>（전체 관람가／12歳／15歳／청소년 관람불가）。<b>예매</b>（予約）と<b>당일권</b>（当日券）でも価格や座席が変わります。上映後に<b>쿠키영상</b>（エンドロール後の映像）の有無が案内されることもあります。</p>
+  <div class="warn"><b>注意：</b>このページの語彙は<b>一般的な例</b>です。料金・割引・上映時間は各映画館の表示が最終です。年齢区分は入場時に確認されます。</div>
+
+  <h2 id="steps">Photo Read での4ステップ</h2>
+  <ol>
+    <li><b>言語を選ぶ</b> Photo Read で<b>日本語</b>を選択。初回は<b>言語パックをダウンロード</b>（インターネット1回）、その後は端末内処理。</li>
+    <li><b>画面か案内板をまっすぐ、近く</b> 券売機の画面は反射を避けて正面から。掲示のチラシは水平に。数字（時刻・料金）が枠に入るように。</li>
+    <li><b>翻訳を見て［OK］</b> <b>時刻</b>・<b>スクリーン番号</b>・<b>座席</b>・<b>料金</b>・<b>관람등급</b> を確認。読みにくいときは近づくか角度を変えて撮り直す。</li>
+    <li><b>読み上げを聞く（短い広告のあと）</b> 券売機の前で画面を見上げずに確認できます。支払い・確定の前に数字を画面で再確認。</li>
+  </ol>
+
+  <h2>映画館の韓国語（例）</h2>
+  <p>下の語は<b>一般的な例</b>です。各映画館の表示と窓口の説明が最終です。</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>韓国語（例）</th><th>日本語</th><th>確認すること</th></tr></thead>
+    <tbody>
+      <tr><td>영화관 / 극장</td><td>映画館</td><td>館名と場所</td></tr>
+      <tr><td>상영시간 / 상영표</td><td>上映時間 / 上映表</td><td>開始時刻と終了予定</td></tr>
+      <tr><td>상영관 / 스크린</td><td>スクリーン番号</td><td>何番スクリーンか</td></tr>
+      <tr><td>좌석 / 좌석번호</td><td>座席 / 座席番号</td><td>列と番号</td></tr>
+      <tr><td>지정석 / 자유석</td><td>指定席 / 自由席</td><td>席が選べるか</td></tr>
+      <tr><td>자막 / 더빙</td><td>字幕 / 吹き替え</td><td>どちらの版か</td></tr>
+      <tr><td>2D / 3D / IMAX</td><td>上映形式</td><td>追加料金の有無</td></tr>
+      <tr><td>요금 / 일반 / 청소년</td><td>料金 / 一般 / 青少年</td><td>年齢と料金</td></tr>
+      <tr><td>할인 / 조조 / 경로</td><td>割引 / 早朝 / シニア</td><td>条件と対象</td></tr>
+      <tr><td>예매 / 당일권</td><td>予約 / 当日券</td><td>価格と残席</td></tr>
+      <tr><td>매표소 / 무인발권기</td><td>窓口 / 自動券売機</td><td>どちらで受け取るか</td></tr>
+      <tr><td>발권 / 영수증</td><td>発券 / レシート</td><td>予約番号</td></tr>
+      <tr><td>관람등급</td><td>年齢区分</td><td>입장 가능 여부</td></tr>
+      <tr><td>전체 관람가 / 12세 이상</td><td>全年齢 / 12歳以上</td><td>身分証の確認</td></tr>
+      <tr><td>만석 / 매진</td><td>満席 / 売り切れ</td><td>別の回を見る</td></tr>
+      <tr><td>상영 중 / 종영</td><td>上映中 / 終映</td><td>まだ上映しているか</td></tr>
+      <tr><td>팝콘 / 음료 / 매점</td><td>ポップコーン / 飲料 / 売店</td><td>セット価格</td></tr>
+      <tr><td>반입 / 지각 입장</td><td>持ち込み / 遅れて入場</td><td>持ち込みの可否</td></tr>
+      <tr><td>쿠키영상</td><td>エンドロール後の映像</td><td>有無</td></tr>
+      <tr><td>취소 / 환불</td><td>キャンセル / 返金</td><td>締切と手数料</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>よくある場面</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>場面</th><th>読む文字</th><th>確認</th></tr></thead>
+    <tbody>
+      <tr><td>券売機で回を選ぶ</td><td>상영시간, 상영관</td><td>開始時刻とスクリーン</td></tr>
+      <tr><td>字幕か吹き替えか</td><td>자막, 더빙</td><td>自分の言語か</td></tr>
+      <tr><td>席を選ぶ</td><td>좌석, 지정석</td><td>列と番号</td></tr>
+      <tr><td>料金を確認</td><td>요금, 일반, 청소년</td><td>年齢と料金</td></tr>
+      <tr><td>割引を探す</td><td>할인, 조조</td><td>条件と時間帯</td></tr>
+      <tr><td>年齢区分を確認</td><td>관람등급, 15세</td><td>入場できるか</td></tr>
+      <tr><td>予約した券を受け取る</td><td>예매, 발권</td><td>予約番号</td></tr>
+      <tr><td>売り切れの回</td><td>만석, 매진</td><td>別の回</td></tr>
+      <tr><td>売店で買う</td><td>팝콘, 음료, 세트</td><td>セット価格</td></tr>
+      <tr><td>予約を変える・返金</td><td>취소, 환불</td><td>締切と手数料</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Photo Read にできること・できないこと</h2>
+  <ul>
+    <li><b>写真の文字を読む</b> → 韓国語・英語・中国語・日本語の4言語から選択して翻訳</li>
+    <li><b>読み上げ</b> — 読み上げ前に短い広告</li>
+    <li><b>端末内処理</b>：写真はサーバーに送信されません。初回のみ言語パックのダウンロード（インターネット1回）</li>
+    <li><b>ぼやけ・手書き</b>は誤読することがあります — 金額や時刻は必ず再確認</li>
+    <li><b>アカウントなし・データ収集なし</b> — Google Play「Data safety」に収集・共有なしと記載</li>
+  </ul>
+
+  <h2>料金・広告・プライバシー</h2>
+  <p>Photo Read は<b>無料</b>・<b>広告あり</b>（読み上げ前に短い広告）。アカウントやログインはありません。Google Play「Data safety」には収集・共有なしと記載。内容はバージョンで変わる場合があるので Play ページで確認してください。</p>
+  <p><b>TinyLaunch:</b> Photo Read は <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> に掲載（2026年12月21日 17:00 韓国時間 公開）。</p>
+
+  <h2>よくある質問</h2>
+  <p><b>日本語に対応していますか？</b><br>4言語（韓国語・英語・中国語・日本語）に対応しています</p>
+  <p><b>インターネットは必要ですか？</b><br>初回のみ言語パックのダウンロードに1回必要。その後は端末内で処理</p>
+  <p><b>数字が読みにくいときは？</b><br>近づいて、画面に正対し、反射を避けて撮り直し、時刻・料金を一つずつ確認</p>
+  <p><b>写真はサーバーに送られますか？</b><br>いいえ。端末内処理。Google Play「Data safety」で収集・共有なしと記載</p>
+  <p><b>無料ですか？</b><br>無料・広告あり（読み上げ前に短い広告）</p>
+  <p><b>ダウンロードは？</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a> · TinyLaunch: <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> 他のページ: <a href="photoread-ja.html">Photo Read (日本語)</a> · <a href="photoread-ko-kiosk.html">券売機・キオスク</a> · <a href="photo-read.html">Photo Read</a></p>
+
+  <div class="note">
+    このページは無料 Android アプリ <b>Photo Read</b> のガイドです。語彙は一般的な例で、料金・上映時間・年齢区分は各映画館の表示が最終です。<br><span class="muted">2026年12月25日</span>
+  </div>
+</div>
+</body>
+</html>
