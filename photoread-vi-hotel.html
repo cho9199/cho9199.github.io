@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khách sạn ở Hàn Quốc: đọc giờ nhận phòng, bữa sáng, Wi-Fi, minibar, tiền đặt cọc và phụ phí từ ảnh — Photo Read (Android miễn phí)</title>
+  <meta name="description" content="Thuật ngữ khách sạn tiếng Hàn: 체크인 · 체크아웃 · 조식 · 와이파이 · 미니바 · 금연 · 보증금 · 추가 요금 — bảng 20 thuật ngữ, 10 tình huống và 4 bước với Photo Read (Android miễn phí, xử lý trên thiết bị)">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-vi-hotel.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi-hotel.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Khách sạn ở Hàn Quốc: đọc giấy tờ và bảng giá từ ảnh">
+  <meta property="og:description" content="체크인 · 조식 · 와이파이 · 미니바 · 보증금 · 추가 요금 — thuật ngữ và 4 bước (Photo Read, Android miễn phí)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-vi-hotel.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Photo Read có hỗ trợ tiếng Việt không?", "acceptedAnswer": {"@type": "Answer", "text": "4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật — chọn English"}}, {"@type": "Question", "name": "Có cần internet không?", "acceptedAnswer": {"@type": "Answer", "text": "Lần đầu cần tải gói ngôn ngữ 1 lần; sau đó xử lý trên thiết bị"}}, {"@type": "Question", "name": "Ảnh có được gửi lên máy chủ không?", "acceptedAnswer": {"@type": "Answer", "text": "Không — xử lý trên thiết bị; theo Google Play «Data safety» ứng dụng không thu thập và không chia sẻ dữ liệu"}}, {"@type": "Question", "name": "Có miễn phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Miễn phí, có quảng cáo (quảng cáo ngắn trước khi đọc to)"}}, {"@type": "Question", "name": "Nếu con số không rõ?", "acceptedAnswer": {"@type": "Answer", "text": "Chụp gần hơn, đặt điện thoại thẳng hàng với bảng, tránh lóa, rồi kiểm tra từng mục"}}, {"@type": "Question", "name": "Tải ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Read · TinyLaunch: tinylaunch.com/launch/33726-photo-read (liên kết ở trên)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng</a>
+    <span>조봉기 · Ứng dụng Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · 4 ngôn ngữ · xử lý trên thiết bị · đọc to bằng giọng nói · không cần tài khoản</span>
+    <h1>Khách sạn ở Hàn Quốc: đọc giờ nhận phòng, bữa sáng, Wi-Fi, minibar, tiền đặt cọc và phụ phí từ ảnh<span class="sub">체크인 · 체크아웃 · 조식 · 와이파이 · 미니바 · 금연 · 보증금 · 추가 요금 — bảng 20 thuật ngữ và 4 bước (Photo Read, Android miễn phí)</span></h1>
+    <p>Tại khách sạn, nhà nghỉ (모텔) hay guesthouse ở Hàn Quốc, thẻ hướng dẫn trong phòng, màn hình lễ tân, tờ xác nhận đặt phòng, bảng giá bữa sáng và thông báo minibar hầu như chỉ có <b>tiếng Hàn</b>: <b>체크인</b> (nhận phòng), <b>체크아웃</b> (trả phòng), <b>조식</b> (bữa sáng), <b>와이파이</b> (Wi-Fi), <b>미니바</b> (minibar), <b>금연</b> (cấm hút thuốc), <b>보증금</b> (tiền đặt cọc) và <b>추가 요금</b> (phụ phí). <b>Photo Read</b> là ứng dụng Android miễn phí đọc chữ trong ảnh, dịch và đọc to bằng giọng nói — <b>ngay trên điện thoại</b>.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Mở trên Google Play</a>
+      <a class="btn ghost" href="#steps">Xem 4 bước</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">Photo Read — TinyLaunch</a>
+    </p>
+    <p class="muted">Miễn phí · có quảng cáo (quảng cáo ngắn trước khi đọc to) · không cần tài khoản · 4 ngôn ngữ (Hàn, Anh, Trung, Nhật) · không có tiếng Việt — chọn English · xử lý trên thiết bị · tải gói ngôn ngữ 1 lần ở lần dùng đầu</p>
+  </div>
+
+  <h2 id="why">Vì sao cần đọc kỹ giấy tờ khách sạn</h2>
+  <p>Giấy tờ khách sạn ngắn nhưng đầy <b>con số và điều kiện dễ nhầm</b>: giờ <b>체크인</b> và <b>체크아웃</b>, giờ và tầng ăn <b>조식</b>, mật khẩu <b>와이파이</b>, giá đồ trong <b>미니바</b>, <b>보증금</b> (tiền đặt cọc) và điều kiện hoàn lại, <b>추가 요금</b> (phụ phí) khi trả phòng muộn hoặc hút thuốc trong phòng <b>금연</b>, <b>숙박세</b> (thuế lưu trú) đã gồm chưa, và <b>취소·환불 규정</b> (quy định hủy, hoàn tiền).</p>
+  <div class="warn"><b>Lưu ý:</b> Từ ngữ và ví dụ trên trang này là <b>ví dụ chung</b> — mỗi khách sạn ghi khác nhau. <b>Bảng thông báo tại chỗ, xác nhận đặt phòng và lời giải thích của lễ tân là căn cứ cuối cùng</b>, nhất là với tiền đặt cọc và phí hủy.</div>
+
+  <h2 id="steps">4 bước với Photo Read</h2>
+  <ol>
+    <li><b>Chọn ngôn ngữ đọc.</b> Trong Photo Read chọn <b>English</b> (tiếng Việt không nằm trong 4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật). Lần đầu ứng dụng <b>tải gói ngôn ngữ</b> (cần internet 1 lần), sau đó chạy trên thiết bị.</li>
+    <li><b>Chụp gần và thẳng.</b> Giữ giờ, tầng, giá và mật khẩu trong khung; tránh lóa kính và bóng tay. Với màn hình LED, chụp chính diện.</li>
+    <li><b>Kiểm tra bản dịch rồi bấm [OK].</b> Soát <b>con số</b>: giờ, số phòng, giá, tiền đặt cọc, phụ phí. Nếu mờ, chụp lại gần hơn hoặc góc khác.</li>
+    <li><b>Nghe đọc to (sau quảng cáo ngắn).</b> Tiện khi đang cầm hành lý — nhưng hãy xem lại con số trên màn hình trước khi trả tiền hoặc ký.</li>
+  </ol>
+
+  <h2>Thuật ngữ khách sạn tiếng Hàn (ví dụ)</h2>
+  <p>Các từ dưới đây là <b>ví dụ chung</b>; mỗi khách sạn có thể ghi khác. <b>Bảng tại chỗ và lễ tân là căn cứ cuối cùng</b>.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tiếng Hàn (ví dụ)</th><th>Tiếng Việt</th><th>Cần kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>체크인 / 체크아웃</td><td>nhận phòng / trả phòng</td><td>Giờ nhận và trả phòng</td></tr>
+      <tr><td>조식 / 조식 포함</td><td>bữa sáng / bao gồm bữa sáng</td><td>Có bao bữa sáng không</td></tr>
+      <tr><td>조식 시간 / 장소</td><td>giờ và địa điểm ăn sáng</td><td>Tầng và giờ</td></tr>
+      <tr><td>와이파이 / 비밀번호</td><td>Wi-Fi / mật khẩu</td><td>Tên mạng và mật khẩu</td></tr>
+      <tr><td>객실 / 호실</td><td>phòng / số phòng</td><td>Số phòng</td></tr>
+      <tr><td>카드키</td><td>thẻ từ</td><td>Cách mở cửa</td></tr>
+      <tr><td>보증금</td><td>tiền đặt cọc</td><td>Mức và điều kiện hoàn lại</td></tr>
+      <tr><td>추가 요금</td><td>phụ phí</td><td>Khi nào phát sinh</td></tr>
+      <tr><td>미니바</td><td>minibar</td><td>Dùng có tính phí không</td></tr>
+      <tr><td>금연 / 흡연실</td><td>cấm hút thuốc / phòng hút thuốc</td><td>Quy định của khách sạn</td></tr>
+      <tr><td>룸서비스</td><td>dịch vụ phòng</td><td>Giờ và phí</td></tr>
+      <tr><td>수건 / 어메니티</td><td>khăn / đồ dùng cá nhân</td><td>Số lượng, xin thêm</td></tr>
+      <tr><td>주차 / 주차비</td><td>đỗ xe / phí đỗ xe</td><td>Miễn phí hay không</td></tr>
+      <tr><td>프런트 / 데스크</td><td>lễ tân / quầy lễ tân</td><td>Giờ có người trực</td></tr>
+      <tr><td>체크아웃 연장</td><td>gia hạn trả phòng</td><td>Phí gia hạn</td></tr>
+      <tr><td>연박 / 숙박</td><td>lưu trú nhiều đêm / lưu trú</td><td>Số đêm đã đặt</td></tr>
+      <tr><td>취소 / 환불 규정</td><td>quy định hủy / hoàn tiền</td><td>Mốc thời gian và phí</td></tr>
+      <tr><td>숙박세 / 봉사료</td><td>thuế lưu trú / phí phục vụ</td><td>Đã gồm trong giá chưa</td></tr>
+      <tr><td>난방 / 에어컨 / 온수</td><td>sưởi / điều hòa / nước nóng</td><td>Cách điều chỉnh</td></tr>
+      <tr><td>예약 확인서 / 예약 번호</td><td>xác nhận đặt phòng / mã đặt phòng</td><td>Mã và tên người đặt</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Tình huống thường gặp</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tình huống</th><th>Chữ cần đọc</th><th>Cần kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>Xem lại xác nhận đặt phòng</td><td>예약 확인서, 체크인, 체크아웃</td><td>Ngày, số đêm, hạng phòng</td></tr>
+      <tr><td>Nhận phòng</td><td>체크인, 프런트, 호실</td><td>Giờ nhận phòng, số phòng</td></tr>
+      <tr><td>Hỏi bữa sáng</td><td>조식, 조식 시간, 조식 포함</td><td>Tầng, giờ, có gồm không</td></tr>
+      <tr><td>Kết nối Wi-Fi</td><td>와이파이, 비밀번호</td><td>Tên mạng và mật khẩu</td></tr>
+      <tr><td>Đồ trong minibar</td><td>미니바, 유료, 무료</td><td>Có tính phí không</td></tr>
+      <tr><td>Trả phòng muộn</td><td>체크아웃 연장, 추가 요금</td><td>Phí mỗi giờ</td></tr>
+      <tr><td>Gửi hành lý</td><td>짐 보관, 보관</td><td>Giờ mở cửa, phí</td></tr>
+      <tr><td>Đỗ xe</td><td>주차, 주차비, 주차 등록</td><td>Miễn phí hay trả phí</td></tr>
+      <tr><td>Thuế và phí</td><td>숙박세, 봉사료, 포함</td><td>Đã gồm chưa</td></tr>
+      <tr><td>Hủy hoặc đổi đặt phòng</td><td>취소, 환불 규정, 변경</td><td>Mốc thời gian và phí</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Photo Read làm được gì và không làm được gì</h2>
+  <ul>
+    <li><b>Đọc chữ trong ảnh</b> rồi dịch — chọn English (tiếng Việt không thuộc 4 ngôn ngữ hỗ trợ)</li>
+    <li><b>Đọc to</b> — có quảng cáo ngắn trước khi đọc</li>
+    <li><b>Xử lý trên thiết bị</b>: ảnh không gửi lên máy chủ; lần đầu cần tải gói ngôn ngữ (internet 1 lần)</li>
+    <li><b>Ảnh mờ hoặc chữ viết tay</b> có thể đọc sai — nhất là giờ và giá; hãy soát lại</li>
+    <li><b>Không tài khoản và không thu thập dữ liệu</b> — Google Play «Data safety» ghi ứng dụng không thu thập và không chia sẻ dữ liệu</li>
+  </ul>
+
+  <h2>Giá, quảng cáo và quyền riêng tư</h2>
+  <p>Photo Read <b>miễn phí</b> và <b>có quảng cáo</b> (quảng cáo ngắn trước khi đọc to). Không có tài khoản hay đăng nhập. Google Play «Data safety» ghi ứng dụng không thu thập và không chia sẻ dữ liệu. Chi tiết có thể thay đổi theo phiên bản — xem trang Play trước khi cài.</p>
+  <p><b>TinyLaunch:</b> Photo Read có tại <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> (mở ngày 21 tháng 12 năm 2026, 17:00 giờ Hàn Quốc).</p>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <p><b>Photo Read có hỗ trợ tiếng Việt không?</b><br>4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật — chọn English</p>
+  <p><b>Có cần internet không?</b><br>Lần đầu cần tải gói ngôn ngữ 1 lần; sau đó xử lý trên thiết bị</p>
+  <p><b>Nếu con số không rõ?</b><br>Chụp gần hơn, đặt điện thoại thẳng hàng với bảng, tránh lóa, rồi kiểm tra từng mục</p>
+  <p><b>Ảnh có được gửi lên máy chủ không?</b><br>Không — xử lý trên thiết bị; theo Google Play «Data safety» ứng dụng không thu thập và không chia sẻ dữ liệu</p>
+  <p><b>Có miễn phí không?</b><br>Miễn phí, có quảng cáo (quảng cáo ngắn trước khi đọc to)</p>
+  <p><b>Tải ở đâu?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a> · TinyLaunch: <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> Trang khác: <a href="photoread-vi.html">Photo Read (VI)</a> · <a href="photoread-vi-cinema.html">Rạp chiếu phim (VI)</a> · <a href="photoread-vi-hospital.html">Bệnh viện (VI)</a> · <a href="photo-read.html">Photo Read</a></p>
+
+  <div class="note">
+    Trang này là hướng dẫn ứng dụng Android miễn phí <b>Photo Read</b>. Từ ngữ và ví dụ ở đây là ví dụ chung; bảng tại chỗ, xác nhận đặt phòng và lời giải thích của lễ tân là căn cứ cuối cùng.<br><span class="muted">26 tháng 12 năm 2026</span>
+  </div>
+</div>
+</body>
+</html>
