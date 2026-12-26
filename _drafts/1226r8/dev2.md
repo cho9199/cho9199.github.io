@@ -9,7 +9,7 @@ Short version:
 - **The screen is a short-range fill.** At 400 cd/m²: **161.8 lx at 0.15 m, 91.0 lx at 0.20 m, 40.4 lx at 0.30 m, 22.7 lx at 0.40 m, 14.6 lx at 0.50 m, 10.1 lx at 0.60 m** — it falls with 1/r², so doubling the distance quarters it.
 - **How many stops that is depends entirely on the room.** At 0.30 m it adds **+0.86 stops** to a dim 50 lx room, **+0.34 stops** to 150 lx, and only **+0.18 stops** to a 300 lx room. At arm's length (0.50 m) it is +0.37 / +0.13 / +0.07 stops.
 - **After 0.30 m the screen is a minority of the light.** Its share of the face's illuminance is **44.7% at 50 lx, 21.2% at 150 lx, 11.9% at 300 lx**; at 0.15 m it dominates a dim room (76.4%).
-- **It cools the face toward daylight — a lot up close.** Under a 150 lx, 3000 K lamp, the mixed CCT goes **3000 K → 3364 K at 0.30 m (ΔE76 7.2, Δb −6.8)**, **3729 K at 0.20 m (ΔE 12.7)**, **4124 K at 0.15 m (ΔE 17.3)**; at 0.50 m it is 3142 K (ΔE 3.1) and at 0.60 m 3102 K (ΔE 2.2). The shift is almost all in b\\* (less yellow): a\\* moves only −0.9 to −6.3.
+- **It cools the face toward daylight — a lot up close.** Under a 150 lx, 3000 K lamp, the mixed CCT goes **3000 K → 3364 K at 0.30 m (ΔE76 7.2, Δb −6.8)**, **3729 K at 0.20 m (ΔE 12.7)**, **4124 K at 0.15 m (ΔE 17.3)**; at 0.50 m it is 3142 K (ΔE 3.1) and at 0.60 m 3102 K (ΔE 2.2). The shift is almost all in b\* (less yellow): a\* moves only −0.9 to −6.3.
 - **In a dim room the same 0.30 m screen shifts more:** at 50 lx the mix reaches **3913 K (ΔE 15.0)**; in a 300 lx room it stops at 3193 K (ΔE 4.1).
 - **As a shadow-side fill it works, but only close.** Front 150 lx, shadow side 30 lx (ratio 0.20, a 2.32-stop gap). Adding the screen on the shadow side: **ratio 0.27 at 0.60 m (0.42 stops filled)**, **0.35 at 0.40 m (0.81 stops)**, **0.47 at 0.30 m (1.23 stops)**, **0.81 at 0.20 m (gap down to 0.31 stops)** and **1.28 at 0.15 m (the shadow side is now brighter than the lit side — gap −0.35 stops)**. Halving the gap (ratio 0.20 → 0.40) needs 30 lx, which is **0.35 m**.
 - **Practical rule from the numbers:** hold the screen **20–30 cm from the face on the shadow side**, not at 50 cm, and keep the screen brightness near the top. At that distance it adds 0.7–0.9 stops to a dim room and fills a 2.3-stop shadow gap to about 1.1 stops — but it also pulls the colour 7–13 ΔE toward daylight, so the skin's warmth drops. If you want the warm look of the lamp, hold the screen a bit further (0.40–0.50 m) or accept the cooler face; do not expect a screen at half a metre to do anything in a bright room.
@@ -27,7 +27,7 @@ Short version:
 
 ## Part B — white-balance shift under a 150 lx, 3000 K lamp
 
-| Screen distance | Screen lux | Mixed CCT | ΔE76 vs lamp only | ΔL\\* | Δa\\* | Δb\\* |
+| Screen distance | Screen lux | Mixed CCT | ΔE76 vs lamp only | ΔL\* | Δa\* | Δb\* |
 |---:|---:|---:|---:|---:|---:|---:|
 | 0.15 m | 161.8 | 4124 K | 17.3 | 0.0 | −6.3 | −16.1 |
 | 0.20 m | 91.0 | 3729 K | 12.7 | 0.0 | −4.4 | −11.9 |
@@ -55,7 +55,7 @@ Halving the gap (ratio 0.20 → 0.40) needs 30 lx of screen: **0.35 m** at 400 c
 
 1. Treated the screen as a small Lambertian panel facing the face: E = L·A / r² with L = 400 cd/m² and A = 0.0091 m² (no cosine factor because the panel is pointed at the face).
 2. Took lamp illuminance as 50 / 150 / 300 lx at 3000 K and the screen at D65; mixture chromaticity xy is the lux-weighted mean of the two.
-3. Converted mixed xy → XYZ → linear sRGB; multiplied by the skin linear reflectance (0.76, 0.57, 0.45); normalised to Y = 0.18 so ΔL\\* is 0 by construction and the table shows the hue/chroma shift; then XYZ → CIELAB (D65) and ΔE76 against the lamp-only skin.
+3. Converted mixed xy → XYZ → linear sRGB; multiplied by the skin linear reflectance (0.76, 0.57, 0.45); normalised to Y = 0.18 so ΔL\* is 0 by construction and the table shows the hue/chroma shift; then XYZ → CIELAB (D65) and ΔE76 against the lamp-only skin.
 4. CCT from xy with McCamy's approximation (n = (x − 0.3320)/(0.1858 − y)).
 5. Shadow-side fill: front 150 lx, shadow 0.20 × front; the screen adds its E to the shadow side, ratio = shadow / front, stops = log₂(ratio ÷ 0.20).
 
