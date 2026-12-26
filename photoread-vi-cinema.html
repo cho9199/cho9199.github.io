@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rạp chiếu phim ở Hàn Quốc: đọc suất chiếu, ghế ngồi, phụ đề và giá vé từ ảnh — Photo Read (Android miễn phí)</title>
+  <meta name="description" content="Từ vựng rạp chiếu phim tiếng Hàn: 상영시간 · 상영관 · 좌석 · 자막 · 관람등급 · 요금 — bảng 20 từ, 10 tình huống và 4 bước với Photo Read (Android miễn phí, xử lý trên thiết bị)">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-vi-cinema.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/photoread-vi-cinema.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Rạp chiếu phim Hàn Quốc: đọc suất chiếu từ ảnh">
+  <meta property="og:description" content="상영시간 · 좌석 · 자막 · 관람등급 · 요금 — từ vựng và 4 bước (Photo Read, Android miễn phí)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-vi-cinema.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Photo Read có hỗ trợ tiếng Việt không?", "acceptedAnswer": {"@type": "Answer", "text": "4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật — chọn English"}}, {"@type": "Question", "name": "Có cần internet không?", "acceptedAnswer": {"@type": "Answer", "text": "Lần đầu cần tải gói ngôn ngữ 1 lần; sau đó xử lý trên thiết bị"}}, {"@type": "Question", "name": "Ảnh có bị gửi lên máy chủ không?", "acceptedAnswer": {"@type": "Answer", "text": "Không — xử lý trên thiết bị; theo Google Play «Data safety» ứng dụng không thu thập và không chia sẻ dữ liệu"}}, {"@type": "Question", "name": "Miễn phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Miễn phí, có quảng cáo (quảng cáo ngắn trước khi đọc)"}}, {"@type": "Question", "name": "Nếu số không đọc rõ?", "acceptedAnswer": {"@type": "Answer", "text": "Chụp gần hơn, giữ điện thoại song song với bảng, tránh phản chiếu rồi kiểm tra từng số"}}, {"@type": "Question", "name": "Tải ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Read · TinyLaunch: tinylaunch.com/launch/33726-photo-read (liên kết ở trên)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng</a>
+    <span>조봉기 · Ứng dụng Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · 4 ngôn ngữ · xử lý trên thiết bị · đọc thành tiếng · không cần tài khoản</span>
+    <h1>Rạp chiếu phim ở Hàn Quốc: đọc suất chiếu, phòng chiếu, ghế ngồi, phụ đề và giá vé từ ảnh chụp<span class="sub">상영시간 · 상영관 · 좌석 · 자막/더빙 · 관람등급 · 요금 · 할인 — bảng 20 từ và 4 bước (Photo Read, Android miễn phí)</span></h1>
+    <p>Ở rạp chiếu phim Hàn Quốc (CGV, Lotte Cinema, Megabox…), bảng giờ chiếu, sơ đồ ghế, màn hình quầy vé, vé giấy và biển quy định trước phòng chiếu gần như <b>chỉ có tiếng Hàn</b>: <b>상영시간</b> (giờ chiếu), <b>상영관</b> (phòng chiếu), <b>좌석</b> (ghế), <b>예매</b> (đặt vé), <b>자막</b> (phụ đề), <b>더빙</b> (lồng tiếng), <b>관람등급</b> (phân loại độ tuổi) và <b>요금</b> (giá vé). <b>Photo Read</b> là ứng dụng Android miễn phí đọc chữ trong ảnh, dịch và đọc thành tiếng — <b>ngay trên điện thoại</b>.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Mở trong Google Play</a>
+      <a class="btn ghost" href="#steps">Xem 4 bước</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">Photo Read — TinyLaunch</a>
+    </p>
+    <p class="muted">Miễn phí · có quảng cáo (quảng cáo ngắn trước khi đọc) · không cần tài khoản · 4 ngôn ngữ (Hàn, Anh, Trung, Nhật) · không có tiếng Việt — chọn English · xử lý trên thiết bị · lần đầu tải gói ngôn ngữ 1 lần</p>
+  </div>
+
+  <h2 id="why">Vì sao phải đọc kỹ bảng ở rạp</h2>
+  <p>Bảng ở rạp ngắn nhưng có <b>nhiều con số và ký hiệu dễ đọc nhầm</b>: giờ bắt đầu (<b>상영시간</b>) và giờ kết thúc (<b>상영 종료</b>), số phòng (<b>상영관</b>, ví dụ <b>7관</b>), <b>좌석</b> (hàng và số ghế), <b>2D · 3D · IMAX · 4DX</b>, <b>자막</b> hay <b>더빙</b>, <b>관람등급</b> (전체관람가, 12세, 15세, 19세 — kèm điều kiện đi kèm người lớn), <b>요금</b> (người lớn <b>성인</b>, thanh thiếu niên <b>청소년</b>, trẻ em <b>어린이</b>, <b>조조</b> buổi sớm, <b>할인</b> giảm giá). Vé online thường có mã <b>예매번호</b> — nếu bạn mua trên máy bán vé tự động, màn hình cũng là tiếng Hàn.</p>
+  <div class="warn"><b>Lưu ý:</b> Từ và ví dụ trong trang này là <b>ví dụ thông dụng</b> — mỗi rạp ghi khác nhau. <b>Bảng tại rạp, vé và giải thích của nhân viên là căn cứ cuối cùng</b>. Về giá, giờ chiếu và quy định độ tuổi, hãy hỏi lại nhân viên nếu không rõ.</div>
+
+  <h2 id="steps">4 bước với Photo Read</h2>
+  <ol>
+    <li><b>Chọn ngôn ngữ đọc.</b> Trong Photo Read chọn <b>English</b> (tiếng Việt không có trong 4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật). Lần đầu dùng ứng dụng sẽ <b>tải gói ngôn ngữ</b> (cần internet 1 lần), sau đó xử lý trên thiết bị.</li>
+    <li><b>Chụp bảng hoặc màn hình từ gần, thẳng, rõ.</b> Đưa các con số (giờ, phòng, hàng ghế, giá) vào khung; tránh bóng đèn phản chiếu trên kính và bóng tay. Màn hình LED ở quầy vé nên chụp thẳng từ phía trước.</li>
+    <li><b>Xem bản dịch rồi bấm [OK].</b> Kiểm tra phần <b>số</b>: 상영시간, 상영관, 좌석, 관람등급, 요금. Nếu chưa rõ, chụp lại gần hơn hoặc góc khác.</li>
+    <li><b>Nghe đọc thành tiếng (sau quảng cáo ngắn).</b> Tiện khi tay đang cầm vé hoặc bắp rang — nhưng hãy xem lại con số trên màn hình trước khi trả tiền hoặc vào phòng chiếu.</li>
+  </ol>
+
+  <h2>Từ vựng rạp chiếu phim tiếng Hàn (ví dụ)</h2>
+  <p>Các từ dưới đây là <b>ví dụ thông dụng</b>; mỗi rạp có thể ghi khác. <b>Bảng tại rạp và lời nhân viên là căn cứ cuối cùng</b>.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tiếng Hàn (ví dụ)</th><th>Tiếng Việt</th><th>Cần kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>영화관 / 상영관</td><td>rạp chiếu phim / phòng chiếu</td><td>Tên rạp và số phòng</td></tr>
+      <tr><td>상영시간 / 상영 종료</td><td>giờ chiếu / giờ kết thúc</td><td>Giờ bắt đầu và thời lượng</td></tr>
+      <tr><td>예매 / 예매번호</td><td>đặt vé / mã đặt vé</td><td>Mã vé và số ghế</td></tr>
+      <tr><td>매표소 / 무인 발권기</td><td>quầy vé / máy bán vé tự động</td><td>Vị trí quầy, máy</td></tr>
+      <tr><td>좌석 / 행 / 열</td><td>ghế / hàng / số ghế</td><td>Hàng và số ghế</td></tr>
+      <tr><td>자막 / 더빙</td><td>phụ đề / lồng tiếng</td><td>Phim có phụ đề hay lồng tiếng</td></tr>
+      <tr><td>2D · 3D · IMAX · 4DX</td><td>định dạng phim</td><td>Định dạng và phụ thu</td></tr>
+      <tr><td>관람등급 / 전체관람가 · 12세 · 15세 · 19세</td><td>phân loại độ tuổi</td><td>Độ tuổi và giấy tờ tùy thân</td></tr>
+      <tr><td>성인 / 청소년 / 어린이</td><td>người lớn / thanh thiếu niên / trẻ em</td><td>Giá theo từng đối tượng</td></tr>
+      <tr><td>요금 / 조조 / 할인</td><td>giá vé / buổi sớm / giảm giá</td><td>Giá và điều kiện giảm</td></tr>
+      <tr><td>층 / 상영관 위치</td><td>tầng / vị trí phòng chiếu</td><td>Phòng chiếu ở tầng mấy</td></tr>
+      <tr><td>입장 / 입장 시간</td><td>vào phòng / giờ mở cửa vào</td><td>Giờ được vào</td></tr>
+      <tr><td>음식 반입 / 취식 가능</td><td>mang đồ ăn vào / được ăn uống</td><td>Quy định đồ ăn, nước uống</td></tr>
+      <tr><td>팝콘 / 음료 / 콤보</td><td>bắp rang / nước uống / combo</td><td>Giá và cỡ</td></tr>
+      <tr><td>영수증 / 카드 / 현금</td><td>hóa đơn / thẻ / tiền mặt</td><td>Cách thanh toán</td></tr>
+      <tr><td>취소 / 환불 / 변경</td><td>hủy / hoàn tiền / đổi vé</td><td>Điều kiện hoàn và thời hạn</td></tr>
+      <tr><td>3D 안경 / 대여</td><td>kính 3D / thuê</td><td>Giá thuê, nơi trả</td></tr>
+      <tr><td>예고편 / 광고</td><td>trailer / quảng cáo</td><td>Thời gian trước khi phim bắt đầu</td></tr>
+      <tr><td>전체관람가 / 청소년 관람 불가</td><td>mọi lứa tuổi / cấm dưới 19 tuổi</td><td>Kiểm tra giấy tờ</td></tr>
+      <tr><td>주차 / 주차 등록</td><td>đỗ xe / đăng ký đỗ xe</td><td>Giảm giá vé đỗ xe</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Tình huống thường gặp</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tình huống</th><th>Chữ cần đọc</th><th>Cần kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>Xem giờ chiếu hôm nay</td><td>상영시간, 오늘</td><td>Giờ bắt đầu và phòng</td></tr>
+      <tr><td>Chọn phòng chiếu</td><td>상영관, 7관</td><td>Số phòng và tầng</td></tr>
+      <tr><td>Kiểm tra loại phụ đề</td><td>자막, 더빙</td><td>Có phụ đề hay không</td></tr>
+      <tr><td>Kiểm tra độ tuổi</td><td>관람등급, 15세</td><td>Độ tuổi và giấy tờ</td></tr>
+      <tr><td>Xem giá vé</td><td>요금, 성인, 청소년</td><td>Giá và phụ thu 3D/IMAX</td></tr>
+      <tr><td>Đặt vé tại máy tự động</td><td>예매, 좌석, 결제</td><td>Ghế đã chọn và tổng tiền</td></tr>
+      <tr><td>Tìm ghế trong phòng</td><td>좌석, 행, 열</td><td>Hàng ghế và số ghế</td></tr>
+      <tr><td>Mua đồ ăn ở quầy</td><td>팝콘, 음료, 콤보</td><td>Giá và cỡ</td></tr>
+      <tr><td>Đổi hoặc hoàn vé</td><td>취소, 환불, 변경</td><td>Thời hạn hoàn vé</td></tr>
+      <tr><td>Gửi xe</td><td>주차, 주차 등록</td><td>Giảm giá đỗ xe</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Photo Read làm được gì và không làm được gì</h2>
+  <ul>
+    <li><b>Đọc chữ trong ảnh</b> rồi dịch — chọn English (tiếng Việt không có trong 4 ngôn ngữ hỗ trợ)</li>
+    <li><b>Đọc thành tiếng</b> — có quảng cáo ngắn trước khi đọc</li>
+    <li><b>Xử lý trên thiết bị</b>: ảnh không được gửi lên máy chủ; lần đầu cần tải gói ngôn ngữ (internet 1 lần)</li>
+    <li><b>Ảnh mờ hoặc chữ viết tay</b> có thể đọc sai — đặc biệt là con số giờ chiếu và giá vé; hãy kiểm tra lại</li>
+    <li><b>Không cần tài khoản và không thu thập dữ liệu</b> — Google Play «Data safety» ghi ứng dụng không thu thập và không chia sẻ dữ liệu</li>
+  </ul>
+
+  <h2>Giá, quảng cáo và quyền riêng tư</h2>
+  <p>Photo Read <b>miễn phí</b> và <b>có quảng cáo</b> (quảng cáo ngắn trước khi đọc). Không có tài khoản hay đăng nhập. Google Play «Data safety» ghi ứng dụng không thu thập và không chia sẻ dữ liệu. Chi tiết có thể thay đổi theo phiên bản — xem trang Play trước khi cài.</p>
+  <p><b>TinyLaunch:</b> Photo Read có trên <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> (mở ngày 21 tháng 12 năm 2026, 17:00 giờ Hàn Quốc).</p>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <p><b>Photo Read có hỗ trợ tiếng Việt không?</b><br>4 ngôn ngữ hỗ trợ: Hàn, Anh, Trung, Nhật — chọn English</p>
+  <p><b>Có cần internet không?</b><br>Lần đầu cần tải gói ngôn ngữ 1 lần; sau đó xử lý trên thiết bị</p>
+  <p><b>Nếu số không đọc rõ?</b><br>Chụp gần hơn, giữ điện thoại song song với bảng, tránh phản chiếu rồi kiểm tra từng số</p>
+  <p><b>Ảnh có bị gửi lên máy chủ không?</b><br>Không — xử lý trên thiết bị; theo Google Play «Data safety» ứng dụng không thu thập và không chia sẻ dữ liệu</p>
+  <p><b>Miễn phí không?</b><br>Miễn phí, có quảng cáo (quảng cáo ngắn trước khi đọc)</p>
+  <p><b>Tải ở đâu?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a> · TinyLaunch: <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> Trang khác: <a href="photoread-vi-subway.html">Tàu điện ngầm</a> · <a href="photoread-vi-salon.html">Tiệm làm tóc</a> · <a href="photoread-vi.html">Photo Read (VI)</a> · <a href="photo-read.html">Photo Read</a></p>
+
+  <div class="note">
+    Trang này là hướng dẫn của ứng dụng Android miễn phí <b>Photo Read</b>. Từ và ví dụ ở đây là ví dụ thông dụng; bảng tại rạp, vé và giải thích của nhân viên là căn cứ cuối cùng, đặc biệt về giá, giờ chiếu và độ tuổi.<br><span class="muted">26 tháng 12 năm 2026</span>
+  </div>
+</div>
+</body>
+</html>

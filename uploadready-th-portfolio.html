@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>พอร์ตโฟลิโอ: ลดรูปผลงานเป็น 500 KB · 1600 px ก่อนอัปโหลด — Photo Size Reducer (Android ฟรี)</title>
+  <meta name="description" content="พอร์ตโฟลิโอและแฟ้มผลงานสำหรับสมัครเรียน/สมัครงาน: ตั้งพิกเซลก่อนแล้วค่อยตั้ง KB, แปลงเป็นชุด, ลบ EXIF, ต้นฉบับไม่ถูกทับ, รูปภาพเท่านั้น (PDF ไม่ได้) — Photo Size Reducer (Android ฟรี)">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-th-portfolio.html">
+  <link rel="alternate" hreflang="th" href="https://cho9199.github.io/uploadready-th-portfolio.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="พอร์ตโฟลิโอ: ลดรูปผลงานเป็น 500 KB · 1600 px">
+  <meta property="og:description" content="ตั้งพิกเซลก่อน ตั้ง KB ทีหลัง + แปลงเป็นชุด (Photo Size Reducer, Android ฟรี)">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-th-portfolio.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ลดไฟล์ PDF ของพอร์ตโฟลิโอได้ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ได้ รองรับเฉพาะรูปภาพ (JPG, PNG, WebP) ถ้าหน้าอัปโหลดรับเฉพาะ PDF ให้อัปโหลด PDF ตามนั้น"}}, {"@type": "Question", "name": "ตั้งพิกเซลหรือ KB ก่อน?", "acceptedAnswer": {"@type": "Answer", "text": "พิกเซลก่อน KB ทีหลัง ถ้าลดพิกเซลมากเกินไป ตัวอักษรเล็กจะเบลอ"}}, {"@type": "Question", "name": "ต้นฉบับเปลี่ยนไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ ไฟล์ผลลัพธ์เป็นไฟล์ใหม่ ต้นฉบับยังอยู่ และลบข้อมูลตำแหน่ง (EXIF) ตอนแปลง"}}, {"@type": "Question", "name": "แปลงหลายไฟล์พร้อมกันได้ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ได้ มีโหมดเป็นชุด และโฆษณาจะแสดงเมื่อเกิน 5 ไฟล์"}}, {"@type": "Question", "name": "ใช้ออฟไลน์ได้ไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ได้ ประมวลผลในเครื่อง"}}, {"@type": "Question", "name": "ดาวน์โหลดที่ไหน?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Size Reducer (ลิงก์อยู่ด้านบน)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← แอปทั้งหมด</a>
+    <span>조봉기 · แอป Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">ฟรี · Android · ไม่ต้องสมัคร · ประมวลผลในเครื่อง · ลบข้อมูลตำแหน่ง (EXIF) · ไม่ทับต้นฉบับ</span>
+    <h1>พอร์ตโฟลิโอและแฟ้มผลงาน: ลดรูปผลงานเป็น 500 KB · 1600 พิกเซล ก่อนส่งสมัครเรียนหรือสมัครงาน<span class="sub">ภาพผลงาน · หน้าปก · ใบรับรอง · รูปถ่ายหน้าตรง — ตั้งพิกเซลก่อน แล้วค่อยตั้ง KB, แปลงเป็นชุด, EXIF, รูปภาพเท่านั้น (Photo Size Reducer, Android ฟรี)</span></h1>
+    <p>การสมัครเรียนต่อ (รวมถึง TCAS) และการสมัครงานมักให้ส่ง<b>แฟ้มสะสมผลงาน</b>ผ่านหน้าอัปโหลด ซึ่งระบุเงื่อนไขเช่น “ไฟล์ละไม่เกิน 2 MB”, “ด้านยาว 1600 px”, “JPG เท่านั้น”, “ไม่เกิน 10 ไฟล์” หรือ “PDF เท่านั้น” รูปผลงานที่ถ่ายด้วยโทรศัพท์มักมีขนาด 2–5 MB ต่อรูป จึงถูกปฏิเสธได้ง่าย <b>Photo Size Reducer</b> (사진 용량 줄이기) คือแอป Android ฟรีที่ลดรูปให้ได้ KB และพิกเซลตามที่พิมพ์<b>ลบข้อมูลตำแหน่ง (EXIF)</b> และบันทึกเป็น<b>ไฟล์ใหม่</b> — มีโหมดแปลงหลายรูปพร้อมกัน</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">เปิดใน Google Play</a>
+      <a class="btn ghost" href="#steps">ดู 5 ขั้นตอน</a>
+    </p>
+    <p class="muted">ฟรี · มีโฆษณา · ไม่ต้องสมัคร · ประมวลผลในเครื่อง ใช้ได้แบบออฟไลน์ · ต้นฉบับไม่ถูกเขียนทับ · <b>รูปภาพเท่านั้น (JPG/PNG/WebP) — ไม่สามารถลดหรือแปลง PDF</b></p>
+  </div>
+
+  <h2 id="why">หน้าอัปโหลดตรวจอะไร: KB · พิกเซล · นามสกุลไฟล์</h2>
+  <p>ทุกหน้าอัปโหลดเขียนเงื่อนไขไม่เหมือนกัน แต่ตัวเลขที่ตรวจมักมีสามอย่าง: ① <b>ขนาดไฟล์ (KB/MB)</b> ② <b>ความกว้าง × ความสูงเป็นพิกเซล</b> ③ <b>ประเภทไฟล์ (JPG, PNG, PDF…)</b> ภาพผลงานมีรายละเอียดเล็ก ๆ — ตัวอักษรในสเก็ตช์ วันที่ ลายเซ็น — ดังนั้นถ้าลด<b>พิกเซล</b>ลงมากเกินไป รายละเอียดจะเบลอ ลำดับที่เร็วที่สุดคือ: <b>อ่านตัวเลขบนหน้าอัปโหลดก่อน → ตั้งพิกเซลก่อน แล้วค่อยตั้ง KB</b></p>
+  <div class="warn"><b>ตรวจก่อน:</b> แอปนี้จัดการ<b>รูปภาพเท่านั้น</b> (JPG, PNG, WebP) — <b>ไม่สามารถลดหรือแปลงไฟล์ PDF ได้</b> ถ้าหน้าอัปโหลดรับเฉพาะ PDF ให้อัปโหลด PDF ตามที่ให้มา และเอกสารมี<b>ชื่อ เลขประจำตัว ที่อยู่</b> — อย่าโพสต์ลงกระดานสาธารณะ แอปไม่มีเครื่องมือปิดบัง (มาสก์) หรือตัดภาพ ดังนั้นให้ปิดข้อมูลอ่อนไหวในแกลเลอรีก่อน</div>
+
+  <h2 id="steps">5 ขั้นตอน</h2>
+  <ol>
+    <li><b>อ่านเงื่อนไขหน้าอัปโหลดก่อน</b> จดตัวเลขและนามสกุลไฟล์: “ไม่เกิน 2 MB”, “ไม่เกิน 500 KB”, “กว้าง 1600 px”, “JPG เท่านั้น”, “PDF เท่านั้น” แต่ละที่ต่างกัน — ประกาศของที่นั้นคือตัวตัดสิน</li>
+    <li><b>ถ่ายหรือส่งออกผลงานเป็นรูป</b> สำหรับงานกระดาษ ให้ถ่ายบนพื้นเรียบ แสงสม่ำเสมอ ไม่เอียง สำหรับไฟล์จากโปรแกรม ให้ export เป็นภาพหรือแคปหน้าจอ — ภาพแคปยาว (PNG) หนักกว่า JPG มาก ให้แบ่งหน้าให้ส่วนสำคัญ (ชื่อ ผลงาน วันที่) อยู่ในหน้าจอเดียว</li>
+    <li><b>ใส่พิกเซลและขนาดในแอป</b> ถ้ามีกฎกว้าง × สูง ให้พิมพ์ทั้งสองตัวเลข ถ้าไม่มี ให้เลือกค่าสำเร็จรูป — 100 KB, 200 KB, 500 KB, 1 MB หรือ 2 MB — ที่ไม่เกินขีดจำกัด พิมพ์ตัวเลขอื่นเองได้ ภาพผลงานมักดูชัดที่ <b>ด้านยาวราว 1600 px และ 500 KB–1 MB</b></li>
+    <li><b>เลือกรูปแบบแล้วแปลง</b> เลือก JPG, PNG หรือ WebP ตามที่หน้าอัปโหลดอนุญาต ใช้<b>แปลงเป็นชุด</b>สำหรับหลายรูป — <b>ชุดที่เกิน 5 รูปจะแสดงโฆษณา 1 ครั้ง</b> หลังแปลงให้ดู<b>ขนาดก่อน → หลัง และ % ที่ลดได้</b> และดูตัวอย่างเพื่อยืนยันว่ารายละเอียดยังอ่านได้</li>
+    <li><b>บันทึกไฟล์ใหม่แล้วอัปโหลด</b> ผลลัพธ์ถูกบันทึกเป็นไฟล์ใหม่ ต้นฉบับไม่ถูกทับ <b>ข้อมูลตำแหน่ง (EXIF) ถูกลบ</b>ตอนแปลง นำไฟล์ที่บันทึกไปแนบในหน้าอัปโหลด</li>
+  </ol>
+
+  <h2>ตั้งเป้าเท่าไรสำหรับผลงานแต่ละชนิด</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>รายการ</th><th>เป้าหมายตัวอย่าง</th><th>ต้องตรวจ</th></tr></thead>
+    <tbody>
+      <tr><td>ภาพผลงานออกแบบ (กราฟิก/โปสเตอร์)</td><td>ด้านยาว 1600 px · 500 KB</td><td>ตัวอักษรและรายละเอียดชัด</td></tr>
+      <tr><td>ภาพถ่ายผลงาน (photo essay)</td><td>ด้านยาว 1600 px · 500 KB–1 MB</td><td>สีและเงาไม่แตก</td></tr>
+      <tr><td>สเก็ตช์ / ภาพร่าง</td><td>ด้านยาว 1600 px · 500 KB</td><td>เส้นและลายมืออ่านได้</td></tr>
+      <tr><td>หน้าปกแฟ้มผลงาน</td><td>กว้าง 1200 px · 300 KB</td><td>ชื่อและหัวเรื่องชัด</td></tr>
+      <tr><td>ใบรับรอง / เกียรติบัตร</td><td>ด้านยาว 1200 px · 300 KB</td><td>ตราประทับและชื่ออ่านได้</td></tr>
+      <tr><td>ภาพหน้าจอโปรเจกต์ (UI/เว็บ)</td><td>กว้าง 1600 px · 500 KB</td><td>ข้อความบนจออ่านได้</td></tr>
+      <tr><td>รูปถ่ายหน้าตรง (ถ้าระบุ)</td><td>3.5×4.5 ซม. · 413×531 px · 100–500 KB</td><td>กฎพิกเซลของหน้าอัปโหลด</td></tr>
+      <tr><td>ภาพกิจกรรม / รางวัล</td><td>ด้านยาว 1200 px · 300 KB</td><td>ใบหน้าและป้ายชื่อชัด</td></tr>
+      <tr><td>ภาพตารางเวลา / ไทม์ไลน์</td><td>ด้านยาว 1600 px · 500 KB</td><td>ตัวเลขปีและวันชัด</td></tr>
+      <tr><td>ภาพตัวอย่างวิดีโอ (thumbnail)</td><td>กว้าง 1280 px · 500 KB</td><td>หัวเรื่องอ่านได้</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>ตัวเลขเหล่านี้เป็น <b>ตัวอย่างทั่วไป</b> — ประกาศของหน้าอัปโหลดแต่ละที่คือตัวตัดสิน และตรวจด้วยว่ารับเฉพาะ PDF หรือไม่</p>
+
+  <h2>สิ่งที่ Photo Size Reducer ทำได้</h2>
+  <ul>
+    <li><b>ขนาดเป้าหมาย:</b> ค่าสำเร็จรูป 100 KB, 200 KB, 500 KB, 1 MB, 2 MB และพิมพ์ KB เอง</li>
+    <li><b>พิกเซล:</b> พิมพ์ความกว้าง × ความสูงในสองช่อง</li>
+    <li><b>รูปแบบ:</b> JPG · PNG · WebP</li>
+    <li><b>เป็นชุด:</b> แปลงหลายไฟล์พร้อมกัน — โฆษณาแสดงเมื่อเกิน 5 ไฟล์</li>
+    <li><b>ผลลัพธ์:</b> ขนาดก่อน → หลัง และ % ที่ลดได้ ดูตัวอย่าง — ความละเอียดอาจลดลงและคุณภาพอาจลดเล็กน้อย</li>
+    <li><b>ในเครื่อง:</b> ใช้ได้แบบออฟไลน์ ต้นฉบับไม่ถูกเขียนทับ <b>ลบข้อมูลตำแหน่ง (EXIF)</b></li>
+    <li><b>ไม่มี:</b> มาสก์ ตัดภาพ แปลง PDF หรือบีบอัด PDF</li>
+    <li><b>ไม่ต้องสมัคร · ฟรี · มีโฆษณา</b> — Google Play «Data safety» ระบุไม่เก็บและไม่แชร์ข้อมูล</li>
+  </ul>
+
+  <h2>คำถามที่พบบ่อย</h2>
+  <p><b>ลดไฟล์ PDF ของพอร์ตโฟลิโอได้ไหม?</b><br>ไม่ได้ รองรับเฉพาะรูปภาพ (JPG, PNG, WebP) ถ้าหน้าอัปโหลดรับเฉพาะ PDF ให้อัปโหลด PDF ตามนั้น</p>
+  <p><b>ตั้งพิกเซลหรือ KB ก่อน?</b><br>พิกเซลก่อน KB ทีหลัง ถ้าลดพิกเซลมากเกินไป ตัวอักษรเล็กจะเบลอ</p>
+  <p><b>ต้นฉบับเปลี่ยนไหม?</b><br>ไม่ ไฟล์ผลลัพธ์เป็นไฟล์ใหม่ ต้นฉบับยังอยู่ และลบข้อมูลตำแหน่ง (EXIF) ตอนแปลง</p>
+  <p><b>แปลงหลายไฟล์พร้อมกันได้ไหม?</b><br>ได้ มีโหมดเป็นชุด และโฆษณาจะแสดงเมื่อเกิน 5 ไฟล์</p>
+  <p><b>ใช้ออฟไลน์ได้ไหม?</b><br>ได้ ประมวลผลในเครื่อง</p>
+  <p><b>ดาวน์โหลดที่ไหน?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Photo Size Reducer</a> · หน้าอื่น: <a href="uploadready-th.html">Photo Size Reducer (ไทย)</a> · <a href="uploadready-th-cleanup.html">จัดระเบียบรูปส่งท้ายปี</a> · <a href="uploadready-ko-portfolio.html">พอร์ตโฟลิโอ (한국어)</a></p>
+
+  <div class="note">
+    หน้านี้เป็นคู่มือแอป Android ฟรี <b>Photo Size Reducer</b> ตัวเลขเป้าหมายเป็นตัวอย่างทั่วไป — ประกาศของหน้าอัปโหลดแต่ละที่คือตัวตัดสิน แอปนี้จัดการรูปภาพเท่านั้น ไม่สามารถลดหรือแปลง PDF<br><span class="muted">26 ธันวาคม 2026</span>
+  </div>
+</div>
+</body>
+</html>
