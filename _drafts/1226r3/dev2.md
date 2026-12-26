@@ -50,7 +50,7 @@ High-pass texture ratio (clean = 1.0) at the same settings: 100 photons 3.29 →
 
 Synthetic skin, one patch, one texture amplitude, one read-noise value, no colour denoising, no sharpening after the merge, no de-ghosting. The drift here is a fresh random Gaussian offset per frame that keeps growing the blur — a real night mode aligns frames first (feature or gyroscope based) and then merges, so its drift is sub-pixel after alignment, or produces visible seams if alignment fails. Bilinear resampling is the only interpolation used here. The numbers describe the mechanism — the √N gain and the texture/blur trade — not a particular phone's night mode.
 
-If you shoot selfies at night and want the skin tone kept with natural skin tone only, I maintain **BboshaCam**, a free Android camera with four modes (portrait, photo, landscape, night), light and skin-tone filters, brightness / tint / skin-tone / sharpness sliders, and no account.
+If you shoot selfies at night and want the skin tone to stay natural — light and tone filters, nothing more — I maintain **BboshaCam**, a free Android camera with four modes (portrait, photo, landscape, night), light and skin-tone filters, brightness / tint / skin-tone / sharpness sliders, and no account.
 
 - Google Play: https://play.google.com/store/apps/details?id=io.cho.bbocam
 - AppRater: https://apprater.net/a/bboshacam
