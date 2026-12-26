@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hồ sơ HiKorea: thu nhỏ ảnh hộ chiếu, thẻ cư trú, giấy chứng nhận học tập và sao kê ngân hàng xuống 500 KB — pixel trước, KB sau (Photo Size Reducer, Android miễn phí)</title>
+  <meta name="description" content="Cách thu nhỏ ảnh giấy tờ cho HiKorea: mục tiêu 500 KB · 1000 px, pixel trước, chế độ hàng loạt, xóa EXIF, không ghi đè ảnh gốc, chỉ ảnh (không phải PDF) — Photo Size Reducer (사진 용량 줄이기, Android miễn phí)">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-vi-hikorea.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/uploadready-vi-hikorea.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Hồ sơ HiKorea: thu nhỏ ảnh xuống 500 KB · 1000 px trên Android">
+  <meta property="og:description" content="Pixel trước, KB sau, hàng loạt, EXIF — Photo Size Reducer (Android miễn phí)">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-vi-hikorea.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Có thu nhỏ được tệp PDF cho HiKorea không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Chỉ ảnh (JPG, PNG, WebP). Nếu cổng chỉ nhận PDF, hãy gửi PDF theo đúng yêu cầu"}}, {"@type": "Question", "name": "Pixel trước hay KB trước?", "acceptedAnswer": {"@type": "Answer", "text": "Pixel trước, KB sau. Nếu thu nhỏ pixel quá nhiều, chữ nhỏ sẽ mờ"}}, {"@type": "Question", "name": "Ảnh gốc có bị thay đổi không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Tệp kết quả là tệp mới, ảnh gốc giữ nguyên, và dữ liệu vị trí (EXIF) được xóa khi chuyển đổi"}}, {"@type": "Question", "name": "Có làm nhiều tệp một lúc được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được, có chế độ hàng loạt, và quảng cáo hiện khi hơn 5 tệp"}}, {"@type": "Question", "name": "Có dùng ngoại tuyến được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được, xử lý trên máy"}}, {"@type": "Question", "name": "Tải ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Size Reducer (liên kết ở trên)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng</a>
+    <span>조봉기 · Ứng dụng Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · không cần tài khoản · xử lý trên máy · xóa dữ liệu vị trí (EXIF) · không ghi đè ảnh gốc</span>
+    <h1>Hồ sơ HiKorea: thu nhỏ ảnh hộ chiếu, thẻ cư trú, giấy chứng nhận học tập và sao kê ngân hàng xuống 500 KB<span class="sub">hộ chiếu · thẻ cư trú (ARC) · giấy xác nhận đang học · sao kê ngân hàng · hợp đồng thuê nhà — pixel trước, KB sau, chế độ hàng loạt, EXIF (Photo Size Reducer, Android miễn phí)</span></h1>
+    <p>Khi nộp hồ sơ trực tuyến trên <b>HiKorea (하이코리아)</b> — gia hạn visa, thẻ cư trú (외국인등록증), thay đổi tư cách cư trú — bạn phải tải lên các tệp như <b>bản chụp hộ chiếu</b>, <b>thẻ cư trú</b>, <b>giấy chứng nhận đang học</b>, <b>sao kê ngân hàng</b> và <b>hợp đồng thuê nhà</b>. Cổng thông tin thường đặt giới hạn như <b>“tối đa 500 KB mỗi tệp”</b>, <b>“chiều rộng 1000 px”</b> hay <b>“chỉ JPG”</b>. Ảnh chụp điện thoại và ảnh chụp màn hình PDF thường <b>2–5 MB</b> mỗi tệp. <b>Photo Size Reducer (사진 용량 줄이기)</b> là ứng dụng Android miễn phí thu nhỏ ảnh đến KB và pixel bạn đặt, xóa dữ liệu vị trí (EXIF) và lưu tệp mới — kể cả chế độ hàng loạt.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Mở trên Google Play</a>
+      <a class="btn ghost" href="#steps">Xem 5 bước</a>
+    </p>
+    <p class="muted">Miễn phí · có quảng cáo · không cần tài khoản · xử lý trên máy, dùng được ngoại tuyến · không ghi đè ảnh gốc · <b>chỉ ảnh (JPG/PNG/WebP) — không thu nhỏ hay chuyển đổi PDF được</b></p>
+  </div>
+
+  <h2 id="why">Cổng thông tin kiểm tra ba thứ: KB · pixel · đuôi tệp</h2>
+  <p>Mỗi cổng thông tin ghi điều kiện khác nhau, nhưng có ba con số thường được kiểm tra: ① dung lượng tệp (KB/MB) ② chiều rộng × chiều cao tính bằng pixel ③ loại tệp (JPG, PNG, PDF…). Các giấy tờ như chứng nhận, sao kê ngân hàng và thẻ cư trú chứa đầy <b>chữ nhỏ</b> — tên, số, ngày và con dấu — nên nếu thu nhỏ pixel quá nhiều chữ sẽ mờ và hồ sơ bị từ chối. Trình tự nhanh nhất: <b>đọc con số trên cổng trước → đặt pixel trước, KB sau</b>.</p>
+  <div class="warn"><b>Kiểm tra trước:</b> ứng dụng này chỉ xử lý ảnh (JPG, PNG, WebP) — <b>không thu nhỏ hay chuyển đổi được tệp PDF</b>. Nếu cổng chỉ nhận PDF, hãy gửi PDF theo đúng yêu cầu. Giấy tờ chứa tên, số và địa chỉ — đừng chia sẻ lên diễn đàn công khai. Ứng dụng không có công cụ che (mask) hay cắt, nên hãy che thông tin nhạy cảm trong thư viện ảnh trước.</div>
+
+  <h2 id="steps">5 bước</h2>
+  <ol>
+    <li><b>Đọc điều kiện của cổng trước.</b> Ghi lại con số và loại tệp: “tối đa 500 KB”, “chiều rộng 1000 px”, “chỉ JPG”, “chỉ PDF”. Mỗi nơi một khác — thông báo trên chính cổng là căn cứ.</li>
+    <li><b>Chuẩn bị ảnh giấy tờ.</b> Với giấy tờ giấy, chụp trên mặt phẳng, ánh sáng đều, không nghiêng. Với ảnh chụp màn hình, lưu ngay thành JPG trong thư viện ảnh. Ứng dụng không chuyển đổi PDF — nếu cổng yêu cầu ảnh mà giấy tờ của bạn ở dạng PDF, hãy chuyển trang thành ảnh bằng công cụ khác trên điện thoại trước.</li>
+    <li><b>Nhập pixel và dung lượng trong ứng dụng.</b> Nếu có yêu cầu rộng × cao, nhập cả hai số. Nếu không, chọn giá trị có sẵn — 100 KB, 200 KB, 500 KB, 1 MB hay 2 MB — không vượt quá giới hạn. Số khác có thể tự nhập. Giấy tờ chữ thường vẫn rõ ở chiều rộng 1000–1600 px và 500 KB.</li>
+    <li><b>Chọn định dạng và chuyển đổi.</b> Chọn JPG, PNG hoặc WebP theo cổng cho phép. Với nhiều tệp, dùng chế độ hàng loạt — hàng loạt hơn 5 tệp sẽ hiện 1 quảng cáo. Sau khi chuyển, xem dung lượng trước → sau và % tiết kiệm, cùng ảnh xem trước để chắc chữ vẫn đọc được.</li>
+    <li><b>Lưu tệp mới rồi tải lên.</b> Kết quả được lưu thành tệp mới; ảnh gốc không bị ghi đè. Dữ liệu vị trí (EXIF) được xóa khi chuyển đổi. Đính tệp vừa lưu vào hồ sơ HiKorea.</li>
+  </ol>
+
+  <h2>Mục tiêu cho từng loại giấy tờ</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tệp</th><th>Mục tiêu ví dụ</th><th>Cần kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>Trang ảnh hộ chiếu</td><td>rộng 1000 px · 500 KB</td><td>Số hộ chiếu và ngày hết hạn rõ</td></tr>
+      <tr><td>Thẻ cư trú (ARC) mặt trước và sau</td><td>rộng 1000 px · 500 KB</td><td>Số và ngày hiệu lực rõ</td></tr>
+      <tr><td>Giấy chứng nhận đang học (재학증명서)</td><td>rộng 1000 px · 500 KB</td><td>Con dấu và tên trường rõ</td></tr>
+      <tr><td>Sao kê ngân hàng / xác nhận số dư</td><td>rộng 1000 px · 500 KB</td><td>Tên, số tài khoản, ngày</td></tr>
+      <tr><td>Hợp đồng thuê nhà (임대차계약서)</td><td>rộng 1200 px · 500 KB</td><td>Chữ ký và ngày</td></tr>
+      <tr><td>Hợp đồng lao động / giấy xác nhận nơi làm việc</td><td>rộng 1000 px · 500 KB</td><td>Tên công ty và thời hạn</td></tr>
+      <tr><td>Hóa đơn tiện ích / biên nhận tiền thuê</td><td>rộng 1000 px · 500 KB</td><td>Địa chỉ và kỳ hóa đơn</td></tr>
+      <tr><td>Ảnh thẻ (nếu được yêu cầu)</td><td>3,5×4,5 cm · 413×531 px · 100–500 KB</td><td>Yêu cầu pixel của cổng</td></tr>
+      <tr><td>Thư mời / xác nhận quan hệ gia đình</td><td>rộng 1000 px · 500 KB</td><td>Tên và ngày</td></tr>
+      <tr><td>Ảnh chụp màn hình đơn / biểu mẫu</td><td>rộng 1000 px · 500 KB</td><td>Chữ trên biểu mẫu vẫn đọc được</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Photo Size Reducer làm được và không làm được gì</h2>
+  <ul>
+    <li><b>Mục tiêu KB tùy ý:</b> đặt sẵn 100 KB–2 MB hoặc tự nhập số KB</li>
+    <li><b>Pixel:</b> nhập chiều rộng × chiều cao mong muốn</li>
+    <li><b>Định dạng:</b> JPG, PNG, WebP</li>
+    <li><b>Hàng loạt:</b> chọn nhiều ảnh cùng lúc — hơn 5 ảnh sẽ hiện 1 quảng cáo</li>
+    <li><b>Trước → sau:</b> so sánh dung lượng và % tiết kiệm, giảm độ phân giải có thể làm mờ chữ nhỏ</li>
+    <li><b>Trên máy, ngoại tuyến:</b> ảnh không gửi lên máy chủ; không ghi đè ảnh gốc; xóa dữ liệu vị trí (EXIF)</li>
+    <li><b>Không có</b> che (mask), cắt (crop) hoặc chuyển PDF — <b>chỉ ảnh, không phải PDF</b></li>
+    <li><b>Không cần tài khoản, không thu thập dữ liệu</b> — Google Play «Data safety» ghi không thu thập và không chia sẻ dữ liệu</li>
+  </ul>
+
+  <h2>Giá, quảng cáo và quyền riêng tư</h2>
+  <p>Photo Size Reducer <b>miễn phí</b> và <b>có quảng cáo</b>. Không cần tài khoản. Google Play «Data safety» ghi ứng dụng không thu thập và không chia sẻ dữ liệu. Chi tiết có thể thay đổi theo phiên bản — xem trang Play trước khi cài.</p>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <p><b>Có thu nhỏ được tệp PDF cho HiKorea không?</b><br>Không. Chỉ ảnh (JPG, PNG, WebP). Nếu cổng chỉ nhận PDF, hãy gửi PDF theo đúng yêu cầu</p>
+  <p><b>Pixel trước hay KB trước?</b><br>Pixel trước, KB sau. Nếu thu nhỏ pixel quá nhiều, chữ nhỏ sẽ mờ</p>
+  <p><b>Ảnh gốc có bị thay đổi không?</b><br>Không. Tệp kết quả là tệp mới, ảnh gốc giữ nguyên, và dữ liệu vị trí (EXIF) được xóa khi chuyển đổi</p>
+  <p><b>Có làm nhiều tệp một lúc được không?</b><br>Được, có chế độ hàng loạt, và quảng cáo hiện khi hơn 5 tệp</p>
+  <p><b>Có dùng ngoại tuyến được không?</b><br>Được, xử lý trên máy</p>
+  <p><b>Tải ở đâu?</b><br>Google Play: Photo Size Reducer (liên kết ở trên)</p>
+
+  <div class="note">
+    Trang này là hướng dẫn cho ứng dụng Android miễn phí <b>Photo Size Reducer</b> (사진 용량 줄이기 - 여권·이력서·이미지 압축·KB). Con số mục tiêu là ví dụ chung — thông báo của từng cổng là căn cứ. Ứng dụng chỉ xử lý ảnh, không thu nhỏ hay chuyển đổi được PDF.<br><span class="muted">26 tháng 12 năm 2026</span>
+  </div>
+</div>
+</body>
+</html>
