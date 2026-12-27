@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>今晚吃什麼？（오늘 뭐 먹지）：用菜名搜尋、勾選食材、照編號一步步做 — What to eat (recipe)，免費 Android</title>
+  <meta name="description" content="What to eat (recipe) 오늘 뭐 먹지：菜名搜尋、한식・중식・일식・양식・기타 附照片的分類、附份量的食材清單、編號步驟、右上角切換 한국어 ↔ English — 免費 Android，韓語食譜來自食品醫藥品安全處公開資料，English 食譜來自 TheMealDB，來源顯示在每道食譜下方">
+  <link rel="canonical" href="https://cho9199.github.io/whattoeat-zh-tw.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://cho9199.github.io/whattoeat-zh-tw.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/whattoeat-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/whattoeat-en.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/whattoeat-ja.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="今晚吃什麼？（오늘 뭐 먹지）：用菜名搜尋、勾選食材、照編號一步步做">
+  <meta property="og:description" content="한식・중식・일식・양식・기타 · 食材清單 · 한국어 ↔ English · 食品醫藥品安全處 / TheMealDB 來源標示（What to eat (recipe)，免費 Android）">
+  <meta property="og:url" content="https://cho9199.github.io/whattoeat-zh-tw.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "免費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是。免費，含廣告"}}, {"@type": "Question", "name": "支援哪些語言？", "acceptedAnswer": {"@type": "Answer", "text": "只有韓語（한국어）與 English 兩種。在畫面右上角切換（沒有繁體中文介面）"}}, {"@type": "Question", "name": "食譜的來源是？", "acceptedAnswer": {"@type": "Answer", "text": "韓語食譜以韓國食品醫藥品安全處公開的烹調資料為基礎，English 食譜使用 TheMealDB 的資料。來源顯示在每道食譜畫面下方"}}, {"@type": "Question", "name": "可以用菜名搜尋嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。輸入料理名稱，或從 한식・중식・일식・양식・기타 分類挑選"}}, {"@type": "Question", "name": "食材清單能做什麼？", "acceptedAnswer": {"@type": "Answer", "text": "會列出附份量的食材，準備好的可以逐一點選勾選"}}, {"@type": "Question", "name": "在哪裡下載？", "acceptedAnswer": {"@type": "Answer", "text": "Google Play：What to eat (recipe)（連結在上面）"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 所有應用程式</a>
+    <span>조봉기 · Android 應用程式</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">免費 · Android · 5大料理分類 · 食材清單 · 한국어 ↔ English · 每道食譜下方標示來源</span>
+    <h1>今晚吃什麼？（오늘 뭐 먹지）：用菜名搜尋、勾選食材、照編號一步一步做<span class="sub">한식・중식・일식・양식・기타 — 菜名搜尋、料理照片與名稱、附份量的食材清單、編號步驟、畫面右上角切換 한국어 ↔ English、每道食譜畫面下方顯示來源（What to eat (recipe) 오늘 뭐 먹지，免費 Android）</span></h1>
+    <p>傍晚打開冰箱卻愣在原地。難的從來不是做菜本身，而是<b>決定今天要做哪一道</b>。韓國語「<b>오늘 뭐 먹지</b>」就是「今天吃什麼」的意思。免費 Android 食譜 App <b>What to eat (recipe)</b> 就是為這一刻而做的：可以<b>用菜名搜尋</b>，也可以<b>從分類挑</b>（<b>한식</b> 韓式、<b>중식</b> 中式、<b>일식</b> 日式、<b>양식</b> 西式、<b>기타</b> 其他），每道料理都有<b>照片和名稱</b>。點開食譜後，<b>附份量的食材</b>會變成可以逐一點選的<b>清單</b>，下方接著<b>編號步驟</b>，做菜時不怕忘記做到哪裡。畫面<b>右上角</b>可以切換<b>韓語與 English</b>。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.recipe">在 Google Play 查看</a>
+      <a class="btn ghost" href="#steps">看 5 個步驟</a>
+    </p>
+    <p class="muted">免費 · 含廣告 · 韓語食譜以韓國食品醫藥品安全處（식품의약품안전처）公開資料為基礎 · English 食譜來自 TheMealDB · 來源顯示在每道食譜畫面下方</p>
+  </div>
+
+  <h2 id="why">決定晚餐，才是最難的一步</h2>
+  <p>在家煮飯時，第一道關卡是沒有菜單的餐廳式問題：「<b>오늘 뭐 먹지？</b>」（今天吃什麼？）。冰箱裡只有蛋、泡菜和半顆洋蔥，它們不會告訴你可以變成什麼菜。一般順序是<b>先決定料理，再確認缺了什麼</b>。What to eat 把料理清單先放到你眼前：想吃什麼已經有名字就搜尋；想不出來就打開分類看照片，用眼睛決定。接著同一個畫面就變成購物清單和下廚前的確認表——<b>附份量的食材</b>（一個個點選）和下方的<b>編號步驟</b>。</p>
+  <p>App 裡並排著兩套食譜資料：<b>韓語食譜</b>以韓國<b>食品醫藥品安全處（식품의약품안전처）</b>公開的烹調資料為基礎，<b>English 食譜</b>則使用 <b>TheMealDB</b> 的資料。每道食譜畫面下方都會標出來源，一看就知道這道菜來自哪一套。</p>
+  <div class="note"><b>兩種語言、一個切換位置：</b>畫面與食譜在<b>右上角</b>切換 <b>한국어</b> 與 <b>English</b>。<b>沒有繁體中文介面。</b>韓語食譜與 English 食譜是兩套不同的資料，切換語言時看到的食譜也會跟著換。</div>
+
+  <h2 id="steps">5 個步驟：從「吃什麼？」到上桌</h2>
+  <ol>
+    <li><b>用菜名搜尋，或打開分類。</b> 已經有想吃的菜，就在搜尋欄輸入菜名；沒有頭緒就看看 <b>한식・중식・일식・양식・기타</b>，從照片和名稱挑一道。</li>
+    <li><b>選擇想看的語言。</b> 在畫面<b>右上角</b>切換 <b>한국어</b> 與 <b>English</b>。韓語食譜來自食品醫藥品安全處資料，English 食譜來自 TheMealDB，來源顯示在每道食譜畫面下方。</li>
+    <li><b>確認附份量的食材。</b> 需要哪些材料、各要多少都列在一起。逛超市或站在冰箱前時，把<b>已經備好的食材逐一點選</b>，還缺什麼一眼就能看出來。</li>
+    <li><b>照編號步驟製作。</b> 步驟依編號排列，切菜、拌炒的途中不會迷失進度，從上往下一路跟著做就好。</li>
+    <li><b>看畫面下方的來源。</b> 可以確認這道是韓國食品安全資料的食譜，還是 TheMealDB 的食譜。過敏、替換食材或更嚴格的作法，請再查原始資料或可信的食譜書。</li>
+  </ol>
+
+  <h2>App 裡有什麼</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>功能</th><th>可以做什麼</th><th>先知道一下</th></tr></thead>
+    <tbody>
+      <tr><td>菜名搜尋</td><td>輸入料理名稱來找</td><td>用目前瀏覽的語言（한국어 或 English）拼寫</td></tr>
+      <tr><td>分類瀏覽</td><td>한식・중식・일식・양식・기타</td><td>每道料理都顯示照片與名稱</td></tr>
+      <tr><td>食材清單</td><td>附份量的食材，點一下即可勾選</td><td>可當購物清單與備料確認表</td></tr>
+      <tr><td>編號步驟</td><td>步驟依編號排列</td><td>做菜時不會忘記做到哪裡</td></tr>
+      <tr><td>語言切換</td><td>畫面右上角 한국어 ↔ English</td><td>韓語食譜與 English 食譜是兩套不同的資料</td></tr>
+      <tr><td>來源標示</td><td>顯示在每道食譜畫面下方</td><td>韓語：食品醫藥品安全處公開資料 · English：TheMealDB</td></tr>
+      <tr><td>價格</td><td>免費，含廣告</td><td>看食譜不需要訂閱</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>App 派上用場的 10 個情境</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>情境</th><th>在 App 裡做什麼</th><th>為什麼有幫助</th></tr></thead>
+    <tbody>
+      <tr><td>晚上 7 點，打開冰箱發呆</td><td>打開分類，看照片和名稱</td><td>不用空想，用眼睛決定</td></tr>
+      <tr><td>已經有想吃的菜</td><td>用菜名搜尋</td><td>省去瀏覽，直接跳到食譜</td></tr>
+      <tr><td>去超市之前</td><td>打開食譜看食材與份量</td><td>先知道缺什麼再出門</td></tr>
+      <tr><td>站在冰箱前</td><td>把手上有的食材點選起來</td><td>還剩什麼（要買、要借）一目了然</td></tr>
+      <tr><td>切菜、翻炒途中</td><td>把編號步驟留在畫面上</td><td>不會做到一半迷失順序</td></tr>
+      <tr><td>想記住韓語料理詞彙</td><td>在同一個 App 切換 한국어 ↔ English</td><td>食材名稱可以兩種語言對照</td></tr>
+      <tr><td>要招待韓國來的客人</td><td>看 한국어 的食譜資料</td><td>菜名以韓語呈現</td></tr>
+      <tr><td>和外國朋友一起下廚</td><td>切到 English 看 TheMealDB 食譜</td><td>英文介面配英文食譜</td></tr>
+      <tr><td>平日晚上的「簡單吃一餐」</td><td>看看 양식 或 기타 分類</td><td>挑一道能用現有食材做出的菜</td></tr>
+      <tr><td>想確認食譜出處</td><td>讀畫面下方的來源</td><td>知道要不要回原始資料再確認</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>做得到與做不到</h2>
+  <ul>
+    <li><b>做得到：</b>菜名搜尋、<b>한식・중식・일식・양식・기타</b> 分類瀏覽、照片與名稱、附份量的食材清單、編號步驟、右上角 <b>한국어 ↔ English</b> 切換、每道食譜的來源標示</li>
+    <li><b>來源：</b>韓語食譜以韓國<b>食品醫藥品安全處</b>公開的烹調資料為基礎，English 食譜使用 <b>TheMealDB</b> 資料；來源顯示在每道食譜畫面下方</li>
+    <li><b>價格：</b>免費，含廣告</li>
+    <li><b>沒有包含：</b>沒有購物車或外送訂餐，也沒有步驟計時器、營養／熱量計算機。這是一款「食譜瀏覽＋食材清單＋編號步驟」的 App</li>
+    <li><b>份量與步驟</b>會因食譜與原始資料更新而不同。若有過敏或飲食限制，請仔細確認食材內容，並查閱原始來源</li>
+  </ul>
+
+  <h2>更好用的訣竅</h2>
+  <ul>
+    <li><b>用正在看的語言搜尋。</b> 韓語菜名在 한국어 食譜資料裡找最準，英語菜名在 English 食譜資料（TheMealDB）裡找最準。</li>
+    <li><b>想不出來時，瀏覽比搜尋快。</b> 說不出菜名時，看分類的照片與名稱會更快。</li>
+    <li><b>開始前先點食材。</b> 沒被勾選的，就是還缺少的材料。</li>
+    <li><b>做菜時把食譜畫面開著。</b> 步驟依編號排列，從上往下依序做就行。</li>
+  </ul>
+
+  <h2>常見問題</h2>
+  <p><b>免費嗎？</b><br>是。免費，含廣告</p>
+  <p><b>支援哪些語言？</b><br>只有韓語（한국어）與 English 兩種。在畫面右上角切換（沒有繁體中文介面）</p>
+  <p><b>食譜的來源是？</b><br>韓語食譜以韓國食品醫藥品安全處公開的烹調資料為基礎，English 食譜使用 TheMealDB 的資料。來源顯示在每道食譜畫面下方</p>
+  <p><b>可以用菜名搜尋嗎？</b><br>可以。輸入料理名稱，或從 한식・중식・일식・양식・기타 分類挑選</p>
+  <p><b>食材清單能做什麼？</b><br>會列出附份量的食材，準備好的可以逐一點選勾選</p>
+  <p><b>在哪裡下載？</b><br>Google Play：<a href="https://play.google.com/store/apps/details?id=io.cho.recipe">What to eat (recipe)</a> · 其他頁面：<a href="whattoeat-ko.html">오늘 뭐 먹지（한국어）</a> · <a href="whattoeat-en.html">What to eat（English）</a> · <a href="whattoeat-ja.html">日本語ガイド</a></p>
+
+  <div class="note">
+    本頁是免費 Android App <b>What to eat (recipe)</b>（오늘 뭐 먹지）的介紹。韓語食譜以韓國食品醫藥品安全處公開的烹調資料為基礎，English 食譜使用 TheMealDB 的資料，來源顯示在每道食譜畫面下方。食材份量與步驟會因食譜與原始資料而異，若有過敏或飲食限制，請一併確認原始資料。<br><span class="muted">2026年12月27日</span>
+  </div>
+</div>
+</body>
+</html>

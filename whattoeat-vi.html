@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tối nay ăn gì? (오늘 뭐 먹지): tìm món theo tên, tích nguyên liệu và làm theo các bước đánh số — What to eat (recipe), Android miễn phí</title>
+  <meta name="description" content="What to eat (recipe) 오늘 뭐 먹지: tìm theo tên món, nhóm 한식・중식・일식・양식・기타 có ảnh, danh sách nguyên liệu kèm định lượng, các bước đánh số và đổi 한국어 ↔ English ở góc trên bên phải — Android miễn phí; công thức tiếng Hàn từ Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc, công thức English từ TheMealDB, nguồn dưới mỗi công thức">
+  <link rel="canonical" href="https://cho9199.github.io/whattoeat-vi.html">
+  <link rel="alternate" hreflang="vi" href="https://cho9199.github.io/whattoeat-vi.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/whattoeat-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/whattoeat-en.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/whattoeat-ja.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tối nay ăn gì? (오늘 뭐 먹지): tìm món theo tên, tích nguyên liệu và làm theo các bước đánh số">
+  <meta property="og:description" content="한식・중식・일식・양식・기타 · danh sách nguyên liệu · 한국어 ↔ English · nguồn: Bộ An toàn Thực phẩm và Dược phẩm / TheMealDB (What to eat (recipe), Android miễn phí)">
+  <meta property="og:url" content="https://cho9199.github.io/whattoeat-vi.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Có miễn phí không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Miễn phí và có quảng cáo"}}, {"@type": "Question", "name": "Hỗ trợ ngôn ngữ nào?", "acceptedAnswer": {"@type": "Answer", "text": "Chỉ có tiếng Hàn (한국어) và English. Đổi ở góc trên bên phải (không có giao diện tiếng Việt)"}}, {"@type": "Question", "name": "Nguồn công thức là gì?", "acceptedAnswer": {"@type": "Answer", "text": "Công thức tiếng Hàn dựa trên thông tin nấu ăn do Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc công bố; công thức English dùng dữ liệu TheMealDB. Nguồn hiển thị dưới mỗi công thức"}}, {"@type": "Question", "name": "Có tìm được theo tên món không?", "acceptedAnswer": {"@type": "Answer", "text": "Có. Gõ tên món hoặc chọn từ 한식・중식・일식・양식・기타"}}, {"@type": "Question", "name": "Danh sách nguyên liệu dùng làm gì?", "acceptedAnswer": {"@type": "Answer", "text": "Liệt kê nguyên liệu kèm định lượng; bạn chạm tích từng nguyên liệu khi đã chuẩn bị xong"}}, {"@type": "Question", "name": "Tải ở đâu?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: What to eat (recipe) (liên kết ở trên)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Tất cả ứng dụng</a>
+    <span>조봉기 · Ứng dụng Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Miễn phí · Android · 5 nhóm món ăn · danh sách nguyên liệu · 한국어 ↔ English · nguồn dưới mỗi công thức</span>
+    <h1>Tối nay ăn gì? (오늘 뭐 먹지): tìm món theo tên, tích nguyên liệu và làm theo các bước đánh số<span class="sub">한식・중식・일식・양식・기타 — tìm theo tên món, ảnh và tên từng món, danh sách nguyên liệu kèm định lượng, các bước đánh số, đổi 한국어 ↔ English ở góc trên bên phải, nguồn hiển thị dưới mỗi công thức (What to eat (recipe) 오늘 뭐 먹지, Android miễn phí)</span></h1>
+    <p>Chiều muộn, mở tủ lạnh ra rồi đứng im. Cái khó không phải là nấu, mà là <b>quyết định hôm nay ăn gì</b>. Tiếng Hàn «<b>오늘 뭐 먹지</b>» nghĩa đúng như vậy: «hôm nay ăn gì nhỉ?». <b>What to eat (recipe)</b> là ứng dụng công thức nấu ăn miễn phí cho Android dành cho đúng khoảnh khắc ấy: bạn <b>tìm theo tên món</b> hoặc <b>duyệt theo nhóm món</b> (<b>한식</b> Hàn Quốc, <b>중식</b> Trung Hoa, <b>일식</b> Nhật Bản, <b>양식</b> phương Tây và <b>기타</b> khác), mỗi món hiện <b>ảnh và tên</b>. Mở công thức, <b>nguyên liệu kèm định lượng</b> trở thành <b>danh sách</b> có thể tích từng ô, bên dưới là <b>các bước đánh số</b> để không quên mình đang làm đến đâu. Góc <b>trên bên phải</b> chuyển giữa <b>tiếng Hàn và English</b>.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.recipe">Xem trên Google Play</a>
+      <a class="btn ghost" href="#steps">Xem 5 bước</a>
+    </p>
+    <p class="muted">Miễn phí · có quảng cáo · công thức tiếng Hàn dựa trên dữ liệu công khai của Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc (식품의약품안전처) · công thức English lấy từ TheMealDB · nguồn hiển thị dưới mỗi công thức</p>
+  </div>
+
+  <h2 id="why">Chọn bữa tối mới là bước khó nhất</h2>
+  <p>Nấu ăn ở nhà bắt đầu bằng một câu hỏi kiểu nhà hàng không có thực đơn: «<b>오늘 뭐 먹지?</b>» (Hôm nay ăn gì?). Một chiếc tủ lạnh chỉ có trứng, kimchi và nửa củ hành không cho bạn biết chúng có thể thành món gì. Thứ tự thường là <b>chọn món trước, rồi mới xem còn thiếu gì</b>. What to eat đưa danh sách món ra trước mắt bạn: đã thèm món gì thì tìm tên; chưa nghĩ ra thì mở một nhóm và nhìn ảnh cho đến khi chọn được. Sau đó cùng màn hình ấy thành danh sách đi chợ và bảng kiểm trước khi nấu – <b>nguyên liệu kèm định lượng</b> (tích từng ô) và <b>các bước đánh số</b> bên dưới.</p>
+  <p>Ứng dụng có hai bộ công thức đặt cạnh nhau: <b>công thức tiếng Hàn</b> dựa trên thông tin nấu ăn do <b>Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc (식품의약품안전처)</b> công bố, và <b>công thức English</b> dùng dữ liệu của <b>TheMealDB</b>. Dòng nguồn ở cuối mỗi công thức cho biết món đó đến từ bộ nào.</p>
+  <div class="note"><b>Hai ngôn ngữ, một chỗ chuyển:</b> giao diện và công thức chuyển giữa <b>한국어</b> và <b>English</b> ở góc <b>trên bên phải</b>. <b>Không có giao diện tiếng Việt.</b> Công thức tiếng Hàn và công thức English là hai bộ riêng, nên khi đổi ngôn ngữ thì các món nhìn thấy cũng thay đổi.</div>
+
+  <h2 id="steps">5 bước: từ «ăn gì?» đến bàn ăn</h2>
+  <ol>
+    <li><b>Tìm món theo tên, hoặc mở một nhóm.</b> Nếu đã thèm món gì, gõ tên món vào ô tìm kiếm. Nếu chưa nghĩ ra, xem qua <b>한식・중식・일식・양식・기타</b> và chọn theo ảnh và tên.</li>
+    <li><b>Chọn ngôn ngữ muốn xem.</b> Chạm góc <b>trên bên phải</b> để đổi giữa <b>한국어</b> và <b>English</b>. Công thức tiếng Hàn đến từ dữ liệu của Bộ An toàn Thực phẩm và Dược phẩm, công thức English đến từ TheMealDB.</li>
+    <li><b>Xem nguyên liệu kèm định lượng.</b> Cần những gì, bao nhiêu đều được liệt kê. Khi đi chợ hoặc đứng trước tủ lạnh, <b>tích từng nguyên liệu</b> đã có — ô nào chưa tích chính là thứ còn thiếu.</li>
+    <li><b>Làm theo các bước đánh số.</b> Các bước xếp theo số thứ tự nên bạn theo từ trên xuống mà không sợ quên đang làm đến đâu.</li>
+    <li><b>Đọc dòng nguồn dưới mỗi công thức.</b> Với dị ứng, nguyên liệu thay thế hay cách làm chặt chẽ hơn, hãy xem thêm nguồn gốc hoặc sách dạy nấu uy tín.</li>
+  </ol>
+
+  <h2>Bên trong ứng dụng có gì</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tính năng</th><th>Làm được gì</th><th>Nên biết</th></tr></thead>
+    <tbody>
+      <tr><td>Tìm theo tên món</td><td>Gõ tên món để tìm</td><td>Theo cách viết của ngôn ngữ đang xem (한국어 hoặc English)</td></tr>
+      <tr><td>Duyệt theo nhóm</td><td>한식・중식・일식・양식・기타</td><td>Mỗi món hiện ảnh và tên</td></tr>
+      <tr><td>Danh sách nguyên liệu</td><td>Nguyên liệu kèm định lượng, chạm để tích từng ô</td><td>Dùng như danh sách đi chợ và bảng kiểm khâu chuẩn bị</td></tr>
+      <tr><td>Các bước đánh số</td><td>Các bước xếp theo số thứ tự</td><td>Không quên đang làm đến đâu khi nấu</td></tr>
+      <tr><td>Đổi ngôn ngữ</td><td>한국어 ↔ English ở góc trên bên phải</td><td>Công thức tiếng Hàn và English là hai bộ riêng</td></tr>
+      <tr><td>Dòng nguồn</td><td>Dưới mỗi công thức</td><td>Tiếng Hàn: dữ liệu Bộ An toàn Thực phẩm và Dược phẩm · English: TheMealDB</td></tr>
+      <tr><td>Giá</td><td>Miễn phí, có quảng cáo</td><td>Không cần đăng ký gói để xem công thức</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>10 tình huống ứng dụng hữu ích</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Tình huống</th><th>Làm gì trong ứng dụng</th><th>Vì sao hữu ích</th></tr></thead>
+    <tbody>
+      <tr><td>7 giờ tối, mở tủ lạnh, chẳng nghĩ ra gì</td><td>Mở một nhóm và xem ảnh, tên món</td><td>Chọn bằng mắt thay vì nghĩ mãi</td></tr>
+      <tr><td>Đã thèm một món cụ thể</td><td>Tìm theo tên món</td><td>Không cần duyệt, đi thẳng tới công thức</td></tr>
+      <tr><td>Trước khi đi chợ</td><td>Mở công thức xem nguyên liệu và định lượng</td><td>Biết chính xác còn thiếu gì rồi mới đi</td></tr>
+      <tr><td>Đứng trước tủ lạnh</td><td>Tích những nguyên liệu đang có</td><td>Thấy ngay còn gì (cần mua, cần mượn)</td></tr>
+      <tr><td>Đang cắt, đang xào</td><td>Để màn hình các bước đánh số mở</td><td>Không lạc bước giữa chừng</td></tr>
+      <tr><td>Muốn nhớ từ vựng nấu ăn tiếng Hàn</td><td>Đổi 한국어 ↔ English trong cùng ứng dụng</td><td>So sánh tên nguyên liệu ở cả hai ngôn ngữ</td></tr>
+      <tr><td>Đón khách từ Hàn Quốc</td><td>Xem bộ công thức 한국어</td><td>Tên món được ghi bằng tiếng Hàn</td></tr>
+      <tr><td>Nấu cùng bạn nước ngoài</td><td>Chuyển sang English xem công thức TheMealDB</td><td>Giao diện tiếng Anh với công thức tiếng Anh</td></tr>
+      <tr><td>Ngày thường «món gì đó đơn giản»</td><td>Xem nhóm 양식 hoặc 기타</td><td>Chọn món phù hợp với nguyên liệu sẵn có</td></tr>
+      <tr><td>Muốn biết công thức từ đâu</td><td>Đọc dòng nguồn dưới mỗi công thức</td><td>Biết có cần xem lại nguồn gốc hay không</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Làm được và không làm được</h2>
+  <ul>
+    <li><b>Làm được:</b> tìm theo tên món; duyệt <b>한식・중식・일식・양식・기타</b>; ảnh và tên; danh sách nguyên liệu kèm định lượng tích từng ô; các bước đánh số; đổi <b>한국어 ↔ English</b> ở góc trên bên phải; nguồn của từng công thức</li>
+    <li><b>Nguồn:</b> công thức tiếng Hàn dựa trên thông tin nấu ăn do <b>Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc</b> công bố, công thức English dùng <b>TheMealDB</b>; nguồn hiển thị dưới mỗi công thức</li>
+    <li><b>Giá:</b> miễn phí, có quảng cáo</li>
+    <li><b>Không có:</b> không có giỏ hàng hay đặt giao đồ ăn, không có hẹn giờ theo bước, không có máy tính dinh dưỡng hay calo — ứng dụng để xem công thức, tích nguyên liệu và làm theo các bước đánh số</li>
+    <li><b>Định lượng và các bước</b> có thể khác nhau theo từng công thức và lần cập nhật nguồn. Nếu có dị ứng hoặc hạn chế ăn uống, hãy kiểm tra kỹ nguyên liệu và xem thêm nguồn gốc</li>
+  </ul>
+
+  <h2>Mẹo dùng tốt hơn</h2>
+  <ul>
+    <li><b>Tìm bằng ngôn ngữ đang xem.</b> Tên món tiếng Hàn tìm ở bộ 한국어 dễ nhất; tên món tiếng Anh tìm ở bộ English (TheMealDB) dễ nhất.</li>
+    <li><b>Chưa nghĩ ra thì duyệt nhanh hơn tìm.</b> Khi không gọi được tên món, ảnh và tên trong nhóm giúp chọn nhanh hơn.</li>
+    <li><b>Tích nguyên liệu trước khi bắt đầu.</b> Ô chưa tích là nguyên liệu còn thiếu.</li>
+    <li><b>Nấu thì để mở màn hình công thức.</b> Các bước đánh số, chỉ cần theo từ trên xuống.</li>
+  </ul>
+
+  <h2>Câu hỏi thường gặp</h2>
+  <p><b>Có miễn phí không?</b><br>Có. Miễn phí và có quảng cáo</p>
+  <p><b>Hỗ trợ ngôn ngữ nào?</b><br>Chỉ có tiếng Hàn (한국어) và English. Đổi ở góc trên bên phải (không có giao diện tiếng Việt)</p>
+  <p><b>Nguồn công thức là gì?</b><br>Công thức tiếng Hàn dựa trên thông tin nấu ăn do Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc công bố; công thức English dùng dữ liệu TheMealDB. Nguồn hiển thị dưới mỗi công thức</p>
+  <p><b>Có tìm được theo tên món không?</b><br>Có. Gõ tên món hoặc chọn từ 한식・중식・일식・양식・기타</p>
+  <p><b>Danh sách nguyên liệu dùng làm gì?</b><br>Liệt kê nguyên liệu kèm định lượng; bạn chạm tích từng nguyên liệu khi đã chuẩn bị xong</p>
+  <p><b>Tải ở đâu?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.recipe">What to eat (recipe)</a> · Trang khác: <a href="whattoeat-ko.html">오늘 뭐 먹지（한국어）</a> · <a href="whattoeat-en.html">What to eat（English）</a> · <a href="whattoeat-ja.html">日本語ガイド</a></p>
+
+  <div class="note">
+    Trang này giới thiệu ứng dụng Android miễn phí <b>What to eat (recipe)</b> (오늘 뭐 먹지). Công thức tiếng Hàn dựa trên thông tin nấu ăn do Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc công bố, công thức English dùng dữ liệu của TheMealDB; nguồn hiển thị dưới mỗi công thức. Định lượng và các bước phụ thuộc từng công thức và nguồn dữ liệu — nếu có dị ứng hoặc hạn chế ăn uống, hãy xem thêm nguồn gốc.<br><span class="muted">27 tháng 12 năm 2026</span>
+  </div>
+</div>
+</body>
+</html>
