@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>오늘 뭐 먹지 (레시피): 요리명 검색·재료 체크리스트·번호 순 조리법 — 무료 Android 레시피 앱</title>
+  <meta name="description" content="오늘 뭐 먹지 (레시피): 요리명 검색, 한식·중식·일식·양식·기타 카테고리 탐색, 재료와 분량 체크리스트, 번호 순 조리법, 화면 오른쪽 위 한국어 ↔ English 전환 — 무료 Android, 한국어 조리법은 식품의약품안전처 공개 자료 기반, English 조리법은 TheMealDB">
+  <link rel="canonical" href="https://cho9199.github.io/whattoeat-ko.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/whattoeat-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/whattoeat-en.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="오늘 뭐 먹지 (레시피): 요리명 검색·재료 체크리스트·번호 순 조리법">
+  <meta property="og:description" content="한식 · 중식 · 일식 · 양식 · 기타 · 재료 체크리스트 · 한국어 ↔ English · 식품의약품안전처 / TheMealDB 출처 (오늘 뭐 먹지 (레시피), 무료 Android)">
+  <meta property="og:url" content="https://cho9199.github.io/whattoeat-ko.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "오늘 뭐 먹지 (레시피)는 무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 무료이고 광고가 포함되어 있습니다"}}, {"@type": "Question", "name": "어떤 언어를 지원하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한국어와 English를 지원하며, 화면 오른쪽 위에서 전환합니다"}}, {"@type": "Question", "name": "레시피는 어디서 오나요?", "acceptedAnswer": {"@type": "Answer", "text": "한국어 조리법은 식품의약품안전처 공개 자료 기반, English 조리법은 TheMealDB 자료입니다. 출처는 각 요리 화면 아래에 표시됩니다"}}, {"@type": "Question", "name": "요리명으로 검색할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 요리명으로 검색하거나 한식·중식·일식·양식·기타 카테고리로 둘러볼 수 있습니다"}}, {"@type": "Question", "name": "재료 체크리스트는 어떻게 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "재료와 분량이 목록으로 나오며, 준비하면서 재료를 하나씩 눌러 체크합니다"}}, {"@type": "Question", "name": "어디서 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: 오늘 뭐 먹지 (레시피) (위 링크)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 5개 카테고리 · 재료 체크리스트 · 번호 순 조리법 · 한국어 ↔ English · 화면 아래 출처 표시</span>
+    <h1>오늘 뭐 먹지 (레시피): 요리명 검색으로 고르고, 재료는 하나씩 체크하고, 번호 순서대로 따라 하기<span class="sub">한식 · 중식 · 일식 · 양식 · 기타 — 요리 사진과 이름, 재료와 분량 체크리스트, 번호가 붙은 조리 순서, 화면 오른쪽 위에서 한국어 ↔ English 전환, 화면 아래 출처 표시 (오늘 뭐 먹지 (레시피), 무료 Android)</span></h1>
+    <p>냉장고 앞에 서서 <b>“오늘 뭐 먹지?”</b>를 고민하는 순간을 위한 무료 Android 레시피 앱 <b>오늘 뭐 먹지 (레시피)</b>입니다. <b>요리명으로 검색</b>하거나 <b>한식·중식·일식·양식·기타</b> 카테고리로 둘러보며, 요리마다 <b>사진과 이름</b>을 보고 고를 수 있습니다. 요리를 열면 <b>필요한 재료와 분량</b>이 <b>체크리스트</b>로 나오고, 장을 보거나 준비하면서 <b>재료를 하나씩 눌러 체크</b>할 수 있습니다. <b>조리법은 번호 순서</b>대로 표시되어 요리하는 동안 순서를 놓치지 않습니다. 화면 <b>오른쪽 위</b>에서 <b>한국어와 English</b>를 오갈 수 있습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.recipe">Google Play에서 열기</a>
+      <a class="btn ghost" href="#steps">5단계 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함 · 한국어 조리법은 식품의약품안전처 공개 자료 기반 · English 조리법은 TheMealDB · 각 요리 화면 아래에 출처 표시</p>
+  </div>
+
+  <h2 id="why">저녁 메뉴 정하기가 가장 어려운 이유</h2>
+  <p>집에서 해 먹을 때 가장 막히는 건 요리 실력이 아니라 <b>메뉴를 정하는 일</b>입니다. 냉장고에 달걀, 김치, 반쪽 양파가 있어도 그것으로 무엇을 만들 수 있는지는 바로 떠오르지 않습니다. 순서는 보통 <b>요리를 먼저 정하고, 없는 재료를 확인</b>하는 쪽이 빠릅니다. 오늘 뭐 먹지는 그 첫 단계를 화면으로 꺼내 놓은 앱입니다. 떠오르는 요리가 있으면 <b>요리명으로 검색</b>하고, 없으면 카테고리를 열어 <b>사진과 이름</b>을 훑다가 고르면 됩니다. 고른 뒤에는 같은 화면이 장보기·준비 목록이 됩니다. <b>재료와 분량</b>을 하나씩 눌러 체크하고, <b>번호가 붙은 조리 순서</b>를 따라가면 됩니다.</p>
+  <p>이 앱에는 두 갈래의 레시피가 나란히 들어 있습니다. <b>한국어 조리법</b>은 <b>식품의약품안전처</b>가 공개한 자료를 바탕으로 하고, <b>English 조리법</b>은 <b>TheMealDB</b> 자료를 사용합니다. 출처는 <b>각 요리 화면 아래</b>에 표시되므로, 지금 보고 있는 요리가 어느 쪽 자료인지 알 수 있습니다.</p>
+  <div class="note"><b>두 가지 언어, 한 번의 전환:</b> 화면 <b>오른쪽 위</b>에서 <b>한국어</b>와 <b>English</b>를 오갈 수 있습니다. 한국어 조리법과 English 조리법은 각각 따로 있는 목록이라, 언어를 바꾸면 볼 수 있는 레시피가 달라집니다.</div>
+
+  <h2 id="steps">5단계: “뭐 먹지?”에서 상까지</h2>
+  <ol>
+    <li><b>요리명으로 검색하거나 카테고리를 엽니다.</b> 당기는 요리가 있으면 검색창에 요리명을 입력합니다. 아무 생각이 없으면 <b>한식 · 중식 · 일식 · 양식 · 기타</b>를 둘러보며 사진과 이름으로 고릅니다.</li>
+    <li><b>조리할 언어를 고릅니다.</b> 화면 <b>오른쪽 위</b>에서 <b>한국어</b>와 <b>English</b>를 전환합니다. 한국어 조리법은 식품의약품안전처 공개 자료 기반, English 조리법은 TheMealDB 자료입니다. 출처는 각 요리 화면 아래에 있습니다.</li>
+    <li><b>재료와 분량을 확인합니다.</b> 요리에 필요한 재료와 분량이 목록으로 나옵니다. 장을 보거나 냉장고에서 꺼내면서 <b>준비된 재료를 하나씩 눌러 체크</b>합니다.</li>
+    <li><b>번호 순서대로 조리합니다.</b> 조리법이 번호 순서로 표시되므로, 썰고 끓이는 중간에 어디까지 했는지 헷갈리지 않게 위에서 아래로 따라가면 됩니다.</li>
+    <li><b>화면 아래 출처를 확인합니다.</b> 이 요리가 식품의약품안전처 자료 기반인지 TheMealDB 자료인지 알 수 있습니다. 알레르기나 대체 재료처럼 중요한 내용은 원 출처나 믿을 수 있는 조리서로 한 번 더 확인하세요.</li>
+  </ol>
+
+  <h2>앱에 들어 있는 것</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>기능</th><th>하는 일</th><th>알아 둘 점</th></tr></thead>
+    <tbody>
+      <tr><td>요리명 검색</td><td>요리 이름으로 찾기</td><td>둘러보는 언어(한국어 또는 English)에 맞춰 입력</td></tr>
+      <tr><td>카테고리 탐색</td><td>한식 · 중식 · 일식 · 양식 · 기타</td><td>요리마다 사진과 이름 표시</td></tr>
+      <tr><td>재료 체크리스트</td><td>재료와 분량 표시, 눌러서 체크</td><td>장보기 목록과 준비 확인에 함께 사용</td></tr>
+      <tr><td>번호 순 조리법</td><td>단계가 번호 순서로 표시</td><td>요리하는 동안 순서를 놓치지 않음</td></tr>
+      <tr><td>언어 전환</td><td>화면 오른쪽 위에서 한국어 ↔ English</td><td>한국어 조리법과 English 조리법은 별도 목록</td></tr>
+      <tr><td>출처 표시</td><td>각 요리 화면 아래</td><td>한국어: 식품의약품안전처 공개 자료 · English: TheMealDB</td></tr>
+      <tr><td>가격</td><td>무료, 광고 포함</td><td>구독 없이 레시피 열람 가능</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>이럴 때 유용한 10가지 상황</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상황</th><th>앱에서 하는 일</th><th>왜 도움이 되나</th></tr></thead>
+    <tbody>
+      <tr><td>저녁 7시, 냉장고 열고 멍때릴 때</td><td>카테고리를 열어 사진과 이름을 훑기</td><td>머리로 고민하는 대신 눈으로 고름</td></tr>
+      <tr><td>먹고 싶은 요리가 정해졌을 때</td><td>요리명으로 검색</td><td>둘러보지 않고 바로 조리법으로 이동</td></tr>
+      <tr><td>장 보러 나가기 전</td><td>재료와 분량 확인</td><td>집에 없는 재료만 사면 됨</td></tr>
+      <tr><td>냉장고 앞에서 준비할 때</td><td>있는 재료를 눌러 체크</td><td>빠진 재료가 한눈에 보임</td></tr>
+      <tr><td>썰고 끓이는 중</td><td>번호 순 조리법을 화면에 두고 보기</td><td>어디까지 했는지 놓치지 않음</td></tr>
+      <tr><td>한국어 요리 용어를 익힐 때</td><td>한국어 ↔ English 전환</td><td>같은 앱에서 재료 이름을 두 언어로 비교</td></tr>
+      <tr><td>외국인 손님이 올 때</td><td>English로 전환해 TheMealDB 레시피 둘러보기</td><td>영어 화면과 영어 레시피</td></tr>
+      <tr><td>평일 간단한 한 끼</td><td>양식·기타 카테고리 둘러보기</td><td>있는 재료에 맞는 요리를 고르기</td></tr>
+      <tr><td>이 요리가 어디서 왔는지 궁금할 때</td><td>화면 아래 출처 줄 읽기</td><td>원 출처로 다시 확인해야 할지 판단</td></tr>
+      <tr><td>장 보기 전 메뉴 정하기</td><td>재료 체크리스트로 목록 만들기</td><td>요리 하나로 장보기와 조리가 이어짐</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>할 수 있는 것과 없는 것</h2>
+  <ul>
+    <li><b>할 수 있음:</b> 요리명 검색, <b>한식 · 중식 · 일식 · 양식 · 기타</b> 탐색, 사진·이름으로 고르기, 재료와 분량을 하나씩 눌러 체크, 번호 순 조리법, <b>화면 오른쪽 위에서 한국어 ↔ English</b> 전환, 각 요리의 출처 확인</li>
+    <li><b>출처:</b> 한국어 조리법은 <b>식품의약품안전처</b> 공개 자료 기반, English 조리법은 <b>TheMealDB</b> 자료, 출처는 각 요리 화면 아래에 표시</li>
+    <li><b>가격:</b> 무료, 광고 포함</li>
+    <li><b>없는 것:</b> 장바구니·배달 주문, 스토어 설명에 없는 영양 계산기나 타이머 기능은 포함되어 있지 않습니다. 레시피 보기 + 재료 체크리스트 + 번호 순 조리법이 핵심입니다</li>
+    <li><b>분량과 조리법은 레시피와 출처 갱신에 따라 다를 수 있습니다.</b> 알레르기나 식이 제한이 있다면 재료 목록을 꼼꼼히 확인하고, 중요한 내용은 원 출처를 확인하세요</li>
+  </ul>
+
+  <h2>더 잘 쓰는 팁</h2>
+  <ul>
+    <li><b>지금 보고 있는 언어로 검색하세요.</b> 한국어 요리명은 한국어 목록에서, English 요리명은 English 목록(TheMealDB)에서 잘 찾아집니다.</li>
+    <li><b>검색보다 둘러보기가 빠를 때도 있습니다.</b> 뭐가 땡기는지 모르겠다면 카테고리의 사진과 이름을 훑어보세요.</li>
+    <li><b>요리를 시작하기 전에 재료를 체크하세요.</b> 누르지 못한 재료가 아직 필요한 것입니다.</li>
+    <li><b>요리하는 동안 화면을 꺼두지 말고 번호 순서대로 따라가세요.</b></li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>오늘 뭐 먹지 (레시피)는 무료인가요?</b><br>네. 무료이고 광고가 포함되어 있습니다</p>
+  <p><b>어떤 언어를 지원하나요?</b><br>한국어와 English를 지원하며, 화면 오른쪽 위에서 전환합니다</p>
+  <p><b>레시피는 어디서 오나요?</b><br>한국어 조리법은 식품의약품안전처 공개 자료 기반, English 조리법은 TheMealDB 자료입니다. 출처는 각 요리 화면 아래에 표시됩니다</p>
+  <p><b>요리명으로 검색할 수 있나요?</b><br>네. 요리명으로 검색하거나 한식·중식·일식·양식·기타 카테고리로 둘러볼 수 있습니다</p>
+  <p><b>재료 체크리스트는 어떻게 쓰나요?</b><br>재료와 분량이 목록으로 나오며, 준비하면서 재료를 하나씩 눌러 체크합니다</p>
+  <p><b>어디서 받나요?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.recipe">오늘 뭐 먹지 (레시피)</a> · 다른 페이지: <a href="whattoeat-en.html">What to eat (English)</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>오늘 뭐 먹지 (레시피)</b>의 이용 안내입니다. 한국어 조리법은 식품의약품안전처 공개 자료 기반, English 조리법은 TheMealDB 자료이며, 출처는 각 요리 화면 아래에 표시됩니다. 재료와 분량·조리 순서는 레시피와 출처에 따라 다르니 알레르기나 식이 제한이 있으면 원 출처를 확인하세요.<br><span class="muted">2026년 12월 27일</span>
+  </div>
+</div>
+</body>
+</html>
