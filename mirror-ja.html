@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>シンプルミラー（심플 거울 / Simple Mirror）：開いた瞬間に鏡 — 3段階リングライト・左右反転・2倍ズーム・画面一時停止（無料Androidアプリ）</title>
+  <meta name="description" content="シンプルミラー（심플 거울, Simple Mirror, io.cho.simplemirror）：開いた瞬間に0秒でフロントカメラが鏡に、3段階エッジリングライト（暖色・やわらか・明るい）、左右反転 ↔ 実際の見え方、ダブルタップで2倍ズーム、画面一時停止、上下スワイプで明るさ調整、全画面広告なし — 無料Androidアプリ">
+  <link rel="canonical" href="https://cho9199.github.io/mirror-ja.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/mirror-ja.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/mirror-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/mirror-en.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="シンプルミラー（심플 거울 / Simple Mirror）：開いた瞬間に鏡 — 3段階リングライト・左右反転・2倍ズーム・画面一時停止">
+  <meta property="og:description" content="開いた瞬間に鏡 · 3段階リングライト · 左右反転 ↔ 実際の見え方 · 2倍ズーム · 画面一時停止 · 全画面広告なし（シンプルミラー、無料Android）">
+  <meta property="og:url" content="https://cho9199.github.io/mirror-ja.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。無料で広告があります。全画面広告はなく、しばらくすると画面下部にバナーが1つ表示されるだけです"}}, {"@type": "Question", "name": "どんな機能がありますか？", "acceptedAnswer": {"@type": "Answer", "text": "開いた瞬間のフロントカメラ鏡、3段階エッジリングライト（暖色・やわらか・明るい）、左右反転 ↔ 実際の見え方、ダブルタップで2倍ズーム、画面一時停止、上下スワイプで明るさ調整"}}, {"@type": "Question", "name": "ログインは必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。アカウントもログインもありません"}}, {"@type": "Question", "name": "カメラ映像はサーバーに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。端末内だけで処理され、サーバーへの送信・保存はありません"}}, {"@type": "Question", "name": "インターネットなしで使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。鏡機能はオフラインでも使えます"}}, {"@type": "Question", "name": "どこで入手できますか？", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: シンプルミラー - すぐ開く鏡アプリ (上のリンク)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← すべてのアプリ</a>
+    <span>조봉기 · Android アプリ</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">無料 · Android · アカウント不要 · 開いた瞬間に鏡 · 3段階エッジリングライト · 全画面広告なし</span>
+    <h1>シンプルミラー（심플 거울 / Simple Mirror）：開いた瞬間に鏡 — 3段階リングライト、左右反転／実際の見え方、2倍ズーム、画面一時停止<span class="sub">ロゴもチュートリアルもログインもなし · アイコンをタップすれば0秒でフロントカメラが鏡に · 画面のふちが光る3段階エッジリングライト（暖色・やわらか・明るい） · 左右反転を解除して実際の見え方 · ダブルタップで2倍ズーム · 一時停止 · 上下スワイプで明るさ調整 · 画面下部に静かなバナー1つ · 戻るボタンですぐ終了（シンプルミラー Simple Mirror、無料Androidアプリ）</span></h1>
+    <p>世の中には鏡アプリがたくさんあります。でも多くは、開いた瞬間に全画面広告、ボタンだらけの画面、ログインを求めます。<b>シンプルミラー</b>はその逆。アプリを開けば<b>0秒で鏡だけ</b>が表示されます。必要なときにさっと出す、本物の手鏡のように。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.simplemirror">Google Playで開く</a>
+      <a class="btn ghost" href="#steps">5ステップを見る</a>
+    </p>
+    <p class="muted">無料 · 広告あり · アカウント・ログインなし · カメラの許可が必要 · 鏡の映像は端末内だけで処理</p>
+  </div>
+
+  <h2 id="why">なぜ「開いた瞬間」が大事なのか</h2>
+  <p>出かける前の30秒、暗い車の中、夜の洗面所、髭剃り後の剃り残しの確認 — 鏡が要る瞬間はいつも短いものです。多くの鏡アプリは、ロゴ画面・チュートリアル・ログイン・全画面広告を先に見せます。<b>シンプルミラー</b>はそれを全部飛ばします。アイコンをタップすれば<b>すぐにフロントカメラが鏡</b>になり、<b>操作アイコンは3秒で消えて</b>画面をふさぎません。暗い場所では画面のふちがやわらかな照明のように光る<b>3段階リングライト</b>を点け、人から見える自分が気になるときは<b>ワンタップで左右反転を解除して実際の見え方</b>に切り替えます。</p>
+  <div class="note"><b>正直に書いておくこと：</b>このページに載せたのは、ストアの説明にある機能だけです。写真の保存・動画撮影・フィルター・タイマーなどはストアの説明にないため、ここでは紹介していません。一部の機能は<b>端末やアプリのバージョン</b>によって異なる場合があり、鏡機能には<b>カメラの許可</b>が必要です。</div>
+
+  <h2 id="steps">5ステップ：開いた瞬間に鏡、暗い場所でも顔が見えるように</h2>
+  <ol>
+    <li><b>アプリを開きます。</b>ロゴもチュートリアルもログインもありません。アイコンをタップすればすぐにフロントカメラが鏡になります。操作アイコンは3秒で自動的に消えます。</li>
+    <li><b>暗ければリングライトを点けます。</b>暗い車の中、夜の洗面所、照明のない部屋では、画面のふちがやわらかな照明のように光る<b>3段階リングライト（暖色・やわらか・明るい）</b>を使います。</li>
+    <li><b>左右反転を解除して見ます。</b>鏡は左右が反転して見えます。本当に人から見える自分を確かめたいとき、ワンタップで<b>反転を解除して実際の見え方</b>に切り替えます。</li>
+    <li><b>ダブルタップで2倍ズーム、一時停止で横顔チェック。</b>画面をダブルタップすると<b>2倍ズーム</b>。リップや目元、剃り残しの確認に便利です。<b>一時停止ボタン</b>で画面を止めれば、横顔や後ろ姿も確認できます。</li>
+    <li><b>上下スワイプで明るさ調整、戻るで終了。</b>画面を上下にスワイプすると明るさがすぐ変わります。戻るボタンを押せば広告も片付けてすぐ終了します。</li>
+  </ol>
+
+  <h2>シンプルミラーの機能ひとめぐり</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>機能</th><th>できること</th><th>知っておくこと</th></tr></thead>
+    <tbody>
+      <tr><td>開いた瞬間に鏡</td><td>開くと0秒でフロントカメラが鏡に</td><td>ロゴ・チュートリアル・ログインなし、操作アイコンは3秒で消える</td></tr>
+      <tr><td>3段階エッジリングライト</td><td>画面のふちがやわらかな照明のように光る：暖色・やわらか・明るい</td><td>暗い車の中、夜の洗面所、照明のない部屋で</td></tr>
+      <tr><td>左右反転 ↔ 実際の見え方</td><td>ワンタップで反転を解除して実際の見え方を確認</td><td>鏡は左右が反転して見える</td></tr>
+      <tr><td>2倍ズーム</td><td>画面をダブルタップ</td><td>リップ・目元・剃り残しの確認など</td></tr>
+      <tr><td>画面一時停止</td><td>一時停止ボタンで画面を止める</td><td>横顔・後ろ姿の確認</td></tr>
+      <tr><td>明るさ調整</td><td>画面を上下にスワイプ</td><td>暗い場所では明るく、まぶしいときはやわらかく</td></tr>
+      <tr><td>広告</td><td>全画面広告なし。しばらくすると画面下部に静かなバナーが1つ</td><td>鏡を見ている最中に全画面広告は出ない</td></tr>
+      <tr><td>終了</td><td>戻るボタン → 広告も片付けてすぐ終了</td><td>メニューを探し回る必要はない</td></tr>
+      <tr><td>カメラ映像</td><td>端末内だけで処理、サーバーへの送信・保存なし</td><td>インターネットがなくても鏡として使える</td></tr>
+      <tr><td>価格</td><td>無料、広告あり</td><td>アカウント・ログインなし</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>こんなときちょうどいい</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>場面</th><th>シンプルミラーですること</th><th>うれしい点</th></tr></thead>
+    <tbody>
+      <tr><td>出かける前の髪・メイクの最後の確認</td><td>開けばすぐ鏡</td><td>0秒、タップ1回で終わり</td></tr>
+      <tr><td>暗い車の中で顔を確認</td><td>3段階リングライト</td><td>暖色・やわらか・明るいの光で顔が見える</td></tr>
+      <tr><td>コンタクト・リップの状態チェック</td><td>ダブルタップで2倍ズーム</td><td>目元・口元を細かく</td></tr>
+      <tr><td>髭剃り後の剃り残し確認</td><td>2倍ズーム</td><td>小さな剃り残しまで確認</td></tr>
+      <tr><td>ネクタイ・襟元などの身だしなみ</td><td>画面一時停止</td><td>顔を横に向けた状態を止めて確認</td></tr>
+      <tr><td>人から見える自分が気になるとき</td><td>左右反転を解除</td><td>実際の見え方をワンタップで</td></tr>
+      <tr><td>夜の洗面所、照明のない部屋</td><td>3段階リングライト</td><td>画面のふちを照明代わりに</td></tr>
+      <tr><td>雨の日の前髪・髪型チェック</td><td>画面一時停止</td><td>横顔・後ろ姿まで止めて確認</td></tr>
+      <tr><td>画面がまぶしいとき</td><td>上下スワイプ</td><td>明るさをすぐ下げる</td></tr>
+      <tr><td>急いで終わりたいとき</td><td>戻るボタン</td><td>広告も片付けて即終了</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>できること・できないこと</h2>
+  <ul>
+    <li><b>無料・広告あり：</b>全画面広告はなく、しばらくすると<b>画面下部に静かなバナーが1つ</b>表示されるだけです</li>
+    <li><b>アカウント・ログインなし</b> — アイコンをタップすればすぐ鏡</li>
+    <li><b>カメラの許可</b>が必要です（鏡機能を使うには許可してください）</li>
+    <li><b>カメラ映像</b>は端末内だけで処理され、サーバーへの送信や保存はありません。<b>インターネットがなくても</b>鏡として使えます</li>
+    <li><b>ストアの説明にない機能</b>（写真の撮影・保存、動画撮影、フィルター、タイマーなど）はこのページでは紹介していません</li>
+    <li>一部の機能は<b>端末やアプリのバージョン</b>によって異なる場合があります</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <p><b>無料ですか？</b><br>はい。無料で広告があります。全画面広告はなく、しばらくすると画面下部にバナーが1つ表示されるだけです</p>
+  <p><b>どんな機能がありますか？</b><br>開いた瞬間のフロントカメラ鏡、3段階エッジリングライト（暖色・やわらか・明るい）、左右反転 ↔ 実際の見え方、ダブルタップで2倍ズーム、画面一時停止、上下スワイプで明るさ調整</p>
+  <p><b>ログインは必要ですか？</b><br>いいえ。アカウントもログインもありません</p>
+  <p><b>カメラ映像はサーバーに送られますか？</b><br>いいえ。端末内だけで処理され、サーバーへの送信・保存はありません</p>
+  <p><b>インターネットなしで使えますか？</b><br>はい。鏡機能はオフラインでも使えます</p>
+  <p><b>どこで入手できますか？</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.simplemirror">シンプルミラー - すぐ開く鏡アプリ</a> · 他のページ: <a href="mirror-ko.html">심플 거울 (한국어)</a> · <a href="mirror-en.html">Simple Mirror (English)</a></p>
+
+  <div class="note">
+    このページは無料Androidアプリ <b>シンプルミラー（Simple Mirror）</b>の使い方ガイドです。機能と画面はストアの説明とアプリのバージョンに基づいており、一部の機能は端末やアプリのバージョンによって異なる場合があります。鏡機能にはカメラの許可が必要です。<br><span class="muted">2026年12月28日</span>
+  </div>
+</div>
+</body>
+</html>
