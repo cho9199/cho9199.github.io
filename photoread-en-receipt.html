@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading a Korean receipt from a photo: total, VAT, approval number and the small print — Photo Read (free Android)</title>
+  <meta name="description" content="Korean receipt words: 영수증 · 합계 · 결제 금액 · 부가세 · 과세/면세 · 단가/수량 · 품명 · 할인 · 쿠폰 · 포인트 적립 · 결제수단 · 승인번호 · 일시불/할부 · 현금영수증 · 주문번호 · 교환/환불 · 반품 · 유효기간 — a 20-word table, 10 situations and 4 steps with Photo Read (free Android, processed on device)">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-en-receipt.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photoread-en-receipt.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Reading a Korean receipt from a photo: total, VAT, approval number and the small print">
+  <meta property="og:description" content="영수증 · 합계 · 부가세 · 승인번호 · 할인 · 쿠폰 · 교환/환불 · 반품 — word table and 4 steps (Photo Read, free Android)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-en-receipt.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Photo Read support Korean receipts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — 4 languages: Korean, English, Chinese and Japanese. Choose English as the reading language if you want an English translation"}}, {"@type": "Question", "name": "Why does the receipt come out blurry or faded?", "acceptedAnswer": {"@type": "Answer", "text": "Thermal paper curls, reflects light and fades. Flatten it, shoot one line up close and tilt away from the lamp"}}, {"@type": "Question", "name": "Do I need internet?", "acceptedAnswer": {"@type": "Answer", "text": "The language pack is downloaded once on first use; after that it is processed on the device"}}, {"@type": "Question", "name": "Are photos sent to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No — processed on the device. Google Play „Data safety“: no data collected or shared"}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Free, with ads (a short ad before read-aloud)"}}, {"@type": "Question", "name": "Where to download?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Photo Read · TinyLaunch: tinylaunch.com/launch/33726-photo-read (links above)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← All apps</a>
+    <span>Bonggi Cho · Android apps</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Free · Android · 4 languages · processed on device · read aloud · no account</span>
+    <h1>Reading a Korean receipt from a photo: total, VAT, approval number and the small print<span class="sub">영수증 · 합계 · 결제 금액 · 부가세 · 과세/면세 · 단가/수량 · 품명 · 할인 · 쿠폰 · 포인트 적립 · 결제수단 · 승인번호 · 일시불/할부 · 현금영수증 · 주문번호 · 교환/환불 · 반품 · 유효기간 — a 20-word table, 10 situations and 4 steps (Photo Read, free Android)</span></h1>
+    <p>Every purchase in Korea ends with the same small piece of paper: a <b>영수증</b> (receipt) from a convenience store, a café, a restaurant, a taxi or a mart. The numbers are big; the part that decides a refund, a tax claim or a points correction is in small type: <b>부가세</b> (VAT), <b>승인번호</b> (approval number), <b>교환 불가</b> (no exchange), <b>유효기간</b> (valid until). <b>Photo Read (포토리드)</b> is a free Android app that reads the text in a photo, translates it and reads it aloud — <b>processed on the device</b>. This page has a 20-word table, 10 common situations and 4 steps.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Open on Google Play</a>
+      <a class="btn ghost" href="#steps">See the 4 steps</a>
+      <a class="btn ghost" href="https://www.tinylaunch.com/launch/33726-photo-read" target="_blank" rel="noopener">Photo Read — TinyLaunch</a>
+    </p>
+    <p class="muted">Free · with ads (a short ad before read-aloud) · no account · 4 languages (Korean, English, Chinese, Japanese) · processed on device · first use downloads a language pack once</p>
+  </div>
+
+  <h2 id="why">Why a Korean receipt is hard to read in the dark or in a hurry</h2>
+  <p>Thermal receipt paper is <b>curled, glossy and fades</b> — it curls back the moment it leaves the printer, reflects the ceiling lights, and the faint print loses contrast within months. The receipt is also dense: one line for the item, one for a <b>할인</b> (discount), one for <b>포인트 적립</b> (points), then <b>합계</b> and <b>결제 금액</b> (the amount actually charged), then <b>부가세</b> (VAT), then a row of numbers nobody reads: the <b>승인번호</b> (approval number) and the <b>사업자등록번호</b> (business registration number). When you need the approval number for a refund, or the purchase date to check <b>유효기간</b> (valid until), that is exactly the line the eye skips.</p>
+  <div class="warn"><b>Note:</b> The words and examples on this page are <b>general examples</b> — every store and every POS system prints receipts differently. <b>The receipt itself, the store’s policy and the staff’s explanation on site are the final reference.</b> This page is not an official guide of any store and is not tax or legal advice. Keep receipts for tax deductions or refunds in their original form.</div>
+
+  <h2 id="steps">4 steps with Photo Read</h2>
+  <ol>
+    <li><b>Pick the reading language.</b> In Photo Read choose <b>English</b> (the 4 supported languages are Korean, English, Chinese and Japanese). On first use the app <b>downloads a language pack</b> (one-time internet); after that it works on the device.</li>
+    <li><b>Flatten the receipt and photograph the line you need, up close.</b> The paper is heat-sensitive — do not press hard with wet fingers. Hold the camera almost parallel to the paper, tilt slightly away from the light to avoid glare, and put only the interesting lines in the frame (the total line, the date line).</li>
+    <li><b>Check the translation, then tap [OK].</b> Re-read the <b>numbers</b>: <b>합계</b>, <b>결제 금액</b>, <b>부가세</b>, <b>승인번호</b> and the date. Numbers are what OCR misreads most often — compare them with the original print.</li>
+    <li><b>Listen to the read-aloud (after a short ad).</b> Useful while your hands are holding a bag or a wallet — but <b>confirm amounts and conditions on the original receipt</b> before you act on them.</li>
+  </ol>
+
+  <h2>Korean receipt words (examples)</h2>
+  <p>The words below are <b>general examples</b>; each store may print differently. <b>The receipt on site is the final reference.</b></p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Korean (example)</th><th>English</th><th>What to check</th></tr></thead>
+    <tbody>
+      <tr><td>영수증</td><td>Receipt</td><td>paper or app receipt; keep it for returns</td></tr>
+      <tr><td>합계 / 총액</td><td>Total</td><td>sum before or after discount — read it together with the discount line</td></tr>
+      <tr><td>결제 금액</td><td>Amount charged</td><td>the number actually paid</td></tr>
+      <tr><td>부가세</td><td>VAT (value-added tax)</td><td>the standard rate in Korea is 10%; check whether it is included or shown separately</td></tr>
+      <tr><td>과세 / 면세</td><td>Taxable / tax-exempt</td><td>which items carry VAT</td></tr>
+      <tr><td>단가 / 수량</td><td>Unit price / quantity</td><td>check 2-for-1 or discount lines</td></tr>
+      <tr><td>품명</td><td>Item name</td><td>what exactly you bought</td></tr>
+      <tr><td>할인</td><td>Discount</td><td>immediate discount or coupon discount</td></tr>
+      <tr><td>쿠폰</td><td>Coupon</td><td>conditions and whether it can be combined</td></tr>
+      <tr><td>포인트 적립</td><td>Points earned</td><td>how many points were added, and under which number</td></tr>
+      <tr><td>결제수단</td><td>Payment method</td><td>card, cash, mobile pay, gift card</td></tr>
+      <tr><td>카드 매출전표</td><td>Card sales slip</td><td>the card slip part — keep it for refunds</td></tr>
+      <tr><td>승인번호</td><td>Approval (authorization) number</td><td>needed for a card refund or a double-charge claim</td></tr>
+      <tr><td>일시불 / 할부</td><td>Lump sum / instalments</td><td>whether the payment was split into monthly instalments</td></tr>
+      <tr><td>현금영수증</td><td>Cash receipt (for tax)</td><td>phone number or cash-receipt number used for the tax record</td></tr>
+      <tr><td>주문번호</td><td>Order number</td><td>for pickup orders — the number called at the counter</td></tr>
+      <tr><td>교환 / 환불</td><td>Exchange / refund</td><td>condition: unopened, receipt, payment method</td></tr>
+      <tr><td>반품</td><td>Return</td><td>deadline and reason allowed</td></tr>
+      <tr><td>유효기간</td><td>Validity / expiry</td><td>last date for exchange, refund or coupon use</td></tr>
+      <tr><td>교환 불가 / 환불 불가</td><td>No exchange / no refund</td><td>small print that limits the above</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>10 common situations</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Situation</th><th>Text you read</th><th>What to check</th></tr></thead>
+    <tbody>
+      <tr><td>Convenience store — kimbap and water</td><td>결제 금액, 부가세, 봉투</td><td>whether the bag was added and paid</td></tr>
+      <tr><td>Café — takeaway order</td><td>주문번호, 포장, 옵션</td><td>order number and options (size, ice, shot)</td></tr>
+      <tr><td>Restaurant — table order</td><td>테이블, 주문번호, 합계</td><td>all ordered items are on the bill</td></tr>
+      <tr><td>Taxi receipt</td><td>기본요금, 운임, 통행료, 카드 승인번호</td><td>fare, tolls and the approval number for an expense claim</td></tr>
+      <tr><td>Mart — 1+1 and points</td><td>할인, 쿠폰, 포인트 적립</td><td>discount applied and points earned</td></tr>
+      <tr><td>Duty-free / tax refund</td><td>부가세 환급, 반출 확인</td><td>refund amount and what the kiosk still needs</td></tr>
+      <tr><td>Card approval message on the phone</td><td>승인, 일시불, 할부개월</td><td>amount, merchant name and lump sum or instalments</td></tr>
+      <tr><td>Refund or exchange at the counter</td><td>교환·환불, 구매일, 유효기간</td><td>deadline and whether the purchase date is inside it</td></tr>
+      <tr><td>Cash receipt for tax</td><td>현금영수증, 승인번호</td><td>whether the phone number was entered correctly</td></tr>
+      <tr><td>Expense claim after a trip</td><td>사업자등록번호, 대표자, 매장명</td><td>business number and store name for the claim form</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Tips for taking a better receipt photo</h2>
+  <ul>
+    <li><b>Flatten the paper first.</b> A curled receipt bends the line of text; smooth it on the table without rubbing the print.</li>
+    <li><b>One or two lines, not the whole paper.</b> Move the camera close to the total line or the date line; a single line is read better than a full sheet.</li>
+    <li><b>Tilt away from the light.</b> Glossy thermal paper mirrors ceiling lamps — a small angle removes the glare band.</li>
+    <li><b>Look at the numbers yourself.</b> Amounts, dates and approval numbers are the lines OCR gets wrong most often; compare them with the original print.</li>
+    <li><b>Shoot front and back of a coupon separately</b> so the conditions are not cut off.</li>
+  </ul>
+
+  <h2>What Photo Read can and cannot do</h2>
+  <ul>
+    <li><b>Reads text on a photo</b> and translates it — choose English (4 languages: Korean, English, Chinese, Japanese)</li>
+    <li><b>Reads aloud</b> — preceded by a short ad</li>
+    <li><b>Processed on the device</b>: photos are not sent to a server; the language pack is downloaded once on first use</li>
+    <li><b>Blurry photos, glossy paper or handwriting</b> can be misread — especially numbers and dates — check again</li>
+    <li><b>No account, no data collection</b> — the „Data safety“ section on Google Play states the app does not collect or share data</li>
+  </ul>
+
+  <h2>Price, ads and privacy</h2>
+  <p>Photo Read is <b>free</b> and <b>supported by ads</b> (a short ad before read-aloud). No account or sign-in. According to Google Play „Data safety“, the app does not collect or share data. Terms can change by version — check the Play page before installing.</p>
+  <p><b>TinyLaunch:</b> Photo Read is listed on <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> (opened 21 December 2026, 17:00 KST).</p>
+
+  <h2>Frequently asked questions</h2>
+  <p><b>Does Photo Read support Korean receipts?</b><br>Yes — 4 languages: Korean, English, Chinese and Japanese. Choose English as the reading language if you want an English translation</p>
+  <p><b>Why does the receipt come out blurry or faded?</b><br>Thermal paper curls, reflects light and fades. Flatten it, shoot one line up close and tilt away from the lamp</p>
+  <p><b>Do I need internet?</b><br>The language pack is downloaded once on first use; after that it is processed on the device</p>
+  <p><b>Are photos sent to a server?</b><br>No — processed on the device. Google Play „Data safety“: no data collected or shared</p>
+  <p><b>Is it free?</b><br>Free, with ads (a short ad before read-aloud)</p>
+  <p><b>Where to download?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Photo Read</a> · TinyLaunch: <a href="https://www.tinylaunch.com/launch/33726-photo-read">tinylaunch.com/launch/33726-photo-read</a> Other pages: <a href="photo-read.html">Photo Read</a> · <a href="photoread-ko-receipt.html">Receipts (KO)</a> · <a href="photoread-en-bank.html">Banking (EN)</a> · <a href="photoread-th-parcel.html">Parcels (TH)</a> · <a href="photoread-id-parcel.html">Parcels (ID)</a></p>
+
+  <div class="note">
+    This page is a guide for the free Android app <b>Photo Read</b>. The words and examples here are general examples; the receipt itself, the store’s policy and the staff’s explanation on site are the final reference. This page is not an official guide of any store and is not tax or legal advice.<br><span class="muted">27 December 2026</span>
+  </div>
+</div>
+</body>
+</html>
