@@ -1,4 +1,4 @@
-# A café candle 30 cm away puts about 3 lux on the face — at 1900 K, even a 2850 K white balance leaves skin at ΔE 60 (modelled)
+# A cafe candle 30 cm away gives about 3 lux at 1900 K: even a tungsten white balance leaves skin at delta E 60 (modelled)
 
 A tea-light on a café table is the classic "warm" selfie light: it is orange, it is close, and it is dim. Two questions decide what the phone writes: how much light actually lands on the cheeks, and what colour it is after the camera's white balance. I modelled the candle as a 1 cd point source (the order of a tea-light), its flame 5 cm above the table, the face centre 40 cm above the table, and measured illuminance with the inverse-square and cosine falloff; then I ran the 1900 K blackbody through six skin albedos at five white-balance temperatures. It is a model (Planck blackbody illuminants, Wyman et al. 2013 analytic CIE 1931 colour matching functions, sRGB primaries), not a photograph and not the app's internal pipeline.
 
