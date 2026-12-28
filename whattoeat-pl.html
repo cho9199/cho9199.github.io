@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Co zjeść dzisiaj? (오늘 뭐 먹지): znajdź danie po nazwie, odhacz składniki i idź krok po kroku — What to eat (recipe), darmowy Android</title>
+  <meta name="description" content="What to eat (recipe) 오늘 뭐 먹지: wyszukiwanie po nazwie dania, kategorie 한식 · 중식 · 일식 · 양식 · 기타 ze zdjęciami, lista składników z ilościami, numerowane kroki i przełącznik 한국어 ↔ English w prawym górnym rogu — darmowy Android; przepisy po koreańsku z 식품의약품안전처, pozostałe z TheMealDB i UniTools (theunitools.com, CC BY-SA 4.0); źródło pod każdym przepisem">
+  <link rel="canonical" href="https://cho9199.github.io/whattoeat-pl.html">
+  <link rel="alternate" hreflang="pl" href="https://cho9199.github.io/whattoeat-pl.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/whattoeat-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/whattoeat-en.html">
+  <link rel="alternate" hreflang="de" href="https://cho9199.github.io/whattoeat-de.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Co zjeść dzisiaj? (오늘 뭐 먹지): znajdź danie po nazwie, odhacz składniki i idź krok po kroku">
+  <meta property="og:description" content="한식 · 중식 · 일식 · 양식 · 기타 · lista składników · 한국어 ↔ English · źródło: 식품의약품안전처 / TheMealDB / UniTools (What to eat (recipe), darmowy Android)">
+  <meta property="og:url" content="https://cho9199.github.io/whattoeat-pl.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jest darmowa?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Jest darmowa i zawiera reklamy"}}, {"@type": "Question", "name": "Jakie ma języki?", "acceptedAnswer": {"@type": "Answer", "text": "Tylko dwa: koreański (한국어) i English. Przełącznik jest w prawym górnym rogu (nie ma interfejsu po polsku)"}}, {"@type": "Question", "name": "Skąd pochodzą przepisy?", "acceptedAnswer": {"@type": "Answer", "text": "Przepisy po koreańsku opierają się na informacjach publikowanych przez koreańskie Ministerstwo Bezpieczeństwa Żywności i Leków; pozostałe korzystają z TheMealDB i UniTools (theunitools.com, CC BY-SA 4.0). Źródło jest pod każdym przepisem"}}, {"@type": "Question", "name": "Czy można szukać po nazwie dania?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Wpisz nazwę dania albo wybierz z 한식 · 중식 · 일식 · 양식 · 기타"}}, {"@type": "Question", "name": "Do czego służy lista składników?", "acceptedAnswer": {"@type": "Answer", "text": "Pokazuje składniki z ilościami; dotykasz każdego w miarę przygotowywania"}}, {"@type": "Question", "name": "Skąd pobrać?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: What to eat (recipe) (link powyżej)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Wszystkie aplikacje</a>
+    <span>조봉기 · Aplikacje Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Za darmo · Android · 5 kategorii kuchni · lista składników · 한국어 ↔ English · źródło pod każdym przepisem</span>
+    <h1>Co zjeść dzisiaj? (오늘 뭐 먹지): znajdź danie po nazwie, odhacz składniki i idź krok po kroku<span class="sub">한식 · 중식 · 일식 · 양식 · 기타 — wyszukiwanie po nazwie dania, zdjęcie i nazwa każdego przepisu, lista składników z ilościami, numerowane kroki, przełącznik 한국어 ↔ English w prawym górnym rogu, źródło pod każdym przepisem (What to eat (recipe) 오늘 뭐 먹지, darmowy Android)</span></h1>
+    <p>Otwierasz wieczorem lodówkę i patrzysz. Trudne nie jest gotowanie, tylko <b>decyzja, co zjeść dzisiaj</b>. Po koreańsku «<b>오늘 뭐 먹지</b>» znaczy dokładnie to: «co jemy dzisiaj?». <b>What to eat (recipe)</b> to darmowa aplikacja z przepisami na Androida zrobiona na tę chwilę: można <b>szukać po nazwie dania</b> albo <b>przeglądać kategorie</b> (<b>한식</b> kuchnia koreańska, <b>중식</b> chińska, <b>일식</b> japońska, <b>양식</b> zachodnia i <b>기타</b> pozostałe), a każde danie ma <b>zdjęcie i nazwę</b>. Po otwarciu przepisu <b>składniki z ilościami</b> zamieniają się w <b>listę</b>, którą odhacza się po kolei, a pod nią są <b>numerowane kroki</b>, żeby nie zgubić się przy garnku. <b>Prawy górny róg</b> przełącza między <b>koreańskim a English</b>.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.recipe">Otwórz w Google Play</a>
+      <a class="btn ghost" href="#steps">Zobacz 5 kroków</a>
+    </p>
+    <p class="muted">Za darmo · zawiera reklamy · przepisy po koreańsku oparte na danych koreańskiego Ministerstwa Bezpieczeństwa Żywności i Leków (식품의약품안전처) · przepisy po angielsku z TheMealDB · dane UniTools (theunitools.com, CC BY-SA 4.0) · źródło pod każdym przepisem</p>
+  </div>
+
+  <h2 id="why">Wybór obiadu to najtrudniejsza część</h2>
+  <p>Gotowanie w domu zaczyna się od pytania jak w restauracji bez menu: «<b>오늘 뭐 먹지?</b>» (co jemy dzisiaj?). Lodówka z jajkami, kimchi i połową cebuli nie powie, co z nich wyjdzie. Zwykle <b>najpierw wybieramy danie, a potem sprawdzamy, czego brakuje</b>. What to eat stawia przed Tobą listę dań: jeśli już wiesz, czego chcesz, wpisz nazwę; jeśli nie masz pomysłu, otwórz kategorię i patrz na zdjęcia, aż jedno przekona. Potem ten sam ekran staje się listą zakupów i kontrolą przygotowania: <b>składniki z ilościami</b> (dotknij każdego) i pod nimi <b>numerowane kroki</b>.</p>
+  <p>Przepisy w aplikacji pochodzą z trzech źródeł i <b>linijka źródła pod każdym przepisem</b> mówi, z którego: przepisy po koreańsku oparte na informacjach kulinarnych publikowanych przez <b>koreańskie Ministerstwo Bezpieczeństwa Żywności i Leków (식품의약품안전처)</b>, przepisy korzystające z danych <b>TheMealDB</b> oraz przepisy z danych <b>UniTools (theunitools.com, CC BY-SA 4.0)</b>.</p>
+  <div class="note"><b>Dwa języki, jeden przycisk:</b> interfejs i przepisy przełączają się między <b>한국어</b> a <b>English</b> w <b>prawym górnym rogu</b>. <b>Nie ma interfejsu po polsku.</b> Gdy ekran jest po koreańsku, nazwę dania łatwiej znaleźć po koreańsku; gdy po angielsku — po angielsku.</div>
+
+  <h2 id="steps">5 kroków: od «co zjeść?» do stołu</h2>
+  <ol>
+    <li><b>Wyszukaj danie po nazwie albo otwórz kategorię.</b> Jeśli masz na coś ochotę, wpisz nazwę dania. Jeśli nic nie przychodzi do głowy, przejrzyj <b>한식 · 중식 · 일식 · 양식 · 기타</b> i wybierz po zdjęciu i nazwie.</li>
+    <li><b>Wybierz język, w którym będziesz gotować.</b> Dotknij <b>prawego górnego rogu</b>, żeby przełączyć <b>한국어</b> ↔ <b>English</b>. Przepisy po koreańsku opierają się na danych 식품의약품안전처, pozostałe na TheMealDB i UniTools.</li>
+    <li><b>Sprawdź składniki i ilości.</b> Robiąc zakupy lub wyjmując coś z lodówki, <b>dotykaj każdego składnika</b>, żeby go odhaczyć: to, co zostaje nieodhaczone, to brakujące rzeczy.</li>
+    <li><b>Gotuj według numerowanych kroków.</b> Kroki są w kolejności liczbowej, więc idziesz z góry na dół bez zastanawiania się, gdzie skończyłeś.</li>
+    <li><b>Przeczytaj źródło pod przepisem.</b> Przy alergiach, zamianach składników albo dokładniejszej metodzie zajrzyj do oryginalnego źródła lub dobrej książki kucharskiej.</li>
+  </ol>
+
+  <h2>Co jest w środku aplikacji</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Funkcja</th><th>Co robi</th><th>Warto wiedzieć</th></tr></thead>
+    <tbody>
+      <tr><td>Wyszukiwanie po daniu</td><td>Wpisz nazwę dania, żeby je znaleźć</td><td>Użyj pisowni języka na ekranie (한국어 lub English)</td></tr>
+      <tr><td>Kategorie</td><td>한식 · 중식 · 일식 · 양식 · 기타</td><td>Każde danie ze zdjęciem i nazwą</td></tr>
+      <tr><td>Lista składników</td><td>Składniki z ilościami; dotknij każdego, żeby odhaczyć</td><td>Służy jako lista zakupów i kontrola przygotowania</td></tr>
+      <tr><td>Numerowane kroki</td><td>Kroki w kolejności liczbowej</td><td>Nie tracisz wątku przepisu przy gotowaniu</td></tr>
+      <tr><td>Przełącznik języka</td><td>한국어 ↔ English w prawym górnym rogu</td><td>Interfejs i tekst przepisu zmieniają język na wybrany</td></tr>
+      <tr><td>Linijka źródła</td><td>Pod każdym przepisem</td><td>식품의약품안전처 · TheMealDB · UniTools (theunitools.com, CC BY-SA 4.0)</td></tr>
+      <tr><td>Cena</td><td>Za darmo, zawiera reklamy</td><td>Do przeglądania przepisów nie potrzebujesz subskrypcji</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>10 sytuacji, w których aplikacja pomaga</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Sytuacja</th><th>Co robisz w aplikacji</th><th>Dlaczego to pomaga</th></tr></thead>
+    <tbody>
+      <tr><td>19:00, otwarta lodówka i brak pomysłu</td><td>Otwórz kategorię i obejrzyj zdjęcia z nazwami</td><td>Decydujesz oczami zamiast myśleć</td></tr>
+      <tr><td>Wiesz już, na co masz ochotę</td><td>Wyszukaj danie po nazwie</td><td>Pomijasz przeglądanie i idziesz wprost do przepisu</td></tr>
+      <tr><td>Przed wyjściem do sklepu</td><td>Otwórz przepis i przeczytaj składniki z ilościami</td><td>Wychodzisz z domu, wiedząc dokładnie, czego brakuje</td></tr>
+      <tr><td>Stoisz przed lodówką</td><td>Odhacz składniki, które już masz</td><td>Widzisz, co jeszcze trzeba kupić lub pożyczyć</td></tr>
+      <tr><td>Kroisz i smażysz</td><td>Zostaw numerowane kroki na ekranie</td><td>Nie gubisz miejsca w środku przepisu</td></tr>
+      <tr><td>Chcesz poznać koreańskie słownictwo kulinarne</td><td>Przełączaj 한국어 ↔ English w tej samej aplikacji</td><td>Porównujesz nazwy składników w dwóch językach</td></tr>
+      <tr><td>Spodziewasz się gości z Korei</td><td>Korzystaj z ekranu 한국어</td><td>Dania są pokazane z koreańskimi nazwami</td></tr>
+      <tr><td>Gotujesz z zagranicznym znajomym</td><td>Przełącz na English</td><td>Interfejs i treść przepisu są po angielsku</td></tr>
+      <tr><td>«Coś prostego» w środku tygodnia</td><td>Zajrzyj do kategorii 양식 albo 기타</td><td>Wybierasz to, co pasuje do tego, co masz</td></tr>
+      <tr><td>Chcesz wiedzieć, skąd jest przepis</td><td>Przeczytaj linijkę źródła pod przepisem</td><td>Wiesz, czy warto zajrzeć do oryginalnego źródła</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Co robi, a czego nie robi</h2>
+  <ul>
+    <li><b>Robi:</b> wyszukiwanie po nazwie dania; przeglądanie kategorii <b>한식 · 중식 · 일식 · 양식 · 기타</b>; zdjęcia i nazwy; liste składników z ilościami odhaczaną po kolei; numerowane kroki; przełącznik <b>한국어 ↔ English</b> w prawym górnym rogu; źródło każdego przepisu</li>
+    <li><b>Źródła:</b> przepisy po koreańsku opierają się na informacjach publikowanych przez <b>koreańskie Ministerstwo Bezpieczeństwa Żywności i Leków</b>; pozostałe korzystają z <b>TheMealDB</b> i <b>UniTools (theunitools.com, CC BY-SA 4.0)</b>; źródło jest pod każdym przepisem</li>
+    <li><b>Cena:</b> za darmo, zawiera reklamy</li>
+    <li><b>Nie zawiera:</b> koszyka zakupów ani zamówień z dostawą, minutnika kroków, kalkulatora wartości odżywczych czy kalorii — aplikacja służy do przeglądania przepisów, odhaczania składników i numerowanych kroków</li>
+    <li><b>Ilości i kroki</b> mogą się różnić w zależności od przepisu i aktualizacji źródła. Przy alergiach lub ograniczeniach dietetycznych dokładnie sprawdź składniki i zajrzyj do oryginalnego źródła</li>
+  </ul>
+
+  <h2>Wskazówki, żeby korzystać lepiej</h2>
+  <ul>
+    <li><b>Szukaj w języku ekranu.</b> Koreańska nazwa dania lepiej znajduje się na ekranie 한국어, angielska — na English.</li>
+    <li><b>Gdy brak pomysłu, przeglądanie jest szybsze niż szukanie.</b> Kiedy nie umiesz nazwać dania, zdjęcia i nazwy kategorii pomagają bardziej.</li>
+    <li><b>Odhacz składniki przed startem.</b> To, co zostaje nieodhaczone, to brakujące rzeczy.</li>
+    <li><b>Trzymaj przepis otwarty podczas gotowania.</b> Kroki są numerowane i idą z góry na dół.</li>
+  </ul>
+
+  <h2>Najczęstsze pytania</h2>
+  <p><b>Jest darmowa?</b><br>Tak. Jest darmowa i zawiera reklamy</p>
+  <p><b>Jakie ma języki?</b><br>Tylko dwa: koreański (한국어) i English. Przełącznik jest w prawym górnym rogu (nie ma interfejsu po polsku)</p>
+  <p><b>Skąd pochodzą przepisy?</b><br>Przepisy po koreańsku opierają się na informacjach publikowanych przez koreańskie Ministerstwo Bezpieczeństwa Żywności i Leków; pozostałe korzystają z TheMealDB i UniTools (theunitools.com, CC BY-SA 4.0). Źródło jest pod każdym przepisem</p>
+  <p><b>Czy można szukać po nazwie dania?</b><br>Tak. Wpisz nazwę dania albo wybierz z 한식 · 중식 · 일식 · 양식 · 기타</p>
+  <p><b>Do czego służy lista składników?</b><br>Pokazuje składniki z ilościami; dotykasz każdego w miarę przygotowywania</p>
+  <p><b>Skąd pobrać?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.recipe">What to eat (recipe)</a> · Inne strony: <a href="whattoeat-ko.html">오늘 뭐 먹지 (한국어)</a> · <a href="whattoeat-en.html">What to eat (English)</a> · <a href="whattoeat-de.html">Deutsch</a></p>
+
+  <div class="note">
+    Ta strona to przewodnik po darmowej aplikacji Android <b>What to eat (recipe)</b> (오늘 뭐 먹지). Przepisy po koreańsku opierają się na informacjach kulinarnych publikowanych przez koreańskie Ministerstwo Bezpieczeństwa Żywności i Leków (식품의약품안전처); pozostałe korzystają z TheMealDB i UniTools (theunitools.com, CC BY-SA 4.0); źródło jest pod każdym przepisem. Ilości i kroki zależą od przepisu i jego źródła: przy alergiach lub ograniczeniach dietetycznych sprawdź też oryginalne źródło.<br><span class="muted">28 grudnia 2026</span>
+  </div>
+</div>
+</body>
+</html>

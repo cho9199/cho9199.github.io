@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>写真が「サイズが大きすぎます」で送れない — メール添付を 500KB・1MB・2MB に収める（写真容量縮小、無料 Android）</title>
+  <meta name="description" content="メールに写真を添付して「ファイルサイズが大きすぎます」と止まったとき：1通の上限と送り先の指定（500KB・1MB・2MB）を確認し、ピクセル先・KB後の順で縮小。PNGスクリーンショットはJPGに。無料Androidアプリ 写真容量縮小（画像のみ、PDF非対応）">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-ja-email.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/uploadready-ja-email.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="写真が「サイズが大きすぎます」で送れない — メール添付を 500KB・1MB・2MB に収める">
+  <meta property="og:description" content="メール添付の上限 · 500KB・1MB・2MB · ピクセル先、KB後 · EXIF削除 · PDF非対応（写真容量縮小、無料 Android）">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-ja-email.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どれくらい小さくすればメールで送れますか？", "acceptedAnswer": {"@type": "Answer", "text": "送り先の上限によります。指定がなければ1MB前後を目安にすると通りやすいです。指定がある場合はその数字を優先してください"}}, {"@type": "Question", "name": "PDFは作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。画像のみ対応で、PDFへの変換はできません"}}, {"@type": "Question", "name": "元の写真は消えますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。結果は新しいファイルとして保存され、元ファイルは上書きされません"}}, {"@type": "Question", "name": "写真に位置情報は残りますか？", "acceptedAnswer": {"@type": "Answer", "text": "変換した新しいファイルでは撮影位置情報（EXIF）が削除されます。元のファイルはそのまま残るので、元ファイルは共有しないよう注意してください"}}, {"@type": "Question", "name": "インターネットに繋がなくても使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。変換はオフラインでも動きます"}}, {"@type": "Question", "name": "どこで入手できますか？", "acceptedAnswer": {"@type": "Answer", "text": "Google Play：写真の容量を減らす - 画像圧縮・KB指定 (上のリンク)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← すべてのアプリ</a>
+    <span>조봉기 · Android アプリ</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">写真の容量 · メール添付 · 500KB・1MB・2MB · 無料 Android · 画像のみ（PDF非対応）</span>
+    <h1>写真が「サイズが大きすぎます」で送れない — メール添付を 500KB・1MB・2MB に収める<span class="sub">添付の上限は相手のメール環境で変わります · ピクセル先、KB後 · PNGスクリーンショットはJPGに · 変換時に位置情報（EXIF）を削除 · 元ファイルは上書きしない · オフラインでも変換できる（写真容量縮小 Photo Size Reducer、無料 Android）</span></h1>
+    <p>撮った写真をメールに添付して送ろうとしたら「ファイルサイズが大きすぎます」「添付できません」と止められることがあります。スマホの写真は1枚で3〜8MB。何枚かまとめると数十MBになり、相手のメールボックスや添付の上限に引っかかります。逆に、申込フォームや窓口の添付は <b>500KB</b> や <b>1MB</b> と小さく指定されていることも多いです。このページでは、メール添付で止まるときの整理の仕方と、無料Androidアプリの写真容量縮小（Photo Size Reducer）で何ができて何ができないかを書きます。</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready">Google Playで開く</a>
+      <a class="btn ghost" href="#steps">4ステップを見る</a>
+    </p>
+    <p class="muted">無料 · 広告あり · 登録不要 · 端末内で処理 · 元ファイルを上書きしない · オフラインでも変換可 · <b>画像のみ対応 — PDF変換・PDFへの結合はできません</b></p>
+  </div>
+
+  <h2 id="why">メールで止まるのは、だいたい3つのどれか</h2>
+  <ul>
+    <li><b>1通あたりの上限を超えた。</b>メールサービスの添付上限はサービスごとに違い、相手の受信箱や社内メールでも変わります（例：Gmailの添付は合計25MBまで）。写真1枚が5MBなら5枚で上限に届きます。</li>
+    <li><b>相手や窓口の指定が小さい。</b>「1MB以下で」「500KBまで」と指定されている場合は、メールの上限内でも止められます。フォームの数字が最優先です。</li>
+    <li><b>PNGのスクリーンショットや、送られてきた写真。</b>同じ内容でもPNGはJPGの何倍も重いことがあります。メッセンジャーで受け取って保存し直した写真は、元のサイズと変わっていることがあります。</li>
+  </ul>
+  <div class="warn"><b>注意：</b>添付の上限や受付形式は、メールサービス・勤務先・申込先ごとに異なります。<b>送り先の案内に書かれた数字と形式が最優先</b>です。このページは特定のメールサービスの仕様を保証するものではありません。</div>
+
+  <h2>よくある上限と、アプリで選ぶ数字の目安</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>シーン</th><th>アプリで選ぶ容量（例）</th><th>一緒に確認すること</th></tr></thead>
+    <tbody>
+      <tr><td>メールに写真を数枚添付</td><td>1MB または 2MB</td><td>1通の合計サイズ（枚数×1枚の容量）</td></tr>
+      <tr><td>申込フォーム・窓口の添付「500KBまで」</td><td>500KB</td><td>ピクセル指定の有無</td></tr>
+      <tr><td>「1MB以下で」と指定された提出</td><td>1MB</td><td>JPGのみかどうか</td></tr>
+      <tr><td>「2MBまで」の履歴書・応募フォーム</td><td>2MB</td><td>顔写真の比率（正方形など）</td></tr>
+      <tr><td>書類をスキャンした写真（文字が主役）</td><td>500KB〜1MB</td><td>文字が読める画質か、向きは正しいか</td></tr>
+      <tr><td>スクリーンショット（PNG）が重い</td><td>JPGまたはWebPで保存 ＋ 500KB</td><td>形式を変えるだけで軽くなることがある</td></tr>
+      <tr><td>一覧にない数字（例：300KB・700KB）</td><td>直接入力</td><td>送り先の数字をそのまま写す</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="muted">表はよくある例です。実際の上限は送り先の案内に従ってください。ピクセル指定がある場合は、先に横幅×高さを入れてから容量を選ぶと、あとで解像度が落ちるのを防げます。</p>
+
+  <h2 id="steps">4ステップ：メールに添付できる写真にする</h2>
+  <ol>
+    <li><b>送り先の数字を先に読む。</b>「1MB以下」「500KBまで」「JPGのみ」など、書かれた容量と形式を確認します。指定がなければ、まず <b>1MB</b> を目安にすると相手の環境でも通りやすくなります。</li>
+    <li><b>アプリで容量を選ぶ。</b>100KB・200KB・300KB・500KB・1MB・2MB のボタンから、指定と同じか少し小さい値を選びます。一覧にない数字は<b>直接入力</b>します。</li>
+    <li><b>ピクセル指定があれば横幅×高さを入力する。</b>指定がなければこのステップは飛ばします。先にピクセルを決めると、あとから解像度が下がりすぎるのを防げます。</li>
+    <li><b>変換して、前後の容量を確認して送る。</b>変換前後の容量と削減率が表示されます。結果は<b>新しいファイル</b>として保存され、元ファイルは上書きされません。変換時に<b>撮影位置情報（EXIF）を削除</b>します。</li>
+  </ol>
+  <p><b>形式：</b>JPG・PNG・WebPから選べます。迷ったらJPGにします。<b>PDFは作れません</b>（画像のみ対応）。</p>
+
+  <h2>メールで送るときの小さなコツ</h2>
+  <ul>
+    <li><b>1枚ずつではなく、必要な枚数だけ</b>送ります。合計サイズは「1枚の容量 × 枚数」です。</li>
+    <li><b>文字の書類は解像度を落としすぎない。</b>500KBに合わせるために解像度が下がることがあります。読めるかどうか、送信前に拡大して確認します。</li>
+    <li><b>スクリーンショットはJPGへ。</b>PNGのままでは容量がかさみます。</li>
+    <li><b>位置情報を消してから送る。</b>自宅や職場で撮った写真をそのまま送ると、写真の中に撮影場所が残ります。アプリの変換でEXIFの位置情報は削除されますが、<b>元のファイル自体は残る</b>ので、元ファイルは共有しないよう注意します。</li>
+    <li><b>何枚もまとめて送るとき</b>は一括変換が便利です。<b>5枚を超えるバッチ</b>は短い広告を見るとロックが外れます（アプリ説明に明記）。</li>
+  </ul>
+
+  <h2>アプリができること・できないこと</h2>
+  <ul>
+    <li><b>できる：</b>容量のプリセット（100KB・200KB・300KB・500KB・1MB・2MB）と直接入力、JPG/PNG/WebP出力、一括変換、変換前後の容量と削減率の表示、変換時のEXIF位置情報の削除、オフラインでの変換</li>
+    <li><b>調整：</b>目標に届くまで画質と、必要なら解像度を段階的に下げます。小さい容量を狙うほど解像度が下がるので、<b>先にピクセル、あとでKB</b>の順がおすすめです</li>
+    <li><b>できない：</b>PDFへの変換・PDFの縮小、写真の明るさの調整、背景の変更、写真の切り抜きや顔の位置合わせ、元ファイルの上書き（元ファイルはそのまま残ります）</li>
+    <li><b>プライバシー：</b>写真は端末内で処理し、サーバーへ送りません。登録・ログインはありません。Google Play データセーフティではデータの収集・共有なしと表示されています</li>
+    <li>無料・広告あり・Androidのみ。公式の提出ツールではなく個人開発者のアプリです。最後の判断は送り先の案内が基準です</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <p><b>どれくらい小さくすればメールで送れますか？</b><br>送り先の上限によります。指定がなければ1MB前後を目安にすると通りやすいです。指定がある場合はその数字を優先してください</p>
+  <p><b>PDFは作れますか？</b><br>いいえ。画像のみ対応で、PDFへの変換はできません</p>
+  <p><b>元の写真は消えますか？</b><br>いいえ。結果は新しいファイルとして保存され、元ファイルは上書きされません</p>
+  <p><b>写真に位置情報は残りますか？</b><br>変換した新しいファイルでは撮影位置情報（EXIF）が削除されます。元のファイルはそのまま残るので、元ファイルは共有しないよう注意してください</p>
+  <p><b>インターネットに繋がなくても使えますか？</b><br>はい。変換はオフラインでも動きます</p>
+  <p><b>どこで入手できますか？</b><br>Google Play：<a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">写真の容量を減らす - 画像圧縮・KB指定</a> · 他のページ：<a href="uploadready-ja.html">パスポート・ビザの写真（JA）</a> · <a href="uploadready-email-en.html">Email attachment (EN)</a></p>
+
+  <div class="note">
+    このページは無料Androidアプリ <b>写真容量縮小（Photo Size Reducer）</b>の使い方ガイドです。添付の上限や受付形式はメールサービス・勤務先・申込先ごとに異なります。送り先の案内に書かれた数字と形式を最終的な基準にしてください。このアプリは画像のみ対応で、PDFへの変換はできません。<br><span class="muted">2026年12月28日</span>
+  </div>
+</div>
+</body>
+</html>
