@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 새 회피 타이밍 전략 — 첫 새 140 m, 3마리 벽 800 m부터, 충돌 시 속도 ×0.60 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 새 회피 가이드: 첫 새 140 m, 무리 간격 120~220 m + 현재 속도, 고도 ±10 m 생성, 논밭(800 m)부터 3마리(세로 20 m), 판정 앞뒤 3 m·위아래 4 m, 새 회피 95% 상한, 충돌 피해 감소 90% 상한(속도 ×0.60→×0.96), 두 번째 바람 최대 6회. 화면에 보이는 113~141 m와 반응 시간 1.1~2.4초, 날갯짓 1회 +4.9 m, 3연속 +13.3 m, 급강하 1.25초 −13.1 m. 무료, 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-dodge.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-dodge.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 새 회피 타이밍 전략 — 첫 새 140 m, 3마리 벽은 800 m부터">
+  <meta property="og:description" content="첫 새 140 m · 3마리 무리 세로 20 m · 판정 위아래 4 m · 새 회피 95% 상한 · 충돌 속도 ×0.60~×0.96 · 반응 시간 1.1~2.4초 · 무료 Android">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-dodge.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "첫 새는 언제 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "매 비행의 140 m 지점에서 첫 무리가 나옵니다. 그다음 무리는 앞 무리에서 무작위 120~220 m + 현재 속도(m/s)만큼 뒤에 나타납니다."}}, {"@type": "Question", "name": "새가 3마리가 되고 나서 피하기 어려워요.", "acceptedAnswer": {"@type": "Answer", "text": "논밭(800 m)부터 3마리 무리가 나오며, 세로로 20 m(N−12 ~ N+8)를 막습니다. 위로는 3연속 날갯짓(1초에 +13.3 m), 아래로는 급강하 1.25초(−13.1 m)가 필요합니다."}}, {"@type": "Question", "name": "새에 부딪히면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "속도가 ×(0.6 + 0.4 × 충돌 피해 감소)로 줄어듭니다. 충돌 피해 감소가 0%면 ×0.60, 90%(상한)면 ×0.96입니다."}}, {"@type": "Question", "name": "“새 회피”는 얼마나 올릴 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "합계 95%에서 상한입니다. 새 쫓는 방울 6단계(+24%p)와 안전 그물 8단계(+64%p)로 88%를 채우고, 철벽 날개 1단계(+12%p)면 95% 상한에 닿습니다."}}, {"@type": "Question", "name": "바닥에 떨어져도 한 번 더 날 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "“튕김 횟수”(두번째 바람·탄성 종이·수호 방울)를 올렸다면, 속도 10 m/s 초과·하강 중일 때 한 번 튕겨 오릅니다. 이때 속도는 ×0.85가 되고 최대 6회까지 가능합니다."}}, {"@type": "Question", "name": "새가 보이는 반응 시간은 얼마나 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "화면 오른쪽 끝까지 보이는 거리는 가로세로비에 따라 약 113~141 m입니다. 속도 60 m/s면 1.9~2.4초, 100 m/s면 1.1~1.4초입니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 첫 새 140 m · 충돌 판정 위아래 4 m · 새 회피 95% 상한 · 충돌 시 속도 ×0.60~×0.96 · 두 번째 바람 최대 6회</span>
+    <h1>종이비행기 날리기 새 회피 타이밍 전략: 첫 새 140 m, 3마리 벽은 800 m부터<span class="sub">화면 오른쪽 끝까지 보이는 거리와 반응 시간 계산 · 날갯짓 1회 +4.9 m, 3연속 +13.3 m, 급강하 1.25초 −13.1 m · 3마리 무리는 세로 20 m를 막는다 · 번들 1.0 코드에서 읽은 판정과 수치 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>종이비행기 날리기에서 새와 부딪히면 속도가 <b>×0.60</b>으로 줄어듭니다(충돌 피해 감소를 올리면 최대 ×0.96까지 완화). 반대로 “새 회피”가 터지면 속도 손실 없이 지나갑니다. 새는 <b>첫 무리가 140 m</b>에서 나오고, <b>논밭(800 m)부터는 한 무리에 3마리</b>가 겹쳐 나와 세로로 20 m를 막습니다. 이 페이지는 번들 1.0의 새 생성·판정 코드와 물리 시뮬레이션으로 <b>언제, 얼마나 움직여야 하는지</b>를 숫자로 정리했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#timing">타이밍 계산 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제 · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="rule">새 규칙: 번들 1.0 코드에서 읽은 값</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>항목</th><th>번들 1.0 값</th></tr></thead>
+    <tbody>
+      <tr><td>첫 새 위치</td><td>던진 곳에서 140 m (매 비행마다 첫 무리는 140 m)</td></tr>
+      <tr><td>무리 사이 간격</td><td>무작위 120~220 m + 현재 속도(m/s) — 속도 60이면 180~280 m, 120이면 240~340 m</td></tr>
+      <tr><td>무리 고도</td><td>그 순간 내 고도 ±10 m 안에서 무작위, 6~260 m로 제한</td></tr>
+      <tr><td>마리 수</td><td>지역 0~1(옥상 골목·동네 지붕, 800 m 전)은 1마리 · 지역 2(논밭, 800 m)부터 3마리</td></tr>
+      <tr><td>3마리 배치</td><td>앞뒤 6 m 간격, 높이는 기준 N에서 0 m · +4 m · −8 m</td></tr>
+      <tr><td>충돌 판정</td><td>앞뒤 3 m · 위아래 4 m 안 (|Δy| &lt; 4)</td></tr>
+      <tr><td>충돌을 피할 확률</td><td>“새 회피” 수치, 합계 95%에서 상한</td></tr>
+      <tr><td>부딪혔을 때</td><td>속도 × (0.6 + 0.4 × 충돌 피해 감소) — 0%면 ×0.60, 상한 90%면 ×0.96</td></tr>
+      <tr><td>바닥에 닿았을 때</td><td>남은 “튕김 횟수”가 있고 속도 10 m/s 초과·하강 중이면 한 번 튕김(속도 ×0.85, 최대 6회)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>“새 회피”와 “충돌 피해 감소”는 다른 수치입니다.</b> 새 회피는 부딪히기 직전에 확률로 피하는 값(상한 95%)이고, 충돌 피해 감소는 부딪혔을 때의 속도 손실을 줄이는 값(합계 90% 상한, 속도 ×0.60 → ×0.96)입니다. 새 회피를 95%까지 올리면 새와 부딪힐 확률이 5%로 줄어듭니다. 새 쫓는 방울 6단계(+24%p)와 안전 그물 8단계(+64%p)를 합치면 88%이고, 철벽 날개 1단계(+12%p)만 올려도 95% 상한에 닿습니다.</div>
+
+  <h2 id="timing">화면에 보이는 거리 = 새를 본 순간부터 남은 시간</h2>
+  <p>비행기는 화면 왼쪽에서 <b>캔버스 폭의 28%</b> 지점에 있고, 세로 스케일은 <b>1 m = 2.5 px</b>입니다. 캔버스 폭은 폰의 가로세로비에 따라 달라집니다(가로일 때 캔버스 높이는 220 px, 폭은 220 × 가로세로비). 그래서 화면 오른쪽 끝까지 보이는 거리는 다음과 같습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>화면 가로세로비</th><th>캔버스 폭(px)</th><th>비행기 위치(px)</th><th>앞이 보이는 거리</th><th>속도 60 m/s일 때</th><th>속도 100 m/s일 때</th></tr></thead>
+    <tbody>
+      <tr><td>16:9</td><td>391</td><td>109</td><td>약 112.8 m</td><td>1.88초</td><td>1.13초</td></tr>
+      <tr><td>18:9</td><td>440</td><td>123</td><td>약 126.8 m</td><td>2.11초</td><td>1.27초</td></tr>
+      <tr><td>19.5:9</td><td>477</td><td>134</td><td>약 137.2 m</td><td>2.29초</td><td>1.37초</td></tr>
+      <tr><td>20:9</td><td>489</td><td>137</td><td>약 140.8 m</td><td>2.35초</td><td>1.41초</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>새가 화면 오른쪽 끝에서 나타나 비행기 앞에 닿기까지 남은 시간은 <b>보이는 거리 ÷ 속도</b>입니다. 속도 60 m/s이면 약 1.9~2.4초, 100 m/s이면 약 1.1~1.4초입니다. <b>속도를 올릴수록 반응 시간이 줄어드니</b>, 새가 잦은 구간에서는 날갯짓을 아껴 속도를 낮게 두는 편이 안전합니다.</p>
+
+  <h2 id="move">어디로 얼마나 움직이나 — 조작별 수직 이동</h2>
+  <p>번들 1.0의 비행 공식(양력·중력·공기저항)으로 수평 비행 중 속도 60 m/s에서 계산한 값입니다. 날갯짓은 짧게 탭하면 즉시 위쪽 속도를 <b>8 m/s</b>로 올리고 속도를 +5 합니다(0.25초 쿨다운). 급강하는 <b>0.18초 넘게 누르고 있을 때</b>부터 아래쪽 가속도가 24 m/s² 추가됩니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>조작 (수평 비행·속도 60 m/s 기준)</th><th>0.5초</th><th>0.75초</th><th>1.0초</th><th>1.25초</th><th>1.5초</th></tr></thead>
+    <tbody>
+      <tr><td>날갯짓 1회 (탭 1번)</td><td>+3.1 m</td><td>+4.2 m</td><td>+4.9 m</td><td>+5.4 m</td><td>+5.6 m</td></tr>
+      <tr><td>날갯짓 3회 (0.25초 간격)</td><td>+5.0 m</td><td>—</td><td>+13.3 m</td><td>—</td><td>+19.0 m</td></tr>
+      <tr><td>급강하 (0.18초 누른 뒤)</td><td>−1.5 m</td><td>−4.2 m</td><td>−8.2 m</td><td>−13.1 m</td><td>−18.9 m</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><b>1마리(800 m 전):</b> 새의 판정 상자 높이는 8 m(±4 m)입니다. 위로는 날갯짓 1회로 1초에 +4.9 m, 아래로는 급강하 1초에 −8.2 m. 어느 쪽이든 1초 안에 지나갈 수 있습니다.</li>
+    <li><b>3마리(800 m부터):</b> 높이 0 m·+4 m·−8 m에 각각 ±4 m 판정이 겹쳐 <b>기준 고도 N에서 N−12 ~ N+8, 세로 20 m</b>가 막힙니다. 한 마리처럼 살짝 피하는 것으로는 안 되고, 위로는 3연속 날갯짓(1초에 +13.3 m), 아래로는 급강하 1.25초(−13.1 m)가 필요합니다.</li>
+  </ul>
+
+  <h2 id="strategy">타이밍 3원칙</h2>
+  <ol>
+    <li><b>무리는 내 고도 ±10 m 안에서 생긴다:</b> 새는 생성될 때 “그 순간 내 고도 + 무작위 −10~+10 m”에 놓입니다. 미리 고도를 바꿔 두고 피하는 것이 아니라, <b>새가 보인 뒤에</b> 반응해야 합니다.</li>
+    <li><b>새가 위에 있으면 급강하, 아래에 있으면 날갯짓:</b> 3마리 벽은 기준 고도에서 위로 8 m·아래로 12 m가 막힙니다. 새가 비행기보다 위에 보이면 아래로 빠지는 쪽이 가깝고, 아래에 보이면 3연속 날갯짓으로 위로 넘는 쪽이 가깝습니다. 3마리 무리에서 가장 먼 경우(내 고도와 정확히 겹친 경우)에는 위로 3연속 날갯짓(+13.3 m/1초)이 급강하(−13.1 m/1.25초)보다 빠릅니다.</li>
+    <li><b>급강하는 미리 누르고 있어야 효과가 난다:</b> 급강하는 누른 뒤 0.18초가 지나야 가속이 붙습니다. 짧은 탭으로 급강하하려다 날갯짓이 나가지 않도록, 아래로 피할 때는 손가락을 0.18초 이상 붙여 두고, 위로 피할 때만 짧게 탭하세요.</li>
+  </ol>
+  <div class="note"><b>속도와 무리 간격의 관계:</b> 다음 새 무리까지의 거리는 “무작위 120~220 m + 현재 속도”입니다. 속도가 60이면 180~280 m, 120이면 240~340 m 간격입니다. 빠를수록 무리 사이는 멀어지지만 반응 시간은 짧아지는 두 효과가 맞물립니다. 새를 아직 못 피하겠다면 속도 업그레이드(로켓 잉크·가속 페달 등)를 잠시 미뤄 보는 것도 방법입니다.</div>
+
+  <h2 id="up">방어 업그레이드 가격표 (안전 탭)</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>업그레이드 (탭)</th><th>올리는 수치</th><th>단계당</th><th>최대 단계</th><th>첫 단계 가격</th><th>최대까지 합계</th><th>최대 효과</th></tr></thead>
+    <tbody>
+      <tr><td>새 쫓는 방울 (안전)</td><td>새 회피</td><td>+4%p</td><td>6</td><td>50</td><td>1,040</td><td>+24%p</td></tr>
+      <tr><td>안전 그물 (안전)</td><td>새 회피</td><td>+8%p</td><td>8</td><td>2,285</td><td>149,068</td><td>+64%p</td></tr>
+      <tr><td>철벽 날개 (안전)</td><td>새 회피</td><td>+12%p</td><td>10</td><td>104,414</td><td>24,977,769</td><td>+120%p</td></tr>
+      <tr><td>단단한 코팅 (안전)</td><td>충돌 피해 감소</td><td>+5%p</td><td>8</td><td>130</td><td>6,874</td><td>+40%p</td></tr>
+      <tr><td>방탄 종이 (안전)</td><td>충돌 피해 감소</td><td>+9%p</td><td>10</td><td>5,941</td><td>1,078,798</td><td>+90%p</td></tr>
+      <tr><td>불굴 (안전)</td><td>충돌 피해 감소</td><td>+13%p</td><td>6</td><td>271,475</td><td>8,576,644</td><td>+78%p</td></tr>
+      <tr><td>두번째 바람 (안전)</td><td>튕김 횟수</td><td>+1회</td><td>2</td><td>879</td><td>2,250</td><td>+2회</td></tr>
+      <tr><td>탄성 종이 (안전)</td><td>튕김 횟수</td><td>+1회</td><td>2</td><td>40,159</td><td>106,020</td><td>+2회</td></tr>
+      <tr><td>수호 방울 (안전)</td><td>튕김 횟수</td><td>+1회</td><td>2</td><td>1,835,172</td><td>4,991,668</td><td>+2회</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>표의 “최대 효과”는 단계당 수치 × 최대 단계입니다. 새 회피는 합계 95%, 충돌 피해 감소는 합계 90%, 튕김 횟수는 합계 6회(3종 × 2단계)에서 상한이 걸립니다. 가성비(최대까지 합계 한국 원당 수치) 순으로는 새 쫓는 방울(1,040) → 단단한 코팅(6,874) → 안전 그물(149,068) → 방탄 종이(1,078,798) 순입니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>첫 새는 언제 나오나요?</b><br>매 비행의 140 m 지점에서 첫 무리가 나옵니다. 그다음 무리는 앞 무리에서 무작위 120~220 m + 현재 속도(m/s)만큼 뒤에 나타납니다.</p>
+  <p><b>새가 3마리가 되고 나서 피하기 어려워요.</b><br>논밭(800 m)부터 3마리 무리가 나오며, 세로로 20 m(N−12 ~ N+8)를 막습니다. 위로는 3연속 날갯짓(1초에 +13.3 m), 아래로는 급강하 1.25초(−13.1 m)가 필요합니다.</p>
+  <p><b>새에 부딪히면 어떻게 되나요?</b><br>속도가 ×(0.6 + 0.4 × 충돌 피해 감소)로 줄어듭니다. 충돌 피해 감소가 0%면 ×0.60, 90%(상한)면 ×0.96입니다.</p>
+  <p><b>“새 회피”는 얼마나 올릴 수 있나요?</b><br>합계 95%에서 상한입니다. 새 쫓는 방울 6단계(+24%p)와 안전 그물 8단계(+64%p)로 88%를 채우고, 철벽 날개 1단계(+12%p)면 95% 상한에 닿습니다.</p>
+  <p><b>바닥에 떨어져도 한 번 더 날 수 있나요?</b><br>“튕김 횟수”(두번째 바람·탄성 종이·수호 방울)를 올렸다면, 속도 10 m/s 초과·하강 중일 때 한 번 튕겨 오릅니다. 이때 속도는 ×0.85가 되고 최대 6회까지 가능합니다.</p>
+  <p><b>새가 보이는 반응 시간은 얼마나 되나요?</b><br>화면 오른쪽 끝까지 보이는 거리는 가로세로비에 따라 약 113~141 m입니다. 속도 60 m/s면 1.9~2.4초, 100 m/s면 1.1~1.4초입니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-controls.html">비행 조작 가이드</a> · <a href="skywing-ko-distance.html">장거리 비행 전략</a> · <a href="skywing-ko-value.html">업그레이드 가성비 순위</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 새 회피 안내입니다. 새 생성·판정·확률·속도 감소 수치는 앱 번들 1.0 코드에서 확인했고, 수직 이동 량과 반응 시간은 번들의 비행 물리 공식을 그대로 옮겨 계산한 시뮬레이션 값(수평 비행·속도 60 m/s, 1/240초 간격)으로 실제 플레이와 차이가 있을 수 있으며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 29일</span>
+  </div>
+</div>
+</body>
+</html>
