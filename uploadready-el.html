@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Μείωση μεγέθους φωτογραφιών (사진 용량 줄이기): φωτογραφία 413×531 pixel και κάτω από 500 KB — βήμα βήμα (δωρεάν, Android)</title>
+  <meta name="description" content="Μείωση μεγέθους φωτογραφιών (사진 용량 줄이기 / Photo Size Reducer): συμπίεση φωτογραφίας στο επιθυμητό KB ή MB, πλάτος και ύψος σε pixel (π.χ. 413×531), προεπιλογές 100KB~2MB, μαζική συμπίεση, JPG·PNG·WebP, σύγκριση πριν και μετά, αφαίρεση EXIF, επεξεργασία μόνο στη συσκευή, χωρίς εγγραφή, εκτός σύνδεσης, δωρεάν με διαφημίσεις.">
+  <link rel="canonical" href="https://cho9199.github.io/uploadready-el.html">
+  <link rel="alternate" hreflang="el" href="https://cho9199.github.io/uploadready-el.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/uploadready-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/uploadready-en-job.html">
+  <link rel="alternate" hreflang="cs" href="https://cho9199.github.io/uploadready-cs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Μείωση μεγέθους φωτογραφιών (사진 용량 줄이기): φωτογραφία 413×531 pixel και κάτω από 500 KB — βήμα βήμα">
+  <meta property="og:description" content="Συμπίεση σε KB ή MB · 413×531 pixel · προεπιλογές 100KB~2MB · μαζική συμπίεση · JPG·PNG·WebP · EXIF · επεξεργασία στη συσκευή · εκτός σύνδεσης · δωρεάν Android">
+  <meta property="og:url" content="https://cho9199.github.io/uploadready-el.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Είναι δωρεάν;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, είναι δωρεάν και περιέχει διαφημίσεις. Η μαζική επεξεργασία άνω των 5 εικόνων απαιτεί την παρακολούθηση μιας διαφήμισης."}}, {"@type": "Question", "name": "Πώς κάνω φωτογραφία διαβατηρίου 413×531 και κάτω από 500 KB;", "acceptedAnswer": {"@type": "Answer", "text": "Διαλέξτε την προεπιλογή 500KB και γράψτε πλάτος 413 και ύψος 531 στα pixel. Η εφαρμογή προσαρμόζει ποιότητα και ανάλυση ώσπου να χωρέσει στο όριο."}}, {"@type": "Question", "name": "Σε ποιες μορφές αποθηκεύει;", "acceptedAnswer": {"@type": "Answer", "text": "JPG, PNG και WebP."}}, {"@type": "Question", "name": "στέλνονται οι φωτογραφίες σε διακομιστή;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Όλες οι φωτογραφίες επεξεργάζονται αποκλειστικά στη συσκευή σας."}}, {"@type": "Question", "name": "Χρειάζεται λογαριασμός ή internet;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Μπορείτε να τη χρησιμοποιήσετε αμέσως χωρίς εγγραφή, ακόμη και χωρίς σύνδεση στο internet."}}, {"@type": "Question", "name": "Πού τη βρίσκω;", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: 사진 용량 줄이기 (Μείωση μεγέθους φωτογραφιών)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Όλες οι εφαρμογές</a>
+    <span>조봉기 · Εφαρμογές Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Δωρεάν · Android · χωρίς εγγραφή · συμπίεση εικόνας σε KB ή MB · pixel (413×531 κ.ά.) · JPG · PNG · WebP · όλα στη συσκευή σας · χωρίς internet</span>
+    <h1>Μείωση μεγέθους φωτογραφιών (사진 용량 줄이기): φωτογραφία 413×531 pixel και κάτω από 500 KB — βήμα βήμα<span class="sub">«Το μέγεθος του αρχείου είναι πολύ μεγάλο» κατά την ηλεκτρονική υποβολή εγγράφων; Διαλέξτε 100KB · 200KB · 300KB · 500KB · 1MB · 2MB ή γράψτε τιμή σε KB · ορίστε πλάτος και ύψος σε pixel (π.χ. 413×531) · μαζική συμπίεση πολλών φωτογραφιών · JPG · PNG · WebP · σύγκριση πριν και μετά · χωρίς λογαριασμό</span></h1>
+    <p>Όταν υποβάλλετε μια αίτηση, ανανεώνετε διαβατήριο ή ανεβάζετε φωτογραφία σε φόρμα, συχνά εμφανίζεται το μήνυμα: <b>«Το μέγεθος του αρχείου είναι πολύ μεγάλο»</b>. Η εφαρμογή <b>사진 용량 줄이기 (Μείωση μεγέθους φωτογραφιών)</b> συμπιέζει φωτογραφίες και εικόνες ώστε να ταιριάζουν στο επιθυμητό μέγεθος σε KB ή MB και σας αφήνει να ορίσετε απευθείας πλάτος και ύψος σε pixel — για παράδειγμα <b>413×531</b> για φωτογραφία διαβατηρίου ή ταυτότητας — και αποθηκεύει το αποτέλεσμα ως νέο αρχείο. Στο Google Play ο τίτλος της εφαρμογής είναι στα κορεατικά (<b>«사진 용량 줄이기 - 여권·증명사진 KB 조절»</b>) και το περιβάλλον χρήστη είναι στα κορεατικά και τα αγγλικά.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.uploadready&amp;hl=el&amp;gl=GR">Άνοιγμα στο Google Play</a>
+      <a class="btn ghost" href="#steps">Δείτε 5 βήματα</a>
+    </p>
+    <p class="muted">Δωρεάν · περιέχει διαφημίσεις · χωρίς εγγραφή · όλα επεξεργάζονται στη συσκευή σας και δεν μεταδίδονται σε εξωτερικούς διακομιστές · η αρχική φωτογραφία δεν αντικαθίσταται · τα δεδομένα τοποθεσίας (EXIF) καταργούνται · λειτουργεί και εκτός σύνδεσης</p>
+  </div>
+
+  <h2 id="when">Πότε τη χρειάζεστε</h2>
+  <ul>
+    <li><b>Φωτογραφία διαβατηρίου ή ταυτότητας για ηλεκτρονική υποβολή:</b> <b>413×531 pixel</b> και <b>500 KB</b> ή λιγότερο, όπως ζητούν πολλές φόρμες.</li>
+    <li><b>Έγγραφα δημόσιων οργανισμών, φόρμες αίτησης, αίτηση βίζας:</b> όπου ισχύουν όρια μεγέθους και ανάλυσης.</li>
+    <li><b>Βιογραφικό, βεβαιώσεις, πιστοποιητικά:</b> φωτογραφία συνημμένη σε αίτηση.</li>
+    <li><b>Ηλεκτρονικά καταστήματα, ιστολόγια, ηλεκτρονικές κοινότητες:</b> όταν ανεβάζετε φωτογραφίες προϊόντων.</li>
+    <li><b>Messenger και email:</b> όταν η φωτογραφία δεν στέλνεται επειδή είναι πολύ μεγάλη.</li>
+    <li><b>Χώρος στο κινητό:</b> όταν θέλετε να κρατήσετε φωτογραφίες σε μικρότερο μέγεθος.</li>
+  </ul>
+
+  <h2 id="steps">5 βήματα: από τη μεγάλη φωτογραφία σε αρχείο που χωράει</h2>
+  <ol>
+    <li><b>Διαλέξτε φωτογραφίες.</b> Από τη συλλογή μπορείτε να επιλέξετε πολλές εικόνες μαζί.</li>
+    <li><b>Διαλέξτε το μέγεθος-στόχο.</b> Αγγίξτε μια γρήγορη προεπιλογή <b>100KB · 200KB · 300KB · 500KB · 1MB · 2MB</b> ή γράψτε την τιμή σε KB στο πεδίο άμεσης εισαγωγής.</li>
+    <li><b>Ορίστε πλάτος και ύψος σε pixel (προαιρετικά).</b> Γράψτε π.χ. <b>413</b> και <b>531</b> για μέγεθος διαβατηρίου και το αποτέλεσμα θα έχει το ζητούμενο μέγεθος.</li>
+    <li><b>Διαλέξτε μορφή εξόδου.</b> <b>JPG</b>, <b>PNG</b> ή <b>WebP</b>.</li>
+    <li><b>Πατήστε το κουμπί συμπίεσης και αποθήκευσης.</b> Η εφαρμογή προσαρμόζει σταδιακά την ποιότητα και την ανάλυση ώσπου να φτάσει στο μέγεθος-στόχο, δείχνει το μέγεθος πριν και μετά και τον ρυθμό μείωσης, και το αποτέλεσμα μπορεί να αποθηκευτεί ή να κοινοποιηθεί.</li>
+  </ol>
+
+  <h2>Βασικά χαρακτηριστικά</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Χαρακτηριστικό</th><th>Λεπτομέρεια</th><th>Τι να ξέρετε</th></tr></thead>
+    <tbody>
+      <tr><td>Μέγεθος-στόχος</td><td>Γρήγορη προεπιλογή 100KB · 200KB · 300KB · 500KB · 1MB · 2MB ή οποιαδήποτε τιμή σε KB</td><td>—</td></tr>
+      <tr><td>Διαστάσεις σε pixel</td><td>Πλάτος και ύψος από εσάς για τυποποιημένη φωτογραφία (π.χ. 413×531)</td><td>Προαιρετικό</td></tr>
+      <tr><td>Μαζική συμπίεση</td><td>Πολλές φωτογραφίες μαζί</td><td>Πάνω από 5 εικόνες: με παρακολούθηση μιας διαφήμισης</td></tr>
+      <tr><td>Μορφές</td><td>Μετατροπή σε JPG, PNG και WebP</td><td>Διαλέξτε ό,τι ζητά η φόρμα</td></tr>
+      <tr><td>Αποτέλεσμα</td><td>Μέγεθος πριν και μετά και ρυθμός μείωσης, αμέσως</td><td>Δίπλα στο πλάτος και ύψος</td></tr>
+      <tr><td>Επίτευξη στόχου</td><td>Ποιότητα και ανάλυση προσαρμόζονται αυτόματα και σταδιακά ως το μέγεθος-στόχο</td><td>Η ανάλυση μπορεί να μειωθεί αν το απαιτεί η εικόνα</td></tr>
+      <tr><td>Αποθήκευση και κοινοποίηση</td><td>Το αποτέλεσμα αποθηκεύεται και στέλνεται</td><td>Η αρχική φωτογραφία δεν αντικαθίσταται</td></tr>
+      <tr><td>Ιδιωτικότητα</td><td>Οι εικόνες επεξεργάζονται μόνο στη συσκευή και δεν μεταδίδονται σε διακομιστές</td><td>Τα δεδομένα τοποθεσίας (EXIF) καταργούνται κατά τη μετατροπή</td></tr>
+      <tr><td>Λογαριασμός και internet</td><td>Χωρίς εγγραφή και λειτουργεί εκτός σύνδεσης</td><td>—</td></tr>
+      <tr><td>Τιμή</td><td>Δωρεάν, με διαφημίσεις</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>Σύντομα:</b> αυτή η σελίδα περιγράφει μόνο όσα αναφέρει η περιγραφή της εφαρμογής στο Google Play. Η ανάλυση μπορεί να μειωθεί για να φτάσει στο μέγεθος-στόχο, ανάλογα με την εικόνα και το περιεχόμενό της· <b>πάνω από 5 εικόνες</b> σε μία παρτίδα διατίθενται μετά την παρακολούθηση μιας διαφήμισης. <b>Το περιβάλλον χρήστη είναι στα κορεατικά και τα αγγλικά</b> — το ελληνικό κείμενο υπάρχει στη σελίδα του καταστήματος.</div>
+
+  <h2>Ιδιωτικότητα</h2>
+  <ul>
+    <li><b>Επεξεργασία στη συσκευή:</b> όλες οι φωτογραφίες επεξεργάζονται στο κινητό σας και δεν μεταδίδονται σε εξωτερικούς διακομιστές.</li>
+    <li><b>Η αρχική μένει άθικτη:</b> το αποτέλεσμα αποθηκεύεται ως νέο αρχείο και η αρχική φωτογραφία δεν αντικαθίσταται.</li>
+    <li><b>EXIF:</b> οι πληροφορίες τοποθεσίας που περιέχει η φωτογραφία καταργούνται αυτόματα κατά τη μετατροπή.</li>
+    <li><b>Χωρίς λογαριασμό:</b> δεν χρειάζεται εγγραφή ή σύνδεση.</li>
+  </ul>
+
+  <h2>Συχνές ερωτήσεις</h2>
+  <p><b>Είναι δωρεάν;</b><br>Ναι, είναι δωρεάν και περιέχει διαφημίσεις. Η μαζική επεξεργασία άνω των 5 εικόνων απαιτεί την παρακολούθηση μιας διαφήμισης.</p>
+  <p><b>Πώς κάνω φωτογραφία διαβατηρίου 413×531 και κάτω από 500 KB;</b><br>Διαλέξτε την προεπιλογή 500KB και γράψτε πλάτος 413 και ύψος 531 στα pixel. Η εφαρμογή προσαρμόζει ποιότητα και ανάλυση ώσπου να χωρέσει στο όριο.</p>
+  <p><b>Σε ποιες μορφές αποθηκεύει;</b><br>JPG, PNG και WebP.</p>
+  <p><b>Στέλνονται οι φωτογραφίες σε διακομιστή;</b><br>Όχι. Όλες οι φωτογραφίες επεξεργάζονται αποκλειστικά στη συσκευή σας.</p>
+  <p><b>Χρειάζεται λογαριασμός ή internet;</b><br>Όχι. Μπορείτε να τη χρησιμοποιήσετε αμέσως χωρίς εγγραφή, ακόμη και χωρίς σύνδεση στο internet.</p>
+  <p><b>Πού τη βρίσκω;</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=com.cho.uploadready">사진 용량 줄이기 (Μείωση μεγέθους φωτογραφιών) — Google Play</a> · Άλλες σελίδες: <a href="uploadready-ko.html">사진 용량 줄이기 (한국어)</a> · <a href="uploadready-en-job.html">Photo Size Reducer (English)</a> · <a href="uploadready-cs.html">Photo Size Reduction (Čeština)</a></p>
+
+  <div class="note">
+    Αυτή η σελίδα είναι οδηγός για τη δωρεάν εφαρμογή Android <b>사진 용량 줄이기</b> (Μείωση μεγέθους φωτογραφιών / Photo Size Reducer, com.cho.uploadready). Περιγράφει μόνο όσα αναφέρει η ελληνική περιγραφή της εφαρμογής στο Google Play: συμπίεση εικόνων σε μέγεθος KB ή MB, άμεσος ορισμός πλάτους και ύψους σε pixel (π.χ. 413×531), προεπιλογές 100KB, 200KB, 300KB, 500KB, 1MB, 2MB, μαζική συμπίεση, μορφές JPG, PNG, WebP, σύγκριση μεγέθους πριν και μετά, σταδιακή αυτόματη προσαρμογή ποιότητας και ανάλυσης, επεξεργασία αποκλειστικά στη συσκευή, μη αντικατάσταση της αρχικής φωτογραφίας, κατάργηση των δεδομένων τοποθεσίας (EXIF), χρήση χωρίς εγγραφή και εκτός σύνδεσης. Η εφαρμογή είναι δωρεάν, περιέχει διαφημίσεις και η μαζική επεξεργασία άνω των 5 εικόνων απαιτεί την παρακολούθηση μιας διαφήμισης· η ανάλυση μπορεί να μειωθεί για να επιτευχθεί το μέγεθος-στόχο.<br><span class="muted">29 Δεκεμβρίου 2026</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotooversættelse og oplæsning (포토리드 / Photo Read): tag et billede af lille tekst, læs oversættelsen og få den læst højt — 4 trin (gratis, Android)</title>
+  <meta name="description" content="Fotooversættelse og oplæsning (포토리드 / Photo Read): tag et billede af lille tekst, appen genkender (OCR), oversætter til det valgte sprog og læser højt. 4 sprog (koreansk, engelsk, kinesisk, japansk), store knapper, behandling kun på enheden, uden registrering, gratis med reklamer; første sprogdownload kræver internet.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-da.html">
+  <link rel="alternate" hreflang="da" href="https://cho9199.github.io/photoread-da.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photoread-menu-en.html">
+  <link rel="alternate" hreflang="pl" href="https://cho9199.github.io/photoread-pl.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Fotooversættelse og oplæsning (포토리드 / Photo Read): tag et billede af lille tekst, læs oversættelsen og få den læst højt — 4 trin">
+  <meta property="og:description" content="OCR fra billede · oversættelse · oplæsning · 4 sprog (ko, en, zh, ja) · store knapper · behandles på enheden · uden registrering · gratis Android (Photo Read)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-da.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Er appen gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, den er gratis og indeholder reklamer."}}, {"@type": "Question", "name": "Hvilke sprog understøtter den?", "acceptedAnswer": {"@type": "Answer", "text": "Koreansk, engelsk, kinesisk og japansk (4 sprog)."}}, {"@type": "Question", "name": "Virker den uden internet?", "acceptedAnswer": {"@type": "Answer", "text": "Første gang et sprog bruges, kræves internet til download af sprogfiler; derefter behandles billedet og den genkendte tekst kun på enheden."}}, {"@type": "Question", "name": "Sendes billeder til en server?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Optagne billeder og genkendt tekst behandles kun på enheden."}}, {"@type": "Question", "name": "Hvorfor genkendes oversættelsen nogle gange ikke?", "acceptedAnswer": {"@type": "Answer", "text": "Nøjagtigheden kan være lavere, hvis teksten er sløret eller håndskrevet."}}, {"@type": "Question", "name": "Hvor downloader jeg appen?", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: Fotooversættelse og oplæsning (Læs Foto)"}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← All apps</a>
+    <span>Bonggi Cho · Android apps</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Gratis · Android · uden registrering · foto → OCR → oversættelse → oplæsning · 4 sprog (koreansk, engelsk, kinesisk, japansk) · behandles kun på enheden · første sprogdownload kræver internet</span>
+    <h1>Fotooversættelse og oplæsning (포토리드 / Photo Read): tag et billede af lille tekst, læs oversættelsen og få den læst højt — 4 trin<span class="sub">Lille tekst på medicinposer, brugsanvisninger, regninger, menuer eller skilte i udlandet · tag et billede, appen genkender teksten (OCR), oversætter til det valgte sprog og læser den højt · store knapper og en enkel skærm · billedet og den genkendte tekst bliver på enheden · gratis, med reklamer (Dansk)</span></h1>
+    <p>Lille tekst, fremmedsprogede beskeder — når det er svært at læse med det blotte øje, så tag bare et billede. <b>Photo Read</b> (koreansk <b>포토리드</b>) er en app, der finder teksten på billedet, oversætter den til det sprog, du vælger, og læser den højt. På dansk Google Play hedder den <b>„Fotooversættelse og oplæsning“</b> (i beskrivelsen som <b>[Læs Foto]</b>).</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read&amp;hl=da&amp;gl=DK">Åbn i Google Play</a>
+      <a class="btn ghost" href="#steps">Se de 4 trin</a>
+    </p>
+    <p class="muted">Gratis · indeholder reklamer · uden registrering · Android · optagne billeder og genkendt tekst behandles kun på enheden og overføres ikke til en server</p>
+  </div>
+
+  <h2 id="when">Brug den, når</h2>
+  <ul>
+    <li><b>Lille tekst på medicinposer eller brugsanvisninger</b> — når du ikke kan se den tydeligt.</li>
+    <li><b>Regninger og meddelelser</b> — når du gerne vil lytte til dem.</li>
+    <li><b>Menuer eller skilte, når du rejser i udlandet</b> — når du vil forstå dem.</li>
+    <li><b>Fremmedsprogede dokumenter eller produktbeskrivelser</b> — når du tjekker dem.</li>
+  </ul>
+
+  <h2 id="steps">4 trin: fra billede til oplæst oversættelse</h2>
+  <ol>
+    <li><b>Vælg det sprog, du vil læse.</b> (Sproget, som teksten skal oversættes til.)</li>
+    <li><b>Tag et billede af teksten.</b> Kameraet sender billedet til behandling.</li>
+    <li><b>Tjek det oversatte indhold, og tryk på [Bekræft].</b></li>
+    <li><b>Efter du har set en reklame, læser appen teksten højt.</b></li>
+  </ol>
+  <div class="note"><b>Værd at vide først:</b> appen understøtter <b>4 sprog — koreansk, engelsk, kinesisk og japansk</b>. Der er ikke noget dansk interface; vælg <b>English</b> i indstillingerne. Oversættelsesfunktionen kræver <b>internetforbindelse</b> første gang, du bruger et sprog, for at downloade sprogfiler. På nogle enheder skal du muligvis installere stemmedata for det pågældende sprog i indstillingerne. Genkendelsesnøjagtigheden kan være lavere, hvis teksten er sløret eller håndskrevet. Appen indeholder reklamer.</div>
+
+  <h2>Nøglefunktioner</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Funktion</th><th>Hvad den gør</th><th>Værd at vide</th></tr></thead>
+    <tbody>
+      <tr><td>Tekstgenkendelse fra billede (OCR)</td><td>Genkender automatisk teksten, når du tager et billede med kameraet</td><td>Lavere nøjagtighed ved sløret eller håndskrevet tekst</td></tr>
+      <tr><td>4 sprog</td><td>Koreansk, engelsk, kinesisk, japansk</td><td>Første brug af et sprog kræver internet (download af sprogfiler)</td></tr>
+      <tr><td>Oversættelse</td><td>Oversætter teksten fra ethvert sprog til det sprog, du vælger</td><td>Efter bekræftelse af oversættelsen</td></tr>
+      <tr><td>Oplæsning (TTS)</td><td>Læser det oversatte indhold højt</td><td>Efter en kort reklame; nogle enheder mangler stemmedata</td></tr>
+      <tr><td>Enkel betjening</td><td>Store knapper og en enkel skærm</td><td>4 trin: sprog → billede → bekræft → lyt</td></tr>
+      <tr><td>Privatliv</td><td>Billeder og genkendt tekst behandles kun på enheden</td><td>Overføres ikke til en server</td></tr>
+      <tr><td>Pris</td><td>Gratis, med reklamer</td><td>Uden registrering</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Hvad appen kan og ikke kan</h2>
+  <ul>
+    <li><b>Kan:</b> genkende tekst på et billede, oversætte den til et af de 4 sprog og læse den højt; enkel betjening med store knapper.</li>
+    <li><b>Sprog:</b> kun koreansk, engelsk, kinesisk og japansk — andre sprog (fx dansk) understøttes ikke.</li>
+    <li><b>Internet:</b> første gang et sprog bruges, skal sprogfilerne downloades; derefter behandles den genkendte tekst og billedet på enheden.</li>
+    <li><b>Grænser:</b> sløret eller håndskrevet tekst kan give lavere nøjagtighed; på nogle enheder mangler stemmedata.</li>
+    <li><b>Reklamer:</b> appen er gratis og indeholder reklamer (en kort reklame før oplæsning).</li>
+  </ul>
+
+  <h2>Privatliv</h2>
+  <ul>
+    <li><b>Kun på enheden:</b> optagne billeder og genkendt tekst behandles på telefonen og overføres ikke til en server.</li>
+    <li><b>Uden registrering:</b> appen kan bruges uden konto.</li>
+  </ul>
+
+  <h2>Ofte stillede spørgsmål</h2>
+  <p><b>Er appen gratis?</b><br>Ja, den er gratis og indeholder reklamer.</p>
+  <p><b>Hvilke sprog understøtter den?</b><br>Koreansk, engelsk, kinesisk og japansk (4 sprog).</p>
+  <p><b>Virker den uden internet?</b><br>Første gang et sprog bruges, kræves internet til download af sprogfiler; derefter behandles billedet og den genkendte tekst kun på enheden.</p>
+  <p><b>Sendes billeder til en server?</b><br>Nej. Optagne billeder og genkendt tekst behandles kun på enheden.</p>
+  <p><b>Hvorfor genkendes oversættelsen nogle gange ikke?</b><br>Nøjagtigheden kan være lavere, hvis teksten er sløret eller håndskrevet.</p>
+  <p><b>Hvor downloader jeg appen?</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">Fotooversættelse og oplæsning — Google Play</a> · Flere sider: <a href="photoread-ko.html">포토리드 (한국어)</a> · <a href="photoread-menu-en.html">Photo Read (English)</a> · <a href="photoread-pl.html">Photo Read (Polski)</a></p>
+
+  <div class="note">
+    Denne side er en guide til den gratis Android-app <b>Photo Read</b> (포토리드; på dansk Google Play: Fotooversættelse og oplæsning). Den beskriver kun det, der står på appens Google Play-side: automatisk tekstgenkendelse fra et billede, oversættelse til det valgte sprog, oplæsning af det oversatte indhold, understøttelse af 4 sprog (koreansk, engelsk, kinesisk, japansk), enkel betjening med store knapper. Optagne billeder og genkendt tekst behandles kun på enheden og overføres ikke til en server. Første gang et sprog bruges, kræves internetforbindelse til download af sprogfiler; nøjagtigheden kan være lavere ved sløret eller håndskrevet tekst; appen indeholder reklamer.<br><span class="muted">29. december 2026</span>
+  </div>
+</div>
+</body>
+</html>
