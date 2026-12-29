@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 돌풍 고리 완전 분석 — 45% 완벽 판정·간격·크기·보상 공식과 19개 업그레이드 가성비 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 돌풍 고리 분석: 첫 고리 60~100 m, 이후 (120~200+속도×1.2)÷(1+돌풍 빈도)+40 m, 반지름 8×(1+돌풍 크기) m, 가운데 45%가 완벽(±3.6~12.6 m), 보상 (22+18×(1+완벽 보너스))×(1+돌풍 세기)×(1+속도÷600), 코인 10×(1+콤보)×min(연속,5), 관련 업그레이드 19종 가성비 순위. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-gust-ring.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-gust-ring.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 돌풍 고리 완전 분석 — 45% 완벽 판정·간격·크기·보상">
+  <meta property="og:description" content="고리 간격 공식 · 반지름 8×(1+돌풍 크기) m · 완벽 ±0.45r · 속도 보상 · 콤보 코인 · 19종 가성비 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-gust-ring.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "완벽 돌풍은 정확히 어느 범위인가요?", "acceptedAnswer": {"@type": "Answer", "text": "고리 반지름 r = 8 × (1 + 돌풍 크기) m의 45% 안입니다. 업그레이드가 없으면 ±3.6 m, 돌풍 크기 최대면 ±12.6 m입니다."}}, {"@type": "Question", "name": "고리는 얼마나 자주 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "첫 고리는 60~100 m, 그 다음부터는 (120~200 + 속도×1.2) ÷ (1 + 돌풍 빈도) + 40 m마다입니다. 돌풍 빈도 최대면 80~110 m마다 생깁니다."}}, {"@type": "Question", "name": "완벽 돌풍을 놓치면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "통과만 하고 완벽이 아니면 속도 22 × (1 + 돌풍 세기) × (1 + 속도÷600)만 붙고 연속 횟수가 0이 됩니다. 고리를 아예 벗어나도 연속이 0이 됩니다."}}, {"@type": "Question", "name": "완벽 코인은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "10 × (1 + 콤보 보너스) × min(연속 횟수, 5)입니다. 콤보 보너스가 0이면 10 → 20 → 30 → 40 → 50코인, 5연속부터 50코인으로 상한입니다."}}, {"@type": "Question", "name": "어떤 업그레이드부터 사야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "바람 탭의 돌풍 감각(40코인, +10%씩)과 힘찬 돌풍(104코인, +10%씩)이 가장 쌉니다. 그다음 기류 읽기(703코인, 완벽 보너스 +17.5%)와 넓은 바람(270코인, 돌풍 크기 +9%)입니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 돌풍 고리 완전 분석: 고리 간격·크기·45% 완벽 판정·보상 공식<span class="sub">첫 고리는 60~100 m 앞 · 이후 (120~200 + 속도×1.2)÷(1+돌풍 빈도)+40 m · 반지름 8×(1+돌풍 크기) m · 가운데 45% 안이 완벽 · 보상 (22+18×(1+완벽 보너스))×(1+돌풍 세기)×(1+속도÷600) · 돌풍 관련 업그레이드 19종 가성비 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>종이비행기 날리기에서 “완벽 돌풍”은 운이 아니라 <b>치수로 정해지는 판정</b>입니다. 고리가 언제 어디에 생기는지, 얼마나 크게 생기는지, 어느 범위를 지나야 완벽이 붙는지, 통과하면 속도·코인이 얼마나 붙는지가 모두 앱 번들 1.0 코드에 숫자로 들어 있습니다. 이 페이지는 그 숫자를 그대로 꺼내 <b>돌풍 고리 하나를 끝까지 해부</b>했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#spawn">고리 생성 공식 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(누를 때만 나오는 보상 광고와 4판마다의 전면 광고, 보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="spawn">1. 고리는 어디에, 언제 생기나</h2>
+  <p>비행이 시작되면 첫 고리는 진행 거리 <b>60~100 m</b> 사이에서 무작위로 정해지고(<code>z(60,100) ÷ (1+돌풍 빈도)</code>), 그다음부터는 지금 속도 <code>B</code>를 넣은 아래 간격만큼 띄워 계속 생깁니다.</p>
+  <div class="note"><b>고리 간격 (m) = ( z(120,200) + 속도 × 1.2 ) ÷ (1 + 돌풍 빈도) + 40</b><br>z(a,b)는 a~b 사이의 무작위 값입니다. 즉 돌풍 빈도가 0이면 최소 160 m, 속도가 빠를수록 간격이 넓어집니다.</div>
+  <p>고리의 높이는 <b>그 순간 비행기 고도 O에 무작위 −14~+24 m를 더한 값</b>이고, 화면 위아래 밖으로 나가지 않도록 <b>8~260 m</b>로 잘립니다(<code>j(O+z(-14,24), 8, 260)</code>). 평균적으로 지금 고도보다 <b>조금(+5 m) 위</b>에 생긴다는 뜻이라, 직선으로만 날면 고리 가운데를 맞추기 어렵습니다. 고리는 화면 오른쪽 끝보다 조금 더 먼 곳(화면 폭 ÷ 2.5 px/m + 70 m)까지 미리 만들어 둡니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>돌풍 빈도</th><th>속도 60 m/s</th><th>속도 100 m/s</th><th>속도 200 m/s</th></tr></thead>
+    <tbody>
+      <tr><td>없음</td><td>272~312 m</td><td>320~360 m</td><td>440~480 m</td></tr>
+      <tr><td>+60%</td><td>185~210 m</td><td>215~240 m</td><td>290~315 m</td></tr>
+      <tr><td>+160%</td><td>129~145 m</td><td>148~163 m</td><td>194~209 m</td></tr>
+      <tr><td>+520% (최대)</td><td>77~84 m</td><td>85~92 m</td><td>104~111 m</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>돌풍 빈도를 최대로 올린 <b>+520%</b>(1+돌풍 빈도 = 6.2)라면 간격은 0.6배 남짓으로 줄어 <b>80~110 m마다</b> 고리가 나타납니다. 같은 거리에서 3~4배 많은 고리를 만나는 셈입니다.</p>
+
+  <h2 id="size">2. 반지름 8×(1+돌풍 크기) m, 완벽은 가운데 45%</h2>
+  <p>고리는 세로로 긴 타원입니다. 판정에 쓰는 반지름은 <b>8 × (1 + 돌풍 크기) m</b>이고, 비행기가 고리의 x 위치를 지나는 순간 <b>고도 차이</b>로 통과를 가립니다.</p>
+  <ul>
+    <li><b>통과:</b> |고도 차이| &lt; 반지름 r → 속도가 붙습니다.</li>
+    <li><b>완벽 돌풍:</b> |고도 차이| &lt; r × 0.45 → “완벽 돌풍 x연속!”이 뜨고 코인도 들어옵니다.</li>
+    <li><b>놓침:</b> |고도 차이| ≥ r → 통과 실패와 함께 <b>연속 횟수가 0으로</b> 돌아갑니다.</li>
+  </ul>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>돌풍 크기</th><th>반지름 r</th><th>완벽 범위 (±0.45r)</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>8 m</td><td>±3.6 m</td></tr>
+      <tr><td>+9%</td><td>8.72 m</td><td>±3.92 m</td></tr>
+      <tr><td>+27%</td><td>10.16 m</td><td>±4.57 m</td></tr>
+      <tr><td>+54%</td><td>12.32 m</td><td>±5.54 m</td></tr>
+      <tr><td>+90%</td><td>15.2 m</td><td>±6.84 m</td></tr>
+      <tr><td>+150%</td><td>20 m</td><td>±9 m</td></tr>
+      <tr><td>+250%</td><td>28 m</td><td>±12.6 m</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>돌풍 크기는 코드에서 <b>최대 +250%</b>로 잘립니다(합계 상한 2.5). 그러면 반지름이 <b>28 m</b>, 완벽 범위가 <b>±12.6 m</b>까지 넓어져 사실상 “고리 근처만 지나면 완벽”이 됩니다. 반대로 업그레이드가 없으면 반지름 8 m, 완벽 범위 ±3.6 m뿐입니다.</p>
+
+  <h2 id="reward">3. 통과하면 무엇이 붙나 — 속도와 코인</h2>
+  <p>고리를 지나면 <b>아래쪽 속도를 4 m/s 올리고(위쪽 속도 M += 4)</b>, 앞쪽 속도를 아래 식만큼 더합니다.</p>
+  <div class="note"><b>완벽 돌풍:</b> 속도 += ( 22 + 18 × (1 + 완벽 보너스) ) × (1 + 돌풍 세기) × (1 + 속도 ÷ 600)<br>
+  <b>일반 통과:</b> 속도 += 22 × (1 + 돌풍 세기) × (1 + 속도 ÷ 600)<br>
+  <b>완벽 코인:</b> 10 × (1 + 콤보 보너스) × min(연속 횟수, 5)</div>
+  <p>완벽과 일반의 차이는 <b>18 × (1 + 완벽 보너스)</b>만큼입니다. 완벽 보너스가 0이면 40 대 22로 약 1.8배, 완벽 보너스를 최대 <b>+1,105%</b>까지 올리면 18 × 12.05 = 216.9가 더해져 완벽이 일반의 <b>10배 이상</b>이 됩니다. (1 + 속도 ÷ 600) 항 때문에 속도가 빠를수록 같은 고리에서 받는 속도도 커집니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>완벽 보너스</th><th>돌풍 세기</th><th>완벽 통과 (속도 64 m/s)</th><th>일반 통과 (속도 64 m/s)</th><th>완벽 통과 (속도 400 m/s)</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>+0</td><td>44.3 m/s</td><td>24.3</td><td>66.7</td></tr>
+      <tr><td>2.2</td><td>+1</td><td>176.2 m/s</td><td>48.7</td><td>265.3</td></tr>
+      <tr><td>4.6</td><td>+3</td><td>543.6 m/s</td><td>97.4</td><td>818.7</td></tr>
+      <tr><td>8</td><td>+5</td><td>1,221.8 m/s</td><td>146.1</td><td>1,840.0</td></tr>
+      <tr><td>11.05</td><td>+8.32</td><td>2,464.0 m/s</td><td>226.9</td><td>3,710.9</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>완벽 코인은 연속이 쌓일수록 커지고 <b>5연속에서 상한</b>입니다. 콤보 보너스를 최대(+696%)까지 올리면 1번에 79.6코인, 5연속부터 398코인씩 들어옵니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>콤보 보너스</th><th>코인 배율</th><th>1연속</th><th>2연속</th><th>3연속</th><th>5연속+</th><th>10연속+</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>×1</td><td>10</td><td>20</td><td>30</td><td>50</td><td>50</td></tr>
+      <tr><td>1.8</td><td>×2.8</td><td>28.0</td><td>56.0</td><td>84.0</td><td>140.0</td><td>140.0</td></tr>
+      <tr><td>4.56</td><td>×5.56</td><td>55.6</td><td>111.2</td><td>166.8</td><td>278.0</td><td>278.0</td></tr>
+      <tr><td>6.96</td><td>×7.96</td><td>79.6</td><td>159.2</td><td>238.8</td><td>398.0</td><td>398.0</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="value">4. 돌풍 관련 업그레이드 19종 가성비 순위</h2>
+  <p>돌풍에 관여하는 수치는 네 가지입니다 — <b>돌풍 빈도(gust)</b>, <b>돌풍 세기(gustF)</b>, <b>돌풍 크기(gustR)</b>, <b>완벽 보너스(perf)</b>. 이 네 수치를 올리는 업그레이드는 바람 탭 12종에 부스터 3종(돌풍 세기), 전설 4종(돌풍 크기 2·완벽 보너스 2)을 합쳐 <b>모두 19종</b>입니다. “최대까지 드는 돈 ÷ 최대 상승분”으로 줄 세우면 다음과 같습니다(코인/단위).</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>#</th><th>탭</th><th>이름</th><th>수치</th><th>단계당</th><th>최대 단계</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>바람</td><td>돌풍 감각</td><td>돌풍 빈도</td><td>+10%</td><td>6</td><td>832</td><td>1,387</td></tr>
+      <tr><td>2</td><td>바람</td><td>힘찬 돌풍</td><td>돌풍 세기</td><td>+10%</td><td>8</td><td>5,499</td><td>6,874</td></tr>
+      <tr><td>3</td><td>바람</td><td>기류 읽기</td><td>완벽 보너스</td><td>+17.5%</td><td>6</td><td>16,838</td><td>16,036</td></tr>
+      <tr><td>4</td><td>바람</td><td>넓은 바람</td><td>돌풍 크기</td><td>+9%</td><td>10</td><td>37,013</td><td>41,126</td></tr>
+      <tr><td>5</td><td>부스터</td><td>압축 공기</td><td>돌풍 세기</td><td>+10%</td><td>8</td><td>41,242</td><td>51,552</td></tr>
+      <tr><td>6</td><td>바람</td><td>바람 지도</td><td>돌풍 빈도</td><td>+20%</td><td>8</td><td>119,254</td><td>74,534</td></tr>
+      <tr><td>7</td><td>바람</td><td>회오리</td><td>돌풍 크기</td><td>+15%</td><td>6</td><td>340,326</td><td>378,140</td></tr>
+      <tr><td>8</td><td>바람</td><td>폭풍 예감</td><td>돌풍 세기</td><td>+18%</td><td>10</td><td>863,075</td><td>479,486</td></tr>
+      <tr><td>9</td><td>바람</td><td>태풍 눈</td><td>완벽 보너스</td><td>+27.5%</td><td>8</td><td>2,576,686</td><td>1,171,221</td></tr>
+      <tr><td>10</td><td>전설</td><td>달인의 바람</td><td>완벽 보너스</td><td>+17.5%</td><td>6</td><td>2,104,848</td><td>2,004,617</td></tr>
+      <tr><td>11</td><td>부스터</td><td>증기 엔진</td><td>돌풍 세기</td><td>+18%</td><td>10</td><td>6,472,425</td><td>3,595,792</td></tr>
+      <tr><td>12</td><td>바람</td><td>바람의 노래</td><td>돌풍 세기</td><td>+26%</td><td>6</td><td>6,861,315</td><td>4,398,279</td></tr>
+      <tr><td>13</td><td>바람</td><td>제트 기류</td><td>돌풍 빈도</td><td>+30%</td><td>10</td><td>19,982,167</td><td>6,660,722</td></tr>
+      <tr><td>14</td><td>전설</td><td>비전서</td><td>돌풍 크기</td><td>+12%</td><td>8</td><td>14,906,077</td><td>15,527,164</td></tr>
+      <tr><td>15</td><td>부스터</td><td>반물질 접기</td><td>돌풍 세기</td><td>+26%</td><td>6</td><td>51,459,892</td><td>32,987,110</td></tr>
+      <tr><td>16</td><td>바람</td><td>바람 지배자</td><td>돌풍 크기</td><td>+21%</td><td>8</td><td>55,464,576</td><td>33,014,629</td></tr>
+      <tr><td>17</td><td>바람</td><td>대기 공명</td><td>완벽 보너스</td><td>+37.5%</td><td>10</td><td>460,042,707</td><td>122,678,055</td></tr>
+      <tr><td>18</td><td>전설</td><td>용의 숨결</td><td>돌풍 크기</td><td>+19.5%</td><td>6</td><td>857,664,909</td><td>733,046,931</td></tr>
+      <tr><td>19</td><td>전설</td><td>별의 축복</td><td>완벽 보너스</td><td>+30%</td><td>10</td><td>2,497,765,620</td><td>832,588,540</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><b>상위 5종:</b> 돌풍 감각(1,387), 힘찬 돌풍(6,874), 기류 읽기(16,036), 넓은 바람(41,126), 압축 공기(51,552). <b>하위 5종:</b> 반물질 접기(32,987,110), 바람 지배자(33,014,629), 대기 공명(122,678,055), 용의 숨결(733,046,931), 별의 축복(832,588,540). 초반에는 <b>돌풍 감각(40코인, +10%씩)</b>과 <b>힘찬 돌풍(104코인, +10%씩)</b>이 압도적으로 쌉니다. “고리를 자주 만나게(빈도) → 한 번에 크게(세기) → 완벽 범위를 넓게(크기) → 완벽 보상을 크게(완벽 보너스)” 순서로 올리는 것이 이 표의 순서와 맞습니다.</p>
+
+  <h2 id="cap">5. 다 올리면 어디까지 가나</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>수치</th><th>최대 합계</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr><td>돌풍 빈도</td><td>+520%</td><td>고리 간격 ÷ 6.2 (80~110 m마다)</td></tr>
+      <tr><td>돌풍 세기</td><td>+832%</td><td>속도 보상 ×9.32</td></tr>
+      <tr><td>돌풍 크기</td><td>+250% (상한)</td><td>반지름 28 m, 완벽 ±12.6 m</td></tr>
+      <tr><td>완벽 보너스</td><td>+1,105%</td><td>완벽 속도 보상 18 × 12.05 = 216.9 추가</td></tr>
+      <tr><td>콤보 보너스</td><td>+696%</td><td>완벽 코인 5연속 398코인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>모든 돌풍 업그레이드를 최대로 올리면: 고리는 <b>80~110 m마다</b> 생기고, 반지름은 28 m(완벽 ±12.6 m), 완벽 통과 한 번에 속도가 <b>2,464 m/s(속도 64 m/s 기준)</b> 붙습니다. 여기에 콤보를 최대로 올린 완벽 코인은 5연속부터 <b>398코인</b>입니다. 다만 이 최대 구성은 전설 탭까지 포함하므로, 초반에 노릴 목표는 “바람 탭 12종”입니다.</p>
+
+  <h2 id="tip">6. 실전 팁 다섯 가지</h2>
+  <ol>
+    <li><b>고리는 평균 +5 m 위:</b> 지금 고도보다 조금 높게 생깁니다. 고리가 화면에 들어오면 짧게 탭(날갯짓)으로 위쪽 속도를 올려 맞추고, 아래로 지나칠 때는 0.18초 넘게 눌러 급강하합니다.</li>
+    <li><b>연속이 끊기면 다시 1번부터:</b> 완벽을 놓치거나 고리를 놓치면 연속이 0으로 돌아갑니다. 한 번 놓쳤다면 다음 고리 가운데를 먼저 노리세요.</li>
+    <li><b>완벽 판정 폭은 반지름의 45%:</b> 반지름 8 m(업그레이드 0)이면 완벽은 ±3.6 m입니다. 고리 크기를 올리면 이 폭이 그대로 따라 커집니다.</li>
+    <li><b>배속 x8은 고리에 불리:</b> x8에서는 고리를 지나는 시간이 8분의 1로 줄어듭니다. 고리를 노릴 때는 x1로 두세요.</li>
+    <li><b>속도가 빠를수록 보상도 커진다:</b> (1 + 속도 ÷ 600) 항 때문에, 빠르게 날아가는 고리에서 받는 속도가 더 큽니다. 고리를 연달아 통과하면 그 자체로 다음 고리의 보상이 커집니다.</li>
+  </ol>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>완벽 돌풍은 정확히 어느 범위인가요?</b><br>고리 반지름 r = 8 × (1 + 돌풍 크기) m의 <b>45% 안</b>입니다. 업그레이드가 없으면 ±3.6 m, 돌풍 크기 최대면 ±12.6 m입니다.</p>
+  <p><b>고리는 얼마나 자주 나오나요?</b><br>첫 고리는 60~100 m, 그 다음부터는 (120~200 + 속도×1.2) ÷ (1 + 돌풍 빈도) + 40 m마다입니다. 돌풍 빈도 최대면 80~110 m마다 생깁니다.</p>
+  <p><b>완벽 돌풍을 놓치면 어떻게 되나요?</b><br>통과만 하고 완벽이 아니면 속도 22 × (1 + 돌풍 세기) × (1 + 속도÷600)만 붙고 연속 횟수가 0이 됩니다. 고리를 아예 벗어나도 연속이 0이 됩니다.</p>
+  <p><b>완벽 코인은 얼마인가요?</b><br>10 × (1 + 콤보 보너스) × min(연속 횟수, 5)입니다. 콤보 보너스가 0이면 10 → 20 → 30 → 40 → 50코인, 5연속부터 50코인으로 상한입니다.</p>
+  <p><b>어떤 업그레이드부터 사야 하나요?</b><br>바람 탭의 돌풍 감각(40코인, +10%)과 힘찬 돌풍(104코인, +10%)이 가장 쌉니다. 그다음 기류 읽기(703코인, 완벽 보너스 +17.5%)와 넓은 바람(270코인, 돌풍 크기 +9%)입니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-controls.html">비행 조작 가이드</a> · <a href="skywing-ko-goldzone.html">황금 구간 극한 투자</a> · <a href="skywing-ko-kingcoin.html">왕코인 사냥 가이드</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 돌풍 고리 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 29일</span>
+  </div>
+</div>
+</body>
+</html>

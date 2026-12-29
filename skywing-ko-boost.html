@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 부스트 출발 ×1.3의 값 — 출발 속도 30%와 각도별 시뮬레이션 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 부스트 출발 분석: [광고 보고 부스트 출발]은 출발 속도 N에 ×1.3을 곱한다. 업그레이드 0·21° 시뮬 846 m → 1,402 m(+556 m), 던지기 속도 +200%면 +1,688 m, 완벽한 던지기 ×1.25·게이지 계수와 곱으로 겹친다. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-boost.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-boost.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 부스트 출발 ×1.3의 값 — 출발 속도 30%와 각도별 시뮬레이션">
+  <meta property="og:description" content="부스트 출발 ×1.3 · 출발 속도 공식 · 21° 846→1,402 m · 각도별 표 · 완벽 1.25와 곱 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-boost.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "부스트 출발은 얼마나 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 속도가 ×1.3이 됩니다. 업그레이드 0·21° 완벽한 던지기 시뮬레이션에서 846.0 m → 1,402.3 m(+556.3 m)였습니다."}}, {"@type": "Question", "name": "부스트는 몇 번까지 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "던지기 한 번에 한 번입니다. 부스트를 준비해 던지면 다음 던지기 화면에서 다시 “광고 보고 부스트 출발”로 돌아옵니다. 중복으로 겹칠 수는 없습니다."}}, {"@type": "Question", "name": "어느 각도에서 가장 좋나요?", "acceptedAnswer": {"@type": "Answer", "text": "업그레이드 0에서는 부스트 전후 모두 21° 부근이 가장 멉니다(846.0 → 1,402.3 m). 각도 15~70° 어디서도 63% 이상 늘어납니다."}}, {"@type": "Question", "name": "후반에는 부스트가 약해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "비율은 줄지만 거리 증가분은 오히려 커집니다. 던지기 속도 +200%에서 21° 기준 4,578 m → 6,266 m(+1,688 m)였습니다."}}, {"@type": "Question", "name": "부스트가 상한(300 m/s)에 걸리나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 속도는 최대 99.8 × (1+던지기 속도) m/s로, 상한 300 × (1+던지기 속도)의 3분의 1 수준입니다. 출발 순간에 상한에 걸리지는 않습니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 “광고 보고 부스트 출발” ×1.3의 값: 출발 속도에만 붙는 30% 배율<span class="sub">던지기 직전 [광고 보고 부스트 출발] → [부스트 준비 완료 (속도 +30%)] · 출발 속도 공식 64×(1+던지기 속도)×(1+0.03×별)×(0.6+0.4×게이지)×완벽 1.25×부스트 1.3 · 시뮬레이션: 업그레이드 0·21°에서 846 m → 1,402 m (+556 m) · 던지기 속도를 올릴수록 이득 비율은 줄어든다 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>던지기 화면의 <b>[광고 보고 부스트 출발]</b> 버튼을 누르면 광고가 끝난 뒤 <b>“부스트 준비 완료 (속도 +30%)”</b>로 바뀝니다. 이 부스트가 정확히 어디에 얼마나 붙는지, 그리고 각도·업그레이드에 따라 값어치가 어떻게 달라지는지 앱 번들 1.0의 공식과 시뮬레이션으로 계산했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#sim">각도별 시뮬레이션 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(누를 때만 나오는 보상 광고와 4판마다의 전면 광고, 보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="where">1. 부스트는 “출발 속도”에만 ×1.3으로 붙는다</h2>
+  <p>던지기 순간의 출발 속도 N은 아래 다섯 항을 모두 곱해 정해집니다. 부스트는 그중 맨 끝의 <b>1.3</b>입니다.</p>
+  <div class="note"><b>출발 속도 N = 64 × (1 + 던지기 속도) × (1 + 0.03 × 별) × (0.6 + 0.4 × 게이지) × 완벽(1.25) × 부스트(1.3)</b><br>그 뒤 각도 θ로 <b>앞쪽 속도 = N × cos θ, 위쪽 속도 = N × sin θ</b>를 정해 날아갑니다.</div>
+  <ul>
+    <li><b>던지기 한 번에 한 번:</b> 부스트를 준비한 뒤 던지면 다음 던지기 화면에서 다시 “광고 보고 부스트 출발”로 돌아옵니다. 중복으로 겹쳐 쓸 수는 없습니다.</li>
+    <li><b>게이지·완벽과 곱해집니다:</b> 게이지 계수(0.6+0.4×게이지)와 완벽 1.25, 별 보너스, 던지기 속도 모두와 곱셈이라 어느 것과 겹쳐도 손해가 없습니다.</li>
+    <li><b>비행 중 속도가 아니라 출발 속도:</b> 비행 중의 양력·항력·상한(300×(1+던지기 속도)×(1+급강하×2))에는 부스트가 직접 붙지 않습니다. 다만 출발 속도가 커진 만큼 비행 내내 속도가 높게 유지됩니다.</li>
+  </ul>
+
+  <h2 id="sim">2. 각도별 시뮬레이션 — 21°에서 846 m → 1,402 m</h2>
+  <p>번들 1.0의 비행 공식을 그대로 옮겨(dt 1/120초, 돌풍 고리·새·코인 제외, 게이지 0.82 완벽한 던지기, 업그레이드 0) 계산한 결과입니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>각도</th><th>부스트 없음 (m)</th><th>부스트 ×1.3 (m)</th><th>증가 (m)</th><th>증가율</th><th>비행 시간</th></tr></thead>
+    <tbody>
+      <tr><td>15</td><td>832.4</td><td>1,391.1</td><td>+558.7</td><td>+67.1%</td><td>14.92초 → 21.61초</td></tr>
+      <tr><td>21</td><td>846.0</td><td>1,402.3</td><td>+556.3</td><td>+65.8%</td><td>15.77초 → 22.68초</td></tr>
+      <tr><td>25</td><td>840.5</td><td>1,391.5</td><td>+551.0</td><td>+65.6%</td><td>16.12초 → 23.17초</td></tr>
+      <tr><td>30</td><td>819.7</td><td>1,358.6</td><td>+538.9</td><td>+65.7%</td><td>16.37초 → 23.53초</td></tr>
+      <tr><td>40</td><td>739.9</td><td>1,231.9</td><td>+492.0</td><td>+66.5%</td><td>16.35초 → 23.40초</td></tr>
+      <tr><td>50</td><td>620.6</td><td>1,027.7</td><td>+407.1</td><td>+65.6%</td><td>15.75초 → 22.05초</td></tr>
+      <tr><td>60</td><td>477.3</td><td>785.7</td><td>+308.4</td><td>+64.6%</td><td>14.75초 → 20.12초</td></tr>
+      <tr><td>70</td><td>325.5</td><td>532.0</td><td>+206.5</td><td>+63.4%</td><td>13.52초 → 17.89초</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>업그레이드가 없을 때 가장 멀리 가는 각도는 부스트 전후 모두 <b>21° 부근</b>이고, 부스트를 켜면 기록이 <b>846.0 m → 1,402.3 m(+556.3 m, +65.8%)</b>로 늘어납니다. 비행 시간도 15.77초 → 22.68초로 길어집니다. 각도 70°처럼 위로 던지는 각도에서는 +206.5 m(+63.4%)로 이득이 조금 줄지만, 어느 각도에서도 <b>60% 이상</b> 늘어납니다.</p>
+
+  <h2 id="pow">3. 던지기 속도를 올릴수록 이득 비율은 줄어든다</h2>
+  <p>부스트 ×1.3은 출발 속도에 곱해지지만, 거리는 속도의 제곱에 가깝게 늘기 때문에 “출발 속도 +30%”가 “거리 +30%”가 아닙니다. 반대로 다른 업그레이드가 커지면 부스트가 차지하는 몫은 줄어듭니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>던지기 속도</th><th>부스트 없음 (m)</th><th>부스트 ×1.3 (m)</th><th>증가 (m)</th><th>증가율</th><th>비행 시간</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>846.0</td><td>1,402.3</td><td>+556.3</td><td>+65.8%</td><td>15.77초 → 22.68초</td></tr>
+      <tr><td>+50%</td><td>1,773.6</td><td>2,612.6</td><td>+839.0</td><td>+47.3%</td><td>26.50초 → 33.53초</td></tr>
+      <tr><td>+100%</td><td>2,706.1</td><td>3,828.8</td><td>+1,122.7</td><td>+41.5%</td><td>34.22초 → 41.30초</td></tr>
+      <tr><td>+200%</td><td>4,578.4</td><td>6,266.5</td><td>+1,688.1</td><td>+36.9%</td><td>45.18초 → 52.33초</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>21° 기준으로 <b>던지기 속도가 0이면 +65.8%</b>(+556 m), <b>+50%면 +47.3%</b>, <b>+100%면 +41.5%</b>, <b>+200%면 +36.9%</b>(+1,688 m)입니다. 초반일수록 부스트의 값어치가 크고, 후반에도 여전히 수백~천 m를 더해 줍니다.</p>
+
+  <h2 id="compare">4. 다른 배율과 비교</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>요소</th><th>배율</th><th>어디에 붙나</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td>부스트 출발</td><td>×1.3</td><td>출발 속도 N</td><td>던지기 전 광고 1회, 던지기마다 1번</td></tr>
+      <tr><td>완벽한 던지기</td><td>×1.25</td><td>출발 속도 N</td><td>|게이지−0.82| &lt; 0.08일 때</td></tr>
+      <tr><td>게이지 계수</td><td>0.6 ~ 1.0</td><td>출발 속도 N</td><td>게이지 0.90이면 0.96, 0.60이면 0.84</td></tr>
+      <tr><td>별 보너스</td><td>×(1+0.03×별)</td><td>출발 속도 N</td><td>별 10개면 ×1.30</td></tr>
+      <tr><td>던지기 속도</td><td>×(1+던지기 속도)</td><td>출발 속도 N · 상한</td><td>영구 업그레이드</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>부스트 ×1.3은 <b>완벽한 던지기 ×1.25보다도 큰 배율</b>입니다. 게이지 0.82 완벽과 부스트를 함께 쓰면 출발 속도가 <b>0.928 × 1.25 × 1.3 = 1.508배</b>(게이지 계수·완벽·부스트만)가 됩니다. 게이지가 낮아 완벽을 놓친 판(게이지 0.60, ×1.0)에서도 부스트를 켜면 0.84×1.3=1.092로, 부스트가 실수를 꽤 메워 줍니다.</p>
+
+  <h2 id="worth">5. 광고 1회의 값어치 — 언제 켜면 좋은가</h2>
+  <ul>
+    <li><b>첫 판·기록 도전:</b> 업그레이드가 적을수록 이득이 큽니다(21°, +556 m). 최고 기록을 노리는 판, 미션 “한 번에 ○ m 날기”를 노리는 판에서 먼저 켜세요.</li>
+    <li><b>별 문턱 근처:</b> 별은 최고 기록으로 정해집니다(별 = ⌊√(기록÷1,000)×3⌋). 문턱(111.2 m, 1,000 m 등)을 조금 못 미친 판에서 부스트 한 번이 별을 바꿉니다.</li>
+    <li><b>광고를 보기 싫은 날:</b> 부스트는 강제가 아닙니다. 결과 화면의 보상 광고(왕코인 ×2·×3, 코인 +50%)처럼 “누를 때만” 나오고, 보지 않아도 진행에 문제가 없습니다.</li>
+    <li><b>광고가 안 불러와질 때:</b> 번들 1.0에는 “광고를 불러오지 못했어요. 잠시 후 다시 시도해 주세요” 안내가 있습니다. 신호가 약하면 부스트 없이 던지면 됩니다.</li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>부스트 출발은 얼마나 오르나요?</b><br>출발 속도가 ×1.3이 됩니다. 업그레이드 0·21° 완벽한 던지기 시뮬레이션에서 846.0 m → 1,402.3 m(+556.3 m)였습니다.</p>
+  <p><b>부스트는 몇 번까지 쓸 수 있나요?</b><br>던지기 한 번에 한 번입니다. 부스트를 준비해 던지면 다음 던지기 화면에서 다시 “광고 보고 부스트 출발”로 돌아옵니다. 중복으로 겹칠 수는 없습니다.</p>
+  <p><b>어느 각도에서 가장 좋나요?</b><br>업그레이드 0에서는 부스트 전후 모두 21° 부근이 가장 멉니다(846.0 → 1,402.3 m). 각도 15~70° 어디서도 63% 이상 늘어납니다.</p>
+  <p><b>후반에는 부스트가 약해지나요?</b><br>비율은 줄지만 거리 증가분은 오히려 커집니다. 던지기 속도 +200%에서 21° 기준 4,578 m → 6,266 m(+1,688 m)였습니다.</p>
+  <p><b>부스트가 상한(300 m/s)에 걸리나요?</b><br>출발 속도는 최대 99.8 × (1+던지기 속도) m/s로, 상한 300 × (1+던지기 속도)의 3분의 1 수준입니다. 출발 순간에 상한에 걸리지는 않습니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-distance.html">장거리 비행 전략</a> · <a href="skywing-ko-speedcap.html">속도 상한 분석</a> · <a href="skywing-ko-112m.html">첫 환생 최단 루트</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 부스트 출발 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값과 같은 공식으로 계산한 시뮬레이션 값(21° 등, dt 1/120초, 돌풍 고리·새·코인 제외)이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 29일</span>
+  </div>
+</div>
+</body>
+</html>

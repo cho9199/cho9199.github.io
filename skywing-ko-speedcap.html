@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 속도 상한 분석 — 300×(1+던지기 속도)×(1+급강하×2), 급강하·공기저항·속도 유지 조합 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 속도 상한 분석: 상한 = 300×(1+던지기 속도)×(1+급강하 가속×2), 초과분은 초당 80% 비율로 감소, 급강하 가속 10종(하강 속도를 0.15+급강하 배로 전진 속도로), 공기저항 감소 10종·속도 유지 7종(둘 다 90% 상한), 상한 최소 비용 사다리. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-speedcap.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-speedcap.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 속도 상한 분석 — 300×(1+던지기 속도)×(1+급강하×2)">
+  <meta property="og:description" content="속도 상한 공식 · 초당 80% 수렴 · 급강하 10종 · 공기저항 10종 · 속도 유지 7종 · 상한 최소 비용 사다리 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-speedcap.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "속도 상한은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "300 × (1 + 던지기 속도) × (1 + 급강하 가속 × 2)입니다. 업그레이드가 없으면 300 m/s, 급강하 가속 최대면 5,748 m/s, 던지기 속도까지 최대면 108,350 m/s입니다."}}, {"@type": "Question", "name": "상한을 넘으면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "넘은 만큼의 80%를 1초에 줄이는 비율로 상한 쪽으로 당겨집니다. 차이의 90%를 줄이는 데 2.88초가 걸립니다."}}, {"@type": "Question", "name": "급강하는 어떻게 작동하나요?", "acceptedAnswer": {"@type": "Answer", "text": "0.18초 넘게 누르면 아래쪽 가속도 −24 m/s²가 더해지고, 하강 중에는 (−M) × (0.15 + 급강하 가속)만큼 앞쪽 속도가 매초 붙습니다. 급강하 가속은 상한도 (1 + 2×급강하 가속)배로 올립니다."}}, {"@type": "Question", "name": "공기저항 감소와 속도 유지는 얼마나 올려야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "둘 다 90%에서 잘립니다. 기본 초당 4% 감소가 둘 다 90%면 초당 0.04%까지 줄어듭니다. 합계가 90%를 넘기면 더 살 필요가 없습니다."}}, {"@type": "Question", "name": "상한을 올리는 데 얼마나 드나요?", "acceptedAnswer": {"@type": "Answer", "text": "탐욕 계산으로 상한 600(2배)에 3,893코인, 900(3배)에 23,143코인, 1,238(4배)에 71,521코인입니다. 최대로 올리려면 수십억 코인이 듭니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 속도 상한 완전 분석: 300×(1+던지기 속도)×(1+급강하×2)와 급강하·공기저항·속도 유지 조합<span class="sub">비행기 속도가 이 선을 넘으면 초당 80% 비율로 상한까지 끌려 내려온다 · 상한 = 300 × (1 + 던지기 속도) × (1 + 급강하 가속 × 2) · 급강하 10종·공기저항 감소 10종(상한 90%)·속도 유지 7종(상한 90%) · 상한을 올리는 최소 비용 사다리 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>종이비행기의 비행 코드에는 <b>딱 한 줄짜리 속도 상한</b>이 숨어 있습니다. 이 상한은 “던지기 속도”와 “급강하 가속” 두 수치에만 걸려 있고, 급강하는 상한을 <b>두 배로</b> 올려 주기 때문에 후반 속도 설계의 중심이 됩니다. 이 페이지는 앱 번들 1.0의 비행 루프에서 상한·급강하·공기저항·속도 유지의 공식을 그대로 꺼내, <b>상한이 걸리는 구간</b>과 <b>상한을 올리는 최소 비용</b>을 계산했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#ladder">상한 최소 비용 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(누를 때만 나오는 보상 광고와 4판마다의 전면 광고, 보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="cap">1. 속도 상한은 한 줄이다</h2>
+  <div class="note"><b>상한 J = 300 × (1 + 던지기 속도) × (1 + 급강하 가속 × 2)</b><br>
+  매 프레임: <code>B -= max(0, B − J) × 0.8 × dt</code> → 속도 B가 상한 J를 넘으면, 넘은 만큼의 <b>80%를 1초에</b> 줄입니다.</div>
+  <p>상한을 넘은 속도는 곧바로 잘리지 않고 <b>지수적으로</b> 상한에 가까워집니다. 상한과의 차이가 0.8/초의 비율로 줄어들어, 차이의 50%를 줄이는 데 0.87초, 90%를 줄이는 데 2.88초가 걸립니다. 그래서 “상한을 넘겨도 순간적으로는 조금 더 빠르게” 날 수 있지만, 돌풍·부스트로 받은 추가 속도는 몇 초 안에 상한 안으로 흡수됩니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상한과의 차이</th><th>줄어드는 시간</th></tr></thead>
+    <tbody>
+      <tr><td>50%</td><td>0.87초</td></tr>
+      <tr><td>75%</td><td>1.73초</td></tr>
+      <tr><td>90%</td><td>2.88초</td></tr>
+      <tr><td>99%</td><td>5.76초</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>업그레이드가 없을 때의 출발 속도는 최대 <code>64 × 1.0 × (0.6+0.4×0.90) × 1.25 × 1.3 = 99.8 m/s</code>(부스트 포함)라서 상한 300 m/s와는 거리가 멉니다. 출발 속도 공식의 계수 64 × 0.96 × 1.25 × 1.3을 모두 곱하면 <b>99.84 × (1 + 던지기 속도)</b>이고, 이를 각도 21°(cos ≈ 0.934)에서 보면 <b>93.2 × (1 + 던지기 속도)</b>입니다. 반면 상한은 <b>300 × (1 + 던지기 속도)</b> 이상이므로, <b>출발 속도만으로는 던지기 속도를 최대(+1,785%%)까지 올려도 상한에 닿지 않습니다</b>(1,698 m/s 대 5,655 m/s). 상한이 실제로 걸리는 것은 아래 6장처럼 <b>돌풍 보상이 (1 + 속도÷600) 항으로 불어날 때</b>입니다.</p>
+
+  <h2 id="table">2. 상한 표 — 던지기 속도와 급강하 가속</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>던지기 속도 ↓ / 급강하 →</th><th>0%</th><th>+50%</th><th>+100%</th><th>+200%</th><th>+908% (최대)</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>300</td><td>600</td><td>900</td><td>1,500</td><td>5,748</td></tr>
+      <tr><td>+50%</td><td>450</td><td>900</td><td>1,350</td><td>2,250</td><td>8,622</td></tr>
+      <tr><td>+100%</td><td>600</td><td>1,200</td><td>1,800</td><td>3,000</td><td>11,496</td></tr>
+      <tr><td>+200%</td><td>900</td><td>1,800</td><td>2,700</td><td>4,500</td><td>17,244</td></tr>
+      <tr><td>+300%</td><td>1,200</td><td>2,400</td><td>3,600</td><td>6,000</td><td>22,992</td></tr>
+      <tr><td>+1785%</td><td>5,655</td><td>11,310</td><td>16,965</td><td>28,275</td><td>108,350</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>표에서 보듯 <b>급강하 가속 1.0(+100%)은 상한을 3배</b>로 올립니다(300 → 900). 같은 값어치를 던지기 속도로 내려면 +200%가 필요하니, 상한을 올리는 데는 급강하가 두 배 효율입니다. 던지기 속도 최대 +1,785%와 급강하 최대 +908%를 모두 올리면 상한은 <b>108,350 m/s</b>까지 올라갑니다.</p>
+
+  <h2 id="dive">3. 급강하 가속 10종 — 속도를 “아래에서 앞으로” 바꾸는 장치</h2>
+  <p>비행 중 <b>0.18초 넘게 누르고 있으면</b> 아래쪽 가속도가 <b>−24 m/s²</b> 더해집니다(급강하). 그리고 아래쪽 속도 M이 음수(하강)일 때, 그 속도의 일부를 앞쪽 속도로 바꿉니다.</p>
+  <div class="note"><b>하강 중: B += (−M) × (0.15 + 급강하 가속) × dt</b><br>급강하 가속이 0이면 하강 속도의 15%/초가 앞쪽 속도로 붙고, 최대(+908%)면 <b>923%/초</b>가 붙습니다.</div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>속도</td><td>급강하 훈련</td><td>+5%</td><td>8</td><td>208</td><td>10,997</td><td>27,492</td></tr>
+      <tr><td>속도</td><td>음속 돌파</td><td>+9%</td><td>10</td><td>9,505</td><td>1,725,968</td><td>1,917,742</td></tr>
+      <tr><td>속도</td><td>광속 접기</td><td>+13%</td><td>6</td><td>434,360</td><td>13,722,629</td><td>17,593,114</td></tr>
+      <tr><td>고도</td><td>상승 기류</td><td>+6%</td><td>10</td><td>3,380</td><td>463,344</td><td>772,240</td></tr>
+      <tr><td>고도</td><td>성층권 진입</td><td>+9%</td><td>10</td><td>59,407</td><td>10,787,437</td><td>11,986,041</td></tr>
+      <tr><td>고도</td><td>중간권 항법</td><td>+12%</td><td>10</td><td>1,044,135</td><td>249,776,491</td><td>208,147,076</td></tr>
+      <tr><td>고도</td><td>궤도 진입</td><td>+15%</td><td>10</td><td>18,351,722</td><td>5,750,532,906</td><td>3,833,688,604</td></tr>
+      <tr><td>부스터</td><td>태엽 모터</td><td>+7%</td><td>6</td><td>5,273</td><td>126,296</td><td>300,705</td></tr>
+      <tr><td>부스터</td><td>이온 엔진</td><td>+11%</td><td>8</td><td>240,954</td><td>19,325,267</td><td>21,960,531</td></tr>
+      <tr><td>부스터</td><td>특이점 엔진</td><td>+15%</td><td>10</td><td>11,011,033</td><td>3,450,319,681</td><td>2,300,213,121</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>급강하 가속의 최대 합계는 <b>+908%</b>이고, 이 하나로 <b>상한은 19.16배</b>(300 → 5,748 m/s), <b>하강→전진 전환은 9.23배</b>가 됩니다. 그래서 급강하는 “아래로 피하는 조작”이면서 동시에 “앞으로 가속하는 조작”입니다. 단, 급강하는 아래쪽 가속도 −24 m/s²를 더하므로 높이를 많이 잃습니다.</p>
+
+  <h2 id="drag">4. 공기저항 감소 10종과 속도 유지 7종 — 둘 다 상한 90%</h2>
+  <div class="note"><b>매 프레임: B -= B × 0.04 × (1 − 공기저항 감소) × (1 − 속도 유지) × dt</b><br>기본은 초당 4%의 속도가 줄고, 두 수치 모두 <b>최대 90%</b>에서 잘립니다. 둘 다 90%면 0.04 × 0.1 × 0.1 = <b>초당 0.04%</b>만 줄어듭니다(속도가 1/e로 줄어드는 시간 25초 → 2,500초).</div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>날개</td><td>매끈한 종이</td><td>+3%</td><td>10</td><td>203</td><td>27,828</td><td>92,760</td></tr>
+      <tr><td>날개</td><td>가벼운 클립</td><td>+4.5%</td><td>10</td><td>3,564</td><td>647,169</td><td>1,438,153</td></tr>
+      <tr><td>날개</td><td>진화</td><td>+6%</td><td>10</td><td>62,648</td><td>14,986,566</td><td>24,977,610</td></tr>
+      <tr><td>날개</td><td>용의 날개</td><td>+7.5%</td><td>10</td><td>1,101,103</td><td>345,031,873</td><td>460,042,497</td></tr>
+      <tr><td>속도</td><td>매끈한 표면</td><td>+2%</td><td>6</td><td>80</td><td>1,663</td><td>13,858</td></tr>
+      <tr><td>속도</td><td>공기 칼날</td><td>+4%</td><td>8</td><td>3,656</td><td>238,509</td><td>745,341</td></tr>
+      <tr><td>속도</td><td>플라즈마 잉크</td><td>+6%</td><td>10</td><td>167,062</td><td>39,964,335</td><td>66,607,225</td></tr>
+      <tr><td>우주</td><td>태양풍</td><td>+3%</td><td>10</td><td>135,200</td><td>18,533,719</td><td>61,779,063</td></tr>
+      <tr><td>우주</td><td>목성 스윙바이</td><td>+5%</td><td>6</td><td>6,178,316</td><td>170,157,702</td><td>567,192,340</td></tr>
+      <tr><td>우주</td><td>블랙홀 슬링샷</td><td>+7%</td><td>8</td><td>282,334,191</td><td>27,732,305,923</td><td>49,521,974,862</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>날개</td><td>두꺼운 종이</td><td>+2.5%</td><td>8</td><td>78</td><td>4,124</td><td>20,620</td></tr>
+      <tr><td>날개</td><td>코팅 종이</td><td>+4%</td><td>8</td><td>1,371</td><td>89,442</td><td>279,506</td></tr>
+      <tr><td>날개</td><td>탄소 종이</td><td>+5.5%</td><td>8</td><td>24,095</td><td>1,932,495</td><td>4,392,034</td></tr>
+      <tr><td>날개</td><td>은빛 날개</td><td>+7%</td><td>8</td><td>423,501</td><td>41,598,432</td><td>74,282,914</td></tr>
+      <tr><td>속도</td><td>초음속 접기</td><td>+3.5%</td><td>6</td><td>1,406</td><td>33,676</td><td>160,362</td></tr>
+      <tr><td>속도</td><td>제트 노즐</td><td>+5.5%</td><td>8</td><td>64,254</td><td>5,153,373</td><td>11,712,211</td></tr>
+      <tr><td>속도</td><td>마하 날개</td><td>+7.5%</td><td>10</td><td>2,936,276</td><td>920,085,417</td><td>1,226,780,556</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>공기저항 감소 10종 합계의 최대 상승분은 +430%지만 코드에서 <b>90%로 잘립니다</b>. 속도 유지 7종도 합계 +292%지만 <b>90%로 잘립니다</b>. 그래서 각각 90%를 넘기면 더 살 필요가 없습니다. “가장 싼 상한 도달 경로”를 탐욕 계산(가격 ÷ 상승분이 싼 단계부터, 앞 단계 순서를 지켜)으로 찾으면 — 공기저항 90%까지 <b>214,969코인(28단계, 마지막 공기 칼날 6단계 35,999코인)</b>, 속도 유지 90%까지 <b>319,913코인(26단계, 마지막 탄소 종이 3단계 64,806코인)</b>입니다.</p>
+
+  <h2 id="ladder">5. 상한을 올리는 최소 비용 사다리</h2>
+  <p>상한 = 300 × (1 + 던지기 속도) × (1 + 급강하 가속×2)이므로, 상한을 올리는 재료는 <b>던지기 속도 21종(+p)</b>과 <b>급강하 가속 10종(+2p)</b>입니다. 두 묶음의 단계를 “가격 ÷ 상한 증가분”이 싼 순서로, 각 항목의 앞 단계 순서를 지키며 하나씩 채운 결과입니다(탐욕 근사).</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>상한 배수</th><th>상한 (m/s)</th><th>누적 코인</th><th>채운 단계 수</th><th>마지막에 오른 단계</th></tr></thead>
+    <tbody>
+      <tr><td>×1.25</td><td>375</td><td>264</td><td>5</td><td>힘찬 팔 5단계 (101코인)</td></tr>
+      <tr><td>×1.5</td><td>450</td><td>940</td><td>8</td><td>급강하 훈련 2단계 (316코인)</td></tr>
+      <tr><td>×2</td><td>600</td><td>3,893</td><td>14</td><td>급강하 훈련 4단계 (730코인)</td></tr>
+      <tr><td>×3.06</td><td>917</td><td>23,143</td><td>27</td><td>상승 기류 1단계 (3,380코인)</td></tr>
+      <tr><td>×4.12</td><td>1,238</td><td>71,521</td><td>37</td><td>태엽 모터 2단계 (8,226코인)</td></tr>
+      <tr><td>×6.11</td><td>1,834</td><td>302,283</td><td>56</td><td>가속 페달 1단계 (24,713코인)</td></tr>
+      <tr><td>×11.02</td><td>3,306</td><td>3,376,731</td><td>98</td><td>가속 페달 5단계 (170,210코인)</td></tr>
+      <tr><td>×21.1</td><td>6,331</td><td>107,387,647</td><td>160</td><td>소행성대 2단계 (3,802,040코인)</td></tr>
+      <tr><td>×31.05</td><td>9,314</td><td>2,281,484,819</td><td>216</td><td>태초의 종이 2단계 (119,992,032코인)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>초반 상한은 코인이 아주 적게 듭니다. 상한을 2배(600)로 올리는 데 <b>3,893코인</b>, 3배(900)로는 <b>약 2.3만 코인</b>, 4배(1,238)는 <b>7.1만 코인</b>이면 됩니다. 반대로 상한을 10배(3,306) 이상으로 올리려면 수백만 코인이 필요해집니다. 초반에는 급강하 훈련(208코인, +5%씩·상한은 2배로 계산)과 상승 기류(3,380코인, +6%씩)가 상한 가성비의 중심입니다.</p>
+
+  <h2 id="sim">6. 시뮬레이션으로 본 상한 — “돌풍이 걸면 상한이 걸린다”</h2>
+  <p>번들 1.0의 비행 공식을 그대로 옮겨(dt 1/120초, 돌풍 고리·새·코인 제외, 21° 완벽한 던지기) 계산한 결과입니다.</p>
+  <ul>
+    <li><b>돌풍이 없으면 상한은 걸리지 않습니다:</b> 업그레이드 0의 최고 속도는 69.3 m/s(상한 300), 던지기 속도 최대(+1,785%%)에서는 1,306.5 m/s(상한 5,655), 급강하 가속 최대(+908%%)에서 0.2초부터 계속 급강하해도 361.0 m/s(상한 5,748)였습니다.</li>
+    <li><b>돌풍 고리를 모두 완벽하게 통과한다고 가정하면</b>(고리마다 위쪽 속도 +4 포함), 완벽 보상 +105%%·돌풍 세기 +80%%·돌풍 빈도 +60%%만 올려도 속도가 단숨에 상한 300을 넘어 <b>2.29초</b>에 상한이 걸리고, 이후 180초 가운데 177초를 상한 상태로 날았습니다(최고 속도 553.4 m/s, 고리 146개).</li>
+    <li><b>상한을 올리면 그만큼 더 빨라집니다:</b> 같은 구성에서 던지기 속도 +100%%(상한 600)를 더하면 최고 속도 1,216.3 m/s, 급강하 가속 +100%%(상한 900)를 더하면 1,709.5 m/s까지 올라갔습니다.</li>
+  </ul>
+  <p>정리하면, <b>돌풍 위주의 초반 구성에서는 상한 300 m/s가 가장 먼저 닿는 벽</b>이고, 그 벽을 올리는 가장 싼 재료는 급강하 가속(상한 ×(1+2×급강하))과 던지기 속도입니다. 단, 위 수치는 “모든 고리를 완벽하게 통과한다”는 가정을 넣은 이론 시뮬레이션이라 실제 플레이와는 차이가 있습니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>속도 상한은 얼마인가요?</b><br>300 × (1 + 던지기 속도) × (1 + 급강하 가속 × 2)입니다. 업그레이드가 없으면 300 m/s, 급강하 가속 최대면 5,748 m/s, 던지기 속도까지 최대면 108,350 m/s입니다.</p>
+  <p><b>상한을 넘으면 어떻게 되나요?</b><br>넘은 만큼의 80%를 1초에 줄이는 비율로 상한 쪽으로 당겨집니다. 차이의 90%를 줄이는 데 2.88초가 걸립니다.</p>
+  <p><b>급강하는 어떻게 작동하나요?</b><br>0.18초 넘게 누르면 아래쪽 가속도 −24 m/s²가 더해지고, 하강 중에는 (−M) × (0.15 + 급강하 가속)만큼 앞쪽 속도가 매초 붙습니다. 급강하 가속은 상한도 (1 + 2×급강하 가속)배로 올립니다.</p>
+  <p><b>공기저항 감소와 속도 유지는 얼마나 올려야 하나요?</b><br>둘 다 90%에서 잘립니다. 기본 초당 4% 감소가 둘 다 90%면 초당 0.04%까지 줄어듭니다. 합계가 90%를 넘기면 더 살 필요가 없습니다.</p>
+  <p><b>상한을 올리는 데 얼마나 드나요?</b><br>탐욕 계산으로 상한 600(2배)에 3,893코인, 900(3배)에 23,143코인, 1,238(4배)에 71,521코인입니다. 최대로 올리려면 수십억 코인이 듭니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-distance.html">장거리 비행 전략</a> · <a href="skywing-ko-boost.html">부스트 출발 ×1.3의 값</a> · <a href="skywing-ko-goldzone.html">황금 구간 극한 투자</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 속도 상한 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값과 같은 공식으로 계산한 시뮬레이션 값이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 29일</span>
+  </div>
+</div>
+</body>
+</html>

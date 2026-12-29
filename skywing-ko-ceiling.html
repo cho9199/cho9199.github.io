@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 고도와 양력의 천장 — 500×(1+고도 한계)×활공력÷(1+활공력) 공식과 3종 업그레이드 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 양력·고도 공식: pe = max(0.15, 1 − 고도 ÷ (500×(1+고도 한계))), 양력 = min(0.14×(1+활공력)×min(속도,70)×pe, 14), 실효 천장 = 500×(1+고도 한계)×활공력÷(1+활공력). 활공력 19종·고도 한계 10종·시작 높이 4종 가격표와 시뮬레이션. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-ceiling.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-ceiling.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 고도와 양력의 천장 — 공식과 활공력·고도 한계·시작 높이">
+  <meta property="og:description" content="양력 공식 pe · 실효 천장 공식 · 활공력 19종 · 고도 한계 10종 · 시작 높이 4종 · 시뮬 표 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-ceiling.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "고도가 높으면 왜 안 날아가나요?", "acceptedAnswer": {"@type": "Answer", "text": "양력 계수 pe = max(0.15, 1 − 고도 ÷ (500×(1+고도 한계)))가 줄어들기 때문입니다. 양력이 중력 9.8보다 작아지면 내려옵니다."}}, {"@type": "Question", "name": "실효 천장은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "500 × (1 + 고도 한계) × 활공력 ÷ (1 + 활공력) m입니다. 활공력 0이면 0 m, 활공력 +100%·고도 한계 0이면 500 m입니다."}}, {"@type": "Question", "name": "고도 한계 업그레이드는 무엇을 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "pe의 분모 500을 500×(1+고도 한계)로 키워, 같은 고도에서 양력이 덜 줄게 합니다. 최대 합계는 +2,595%입니다."}}, {"@type": "Question", "name": "활공력은 얼마나 오르나요?", "acceptedAnswer": {"@type": "Answer", "text": "19종의 합계는 +1,074%이고, 최대로 올리면 실효 천장이 고도 한계 0에서도 457 m, 고도 한계 최대면 12,327 m에 이릅니다."}}, {"@type": "Question", "name": "시작 높이는 무엇을 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "던지기 시작 고도를 20 m에서 20 + 시작 높이 m로 올립니다. 4종을 모두 올리면 +310 m(시작 고도 330 m)입니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 고도와 양력의 천장: 1 − 고도÷(500×(1+고도 한계)) 공식과 활공력·시작 높이<span class="sub">양력 가속도 = min(0.14×(1+활공력)×min(속도,70)×pe, 14) · pe = max(0.15, 1 − 고도 ÷ (500×(1+고도 한계))) · 양력 = 중력이 되는 실효 천장 = 500×(1+고도 한계)×활공력÷(1+활공력) · 고도 한계 10종·활공력 19종·시작 높이 4종 가격표와 시뮬레이션 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>종이비행기는 높이 올라갈수록 받는 양력이 줄어듭니다. 코드에 있는 계수는 <b>pe = max(0.15, 1 − 고도 ÷ (500 × (1 + 고도 한계)))</b> 한 줄입니다. 이 페이지는 그 한 줄에서 <b>양력·실효 천장·시작 높이</b>가 어떻게 정해지는지 계산하고, 고도 한계·활공력·시작 높이 업그레이드의 가격과 시뮬레이션 결과를 정리했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#ceiling">실효 천장 표 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(누를 때만 나오는 보상 광고와 4판마다의 전면 광고, 보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="lift">1. 양력 공식은 세 줄이다</h2>
+  <div class="note"><b>F = 0.14 × (1 + 활공력)</b> (양력 계수)<br>
+  <b>pe = max( 0.15, 1 − 고도 O ÷ (500 × (1 + 고도 한계)) )</b> (고도 감쇠)<br>
+  <b>양력 가속도 = min( F × min(속도, 70) × pe, 14 )</b> · 세로 가속도 = −9.8 + 양력 (+ 급강하 중이면 −24)</div>
+  <p>속도가 70 m/s를 넘으면 양력은 <b>속도와 무관하게</b> 0.14×(1+활공력)×70×pe = <b>9.8×(1+활공력)×pe</b>로 정해지고, 최대 14 m/s²에서 잘립니다. 세로 가속도에서 중력 −9.8을 빼면, <b>고도 0에서 활공력 0이면 양력과 중력이 정확히 같아(9.8 대 9.8) 높이를 유지</b>하고, 활공력이 1이라도 있으면 고도 0에서는 19.6 − 9.8 = +9.8 m/s²로 올라갑니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>고도</th><th>활공력 0%: 양력 (순)</th><th>활공력 +30%: 양력 (순)</th><th>활공력 +100%: 양력 (순)</th></tr></thead>
+    <tbody>
+      <tr><td>0 m</td><td>9.80 (순 +0.00)</td><td>12.74 (순 +2.94)</td><td>14.00 (순 +4.20)</td></tr>
+      <tr><td>10 m</td><td>9.60 (순 -0.20)</td><td>12.49 (순 +2.69)</td><td>14.00 (순 +4.20)</td></tr>
+      <tr><td>20 m</td><td>9.41 (순 -0.39)</td><td>12.23 (순 +2.43)</td><td>14.00 (순 +4.20)</td></tr>
+      <tr><td>50 m</td><td>8.82 (순 -0.98)</td><td>11.47 (순 +1.67)</td><td>14.00 (순 +4.20)</td></tr>
+      <tr><td>100 m</td><td>7.84 (순 -1.96)</td><td>10.19 (순 +0.39)</td><td>14.00 (순 +4.20)</td></tr>
+      <tr><td>200 m</td><td>5.88 (순 -3.92)</td><td>7.64 (순 -2.16)</td><td>11.76 (순 +1.96)</td></tr>
+      <tr><td>300 m</td><td>3.92 (순 -5.88)</td><td>5.10 (순 -4.70)</td><td>7.84 (순 -1.96)</td></tr>
+      <tr><td>500 m</td><td>1.47 (순 -8.33)</td><td>1.91 (순 -7.89)</td><td>2.94 (순 -6.86)</td></tr>
+      <tr><td>1,000 m</td><td>1.47 (순 -8.33)</td><td>1.91 (순 -7.89)</td><td>2.94 (순 -6.86)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>예를 들어 활공력 0이면 고도 100 m에서 pe=0.80이 되어 양력이 7.84로 줄고, 순 가속도가 <b>−1.96 m/s²</b>이므로 결국 내려옵니다. 반대로 활공력 +100%면 고도 100 m에서도 양력 14(상한)로 계속 상승합니다. 고도 한계는 이 <b>pe의 분모 500을 키워</b> 고도가 높아도 양력이 덜 줄게 만듭니다.</p>
+
+  <h2 id="ceiling">2. 실효 천장 — 양력과 중력이 같아지는 고도</h2>
+  <p>속도 70 m/s 이상, 양력 상한 14에 걸리지 않는 범위에서 양력 = 중력이 되는 고도를 구하면 공식 하나가 나옵니다.</p>
+  <div class="note"><b>실효 천장 (m) = 500 × (1 + 고도 한계) × 활공력 ÷ (1 + 활공력)</b><br>이 고도보다 높이 올라가면 양력이 중력보다 작아져 스스로 내려옵니다.</div>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>활공력 ↓ / 고도 한계 →</th><th>0%</th><th>+50%</th><th>+200%</th><th>+2,595% (최대)</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><td>+3%</td><td>15</td><td>22</td><td>44</td><td>392</td></tr>
+      <tr><td>+10%</td><td>46</td><td>68</td><td>136</td><td>1,225</td></tr>
+      <tr><td>+30%</td><td>115</td><td>173</td><td>346</td><td>3,110</td></tr>
+      <tr><td>+60%</td><td>188</td><td>281</td><td>562</td><td>5,053</td></tr>
+      <tr><td>+100%</td><td>250</td><td>375</td><td>750</td><td>6,738</td></tr>
+      <tr><td>+200%</td><td>333</td><td>500</td><td>1,000</td><td>8,983</td></tr>
+      <tr><td>+1074%</td><td>457</td><td>686</td><td>1,372</td><td>12,327</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>활공력 0이면 천장은 0 m(고도 0에서조차 내려오지 않고 유지). 활공력 +30%·고도 한계 0이면 115 m, 활공력 +100%면 500 m, 활공력 +200%면 667 m입니다. 고도 한계를 최대(+2,595%)까지 올리면 같은 활공력에서 천장이 <b>27배</b>(500→13,475 m)로 올라갑니다.</p>
+
+  <h2 id="glide">3. 활공력 19종 — 고도·천장·비거리를 함께 올리는 수치</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>날개</td><td>넓은 날개</td><td>+3%</td><td>6</td><td>30</td><td>624</td><td>3,467</td></tr>
+      <tr><td>날개</td><td>접기 각도</td><td>+5.25%</td><td>6</td><td>527</td><td>12,623</td><td>40,073</td></tr>
+      <tr><td>날개</td><td>비단 종이</td><td>+7.5%</td><td>6</td><td>9,267</td><td>255,223</td><td>567,162</td></tr>
+      <tr><td>날개</td><td>이중 날개</td><td>+9.75%</td><td>6</td><td>162,885</td><td>5,145,986</td><td>8,796,557</td></tr>
+      <tr><td>고도</td><td>열기구 바람</td><td>+3.75%</td><td>8</td><td>1,300</td><td>68,735</td><td>229,117</td></tr>
+      <tr><td>고도</td><td>얇은 공기</td><td>+6%</td><td>8</td><td>22,849</td><td>1,490,621</td><td>3,105,460</td></tr>
+      <tr><td>고도</td><td>오존층 돌파</td><td>+8.25%</td><td>8</td><td>401,591</td><td>32,208,856</td><td>48,801,297</td></tr>
+      <tr><td>고도</td><td>우주 입구</td><td>+10.5%</td><td>8</td><td>7,058,355</td><td>693,307,671</td><td>825,366,275</td></tr>
+      <tr><td>연구소</td><td>종이 공학</td><td>+4.5%</td><td>10</td><td>10,140</td><td>1,390,029</td><td>3,088,953</td></tr>
+      <tr><td>연구소</td><td>비행AI</td><td>+7.5%</td><td>6</td><td>463,374</td><td>12,761,837</td><td>28,359,638</td></tr>
+      <tr><td>연구소</td><td>차원 접기</td><td>+10.5%</td><td>8</td><td>21,175,064</td><td>2,079,922,911</td><td>2,476,098,704</td></tr>
+      <tr><td>전설</td><td>장인의 손</td><td>+3.75%</td><td>8</td><td>13,000</td><td>687,342</td><td>2,291,140</td></tr>
+      <tr><td>전설</td><td>신화의 접기</td><td>+7.5%</td><td>6</td><td>1,544,579</td><td>42,539,426</td><td>94,532,058</td></tr>
+      <tr><td>전설</td><td>창조주의 접기</td><td>+11.25%</td><td>10</td><td>183,517,224</td><td>57,505,330,324</td><td>51,115,849,177</td></tr>
+      <tr><td>우주</td><td>우주 먼지</td><td>+5.25%</td><td>6</td><td>351,520</td><td>8,419,390</td><td>26,728,222</td></tr>
+      <tr><td>우주</td><td>성간 항해</td><td>+8.25%</td><td>8</td><td>16,063,620</td><td>1,288,352,672</td><td>1,952,049,503</td></tr>
+      <tr><td>우주</td><td>은하 항로</td><td>+11.25%</td><td>10</td><td>734,068,897</td><td>230,021,321,618</td><td>204,463,396,994</td></tr>
+      <tr><td>신화</td><td>별 부스러기</td><td>+5.25%</td><td>6</td><td>1,757,600</td><td>42,096,951</td><td>133,641,114</td></tr>
+      <tr><td>신화</td><td>혜성 꼬리</td><td>+9%</td><td>10</td><td>208,827,065</td><td>49,955,313,623</td><td>55,505,904,026</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>활공력은 날개의 넓은 날개(30코인, +3%씩)부터 시작해 날개·고도·연구소·전설·우주·신화 탭에 모두 들어 있습니다. 코인/단위가 가장 싼 것은 <b>넓은 날개(3,467코인)</b>이고, 그다음이 <b>열기구 바람(22,912코인)</b>, <b>접기 각도(40,073코인)</b>입니다. 번들 1.0 시뮬레이션(21°, 나머지 0)에서 활공력만 올리면 기록은 이렇게 늘어납니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>활공력</th><th>기록 (m)</th><th>비행 시간</th><th>최고 고도 (m)</th><th>최고 속도 (m/s)</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>846.0</td><td>15.77초</td><td>54.3</td><td>69.3</td></tr>
+      <tr><td>+3%</td><td>871.8</td><td>16.42초</td><td>55.2</td><td>69.3</td></tr>
+      <tr><td>+10%</td><td>932.5</td><td>18.04초</td><td>57.6</td><td>69.3</td></tr>
+      <tr><td>+30%</td><td>1,100.9</td><td>23.07초</td><td>66.5</td><td>69.3</td></tr>
+      <tr><td>+60%</td><td>1,323.3</td><td>31.08초</td><td>85.8</td><td>69.3</td></tr>
+      <tr><td>+100%</td><td>1,544.3</td><td>41.07초</td><td>111.8</td><td>69.3</td></tr>
+      <tr><td>+200%</td><td>1,889.1</td><td>62.78초</td><td>159.9</td><td>69.3</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>활공력 +100%면 846 m → 1,544 m, +2,000%면 1,889 m까지 늘어납니다. 비행 시간도 15.77초 → 62.78초로 길어져, 고리를 지나갈 기회가 그만큼 많아집니다.</p>
+
+  <h2 id="alt">4. 고도 한계 10종 — pe의 분모를 키우는 수치</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/단위</th></tr></thead>
+    <tbody>
+      <tr><td>고도</td><td>높이 날기</td><td>+15%</td><td>6</td><td>500</td><td>10,391</td><td>11,546</td></tr>
+      <tr><td>고도</td><td>구름 위 항로</td><td>+26.25%</td><td>6</td><td>8,788</td><td>210,484</td><td>133,641</td></tr>
+      <tr><td>고도</td><td>고공 비행</td><td>+37.5%</td><td>6</td><td>154,458</td><td>4,253,947</td><td>1,890,643</td></tr>
+      <tr><td>고도</td><td>열권 돌입</td><td>+48.75%</td><td>6</td><td>2,714,752</td><td>85,766,497</td><td>29,321,879</td></tr>
+      <tr><td>연구소</td><td>공기역학</td><td>+26.25%</td><td>6</td><td>26,364</td><td>631,454</td><td>400,923</td></tr>
+      <tr><td>연구소</td><td>나노 종이</td><td>+41.25%</td><td>8</td><td>1,204,772</td><td>96,626,490</td><td>29,280,754</td></tr>
+      <tr><td>연구소</td><td>만물 이론</td><td>+56.25%</td><td>10</td><td>55,055,167</td><td>17,251,599,034</td><td>3,066,950,939</td></tr>
+      <tr><td>우주</td><td>대기권 탈출</td><td>+15%</td><td>6</td><td>20,000</td><td>415,625</td><td>461,806</td></tr>
+      <tr><td>우주</td><td>달 중력</td><td>+30%</td><td>8</td><td>913,952</td><td>59,624,315</td><td>24,843,465</td></tr>
+      <tr><td>우주</td><td>암흑물질</td><td>+45%</td><td>10</td><td>41,765,413</td><td>9,991,062,725</td><td>2,220,236,161</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>고도 한계의 최대 합계는 <b>+2,595%</b>입니다. 같은 활공력에서도 pe의 분모 500×(1+고도 한계)가 커져 고도에서 받는 양력이 덜 줄어듭니다. 시뮬레이션(21°, 나머지 0)에서 고도 한계만 올리면 기록은 완만하게 늘어납니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>고도 한계</th><th>기록 (m)</th><th>비행 시간</th><th>최고 고도 (m)</th><th>최고 속도 (m/s)</th></tr></thead>
+    <tbody>
+      <tr><td>+0%</td><td>846.0</td><td>15.77초</td><td>54.3</td><td>69.3</td></tr>
+      <tr><td>+50%</td><td>869.0</td><td>16.37초</td><td>55.2</td><td>69.3</td></tr>
+      <tr><td>+100%</td><td>881.2</td><td>16.69초</td><td>55.8</td><td>69.3</td></tr>
+      <tr><td>+200%</td><td>893.6</td><td>17.02초</td><td>56.3</td><td>69.3</td></tr>
+      <tr><td>+400%</td><td>903.7</td><td>17.30초</td><td>56.8</td><td>69.3</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="hgt">5. 시작 높이 4종 — “처음 20 m”를 더 높게</h2>
+  <p>던지기 시작 고도는 <b>20 + 시작 높이</b> m입니다. 시작 높이 업그레이드는 4종뿐이고 모두 던지기 탭에 있습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>이름</th><th>단계당</th><th>최대 단계</th><th>첫 단계 (코인)</th><th>최대 합계 (코인)</th><th>코인/m</th></tr></thead>
+    <tbody>
+      <tr><td>던지기</td><td>높은 창문</td><td>+4 m</td><td>10</td><td>135</td><td>18,506</td><td>463</td></tr>
+      <tr><td>던지기</td><td>옥상 개조</td><td>+7 m</td><td>10</td><td>2,376</td><td>431,446</td><td>6,164</td></tr>
+      <tr><td>던지기</td><td>발판 설치</td><td>+9 m</td><td>10</td><td>41,765</td><td>9,990,965</td><td>111,011</td></tr>
+      <tr><td>던지기</td><td>대포 팔</td><td>+11 m</td><td>10</td><td>734,069</td><td>230,021,355</td><td>2,091,103</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>시작 높이의 최대 합계는 <b>+310 m</b>(시작 고도 330 m)입니다. 시작 높이가 높으면 pe가 줄어 양력이 약해지지만, 그만큼 높은 곳에서 출발해 활공하는 시간이 길어져 시뮬레이션에서는 기록이 늘어납니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>시작 높이</th><th>기록 (m)</th><th>비행 시간</th><th>최고 고도 (m)</th></tr></thead>
+    <tbody>
+      <tr><td>+0 m</td><td>846.0</td><td>15.77초</td><td>54.3</td></tr>
+      <tr><td>+4 m</td><td>867.4</td><td>16.24초</td><td>58.0</td></tr>
+      <tr><td>+10 m</td><td>898.8</td><td>16.94초</td><td>63.6</td></tr>
+      <tr><td>+20 m</td><td>949.1</td><td>18.07초</td><td>73.0</td></tr>
+      <tr><td>+30 m</td><td>997.0</td><td>19.14초</td><td>82.4</td></tr>
+      <tr><td>+40 m</td><td>1,043.6</td><td>20.19초</td><td>91.8</td></tr>
+      <tr><td>+60 m</td><td>1,132.5</td><td>22.19초</td><td>110.7</td></tr>
+      <tr><td>+110 m</td><td>1,339.7</td><td>26.80초</td><td>158.2</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="order">6. 그래서 무엇부터 올릴까 — 세 수치 비교</h2>
+  <ul>
+    <li><b>활공력</b>이 가장 직접적입니다. 넓은 날개(30코인)만 6단계 사도 +18%로, 21° 시뮬에서 846 m → 약 900 m 수준(활공력 +10%에서 932 m)이 됩니다.</li>
+    <li><b>고도 한계</b>는 활공력이 어느 정도(~+30% 이상) 올라간 뒤에 빛을 봅니다. 고도 한계 +50%에서 846 → 869 m 정도로, 같은 값이면 활공력(+3%: 872 m)보다 약합니다.</li>
+    <li><b>시작 높이</b>는 첫 단계가 135코인(+4 m)으로 비싸지만, 최대 +310 m면 시작 고도가 330 m가 되어 시뮬 기록이 846 → 1,340 m로 늘어납니다.</li>
+  </ul>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>고도가 높으면 왜 안 날아가나요?</b><br>양력 계수 pe = max(0.15, 1 − 고도 ÷ (500×(1+고도 한계)))가 줄어들기 때문입니다. 양력이 중력 9.8보다 작아지면 내려옵니다.</p>
+  <p><b>실효 천장은 얼마인가요?</b><br>500 × (1 + 고도 한계) × 활공력 ÷ (1 + 활공력) m입니다. 활공력 0이면 0 m, 활공력 +100%·고도 한계 0이면 500 m입니다.</p>
+  <p><b>고도 한계 업그레이드는 무엇을 하나요?</b><br>pe의 분모 500을 500×(1+고도 한계)로 키워, 같은 고도에서 양력이 덜 줄게 합니다. 최대 합계는 +2,595%입니다.</p>
+  <p><b>활공력은 얼마나 오르나요?</b><br>19종의 합계는 +1,074%이고, 최대로 올리면 실효 천장이 고도 한계 0에서도 457 m, 고도 한계 최대면 12,327 m에 이릅니다.</p>
+  <p><b>시작 높이는 무엇을 하나요?</b><br>던지기 시작 고도를 20 m에서 20 + 시작 높이 m로 올립니다. 4종을 모두 올리면 +310 m(시작 고도 330 m)입니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-distance.html">장거리 비행 전략</a> · <a href="skywing-ko-speedcap.html">속도 상한 분석</a> · <a href="skywing-ko-gust-ring.html">돌풍 고리 분석</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 양력·고도 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값과 같은 공식으로 계산한 시뮬레이션 값(21°, dt 1/120초, 돌풍 고리·새·코인 제외, 게이지 0.82 완벽한 던지기)이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 29일</span>
+  </div>
+</div>
+</body>
+</html>
