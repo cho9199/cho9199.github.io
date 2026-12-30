@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 배속 x1·x2·x4·x8 완전 분석 — 비행 시간 8배, 180초 상한 22.5초, 급강하 0.0225초 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 배속 분석: 비행 중 버튼 x1→x2→x4→x8→x1, 프레임마다 dt=min(0.033, 경과)로 물리 계산을 V번 반복. 180초(비행 시간) 상한은 x1 180초·x2 90초·x4 45초·x8 22.5초. 급강하 판정 0.18초(비행 시간)는 실제 x1 0.18·x2 0.09·x4 0.045·x8 0.0225초라 x8의 탭은 급강하로 처리. 물리·코인·고리·새 판정은 그대로. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-timescale.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-timescale.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 배속 x1·x2·x4·x8 완전 분석 — 비행 시간 8배, 180초 상한 22.5초, 급강하 0.0225초">
+  <meta property="og:description" content="한 프레임에 물리 갱신 V번 · dt min(0.033, 경과) · 180초 상한 x8 실제 22.5초 · 급강하 0.18초 → x8 0.0225초 · 탭이 급강하로 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-timescale.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "배속은 최대 몇까지 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "x8까지입니다. 버튼은 x1 → x2 → x4 → x8 → x1로 돌고, 비행 중에만 보이며 새로 던지면 x1로 돌아갑니다."}}, {"@type": "Question", "name": "x8에서 왜 날갯짓이 안 나가나요?", "acceptedAnswer": {"@type": "Answer", "text": "급강하 판정이 비행 시간 0.18초인데 x8에서는 실제 0.0225초입니다. 50 ms 남짓만 눌러도 급강하로 처리됩니다."}}, {"@type": "Question", "name": "배속을 올리면 점수가 달라지나요?", "acceptedAnswer": {"@type": "Answer", "text": "물리와 판정 규칙은 그대로라, 같은 비행 시간·같은 조작이라면 결과는 같습니다. 대신 실제 조작 시간(탭 길이)이 1/V로 줄어 손이 어려워집니다."}}, {"@type": "Question", "name": "180초는 어떤 180초인가요?", "acceptedAnswer": {"@type": "Answer", "text": "비행 시간 기준입니다. x1에서 실제 180초, x8에서는 실제 22.5초에 해당합니다."}}, {"@type": "Question", "name": "프레임이 느리면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "dt가 최대 0.033초로 막혀 있어, 한 프레임이 33 ms보다 길어지면 비행 시간도 실제보다 느리게 흐릅니다. x8은 한 프레임에 최대 0.264초를 처리합니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 배속 x1·x2·x4·x8 완전 분석: 한 프레임에 물리 갱신을 8번 돌린다<span class="sub">비행 중 오른쪽 아래 버튼 x1→x2→x4→x8→x1 · dt = min(0.033, 경과)을 같은 값으로 V번 · 180초(비행 시간) 상한은 x8에서 실제 22.5초 · 급강하 판정 0.18초(비행 시간)는 x8에서 <b>실제 0.0225초</b> — x8의 탭은 급강하로 처리된다 · 물리·코인·고리 판정은 그대로 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>비행 중 화면 오른쪽 아래의 작은 <b>x1</b> 버튼을 누르면 x2 → x4 → x8 → x1 순서로 바뀝니다. 많은 사람이 “빨리 감기”로만 생각하지만, 코드가 하는 일은 <b>같은 시간 간격(dt)으로 비행 계산을 한 프레임에 여러 번 반복</b>하는 것입니다. 그래서 빨라지는 것과 그대로인 것이 정확히 나뉩니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#table">배속별 시간 표 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="code">1. 코드는 딱 한 줄 — 같은 dt로 V번</h2>
+  <div class="note"><code>dt = Math.min(0.033, (지금 − 이전) ÷ 1000)</code><br><code>for (F = 0; F &lt; V &amp;&amp; 상태 === "fly"; F++) ku(dt);</code><br>V는 1 → 2 → 4 → 8 → 1로 순환합니다. 프레임 1장에서 비행 계산 ku()를 <b>V번</b> 실행하고, 각 호출에는 <b>같은 dt</b>를 넘깁니다.</div>
+  <ul>
+    <li>60fps(한 프레임 16.7 ms)라면 x1은 프레임마다 16.7 ms씩, x8은 <b>0.133초씩</b> 비행 시간이 흐릅니다. 실제 1초에 비행 시간이 x8 = 8초 흐릅니다.</li>
+    <li>한 프레임이 33 ms보다 길어지면 dt가 0.033으로 막히므로, 기기가 느리면 비행 시간도 실제 시계보다 느려집니다. 이때 x8은 한 프레임에 최대 <b>0.264초</b>를 처리합니다.</li>
+    <li>그 판이 끝나면(착지·180초) 남은 반복은 상태가 “fly”가 아니라서 바로 멈춥니다.</li>
+    <li>버튼은 <b>비행 중에만</b> 보이고, 새로 던질 때마다 <b>x1로 초기화</b>됩니다. 조준 화면의 게이지는 배속의 영향을 받지 않습니다.</li>
+  </ul>
+
+  <h2 id="table">2. 배속별 시간 표</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>배속</th><th>60fps 프레임 1장이 진행하는 비행 시간</th><th>180초 상한 = 실제</th><th>급강하 판정 0.18초 = 실제</th><th>날갯짓 쿨다운 0.25초 = 실제</th><th>프레임이 33 ms로 막혔을 때 1장</th></tr></thead>
+    <tbody>
+      <tr><td>x1</td><td>0.0167 s</td><td>180 s</td><td>0.18 s</td><td>0.2500 s</td><td>0.033 s</td></tr>
+      <tr><td>x2</td><td>0.0333 s</td><td>90 s</td><td>0.09 s</td><td>0.1250 s</td><td>0.066 s</td></tr>
+      <tr><td>x4</td><td>0.0667 s</td><td>45 s</td><td>0.045 s</td><td>0.0625 s</td><td>0.132 s</td></tr>
+      <tr><td>x8</td><td>0.1333 s</td><td>22.5 s</td><td>0.0225 s</td><td>0.0312 s</td><td>0.264 s</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>가장 중요한 줄은 마지막에서 두 번째입니다. <b>급강하는 화면을 0.18초(비행 시간) 이상 누르고 있으면</b> 시작됩니다. 이 0.18초는 배속만큼 실제 시간이 짧아져, x8에서는 <b>0.0225초</b>가 됩니다. 사람이 화면을 두드리는 시간(약 0.08~0.12초)보다 짧아서, x8에서 평범하게 탭하면 날갯짓이 아니라 <b>급강하</b>로 처리됩니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>배속</th><th>코드 기준 (비행 시간)</th><th>실제 시간</th><th>밀리초</th><th>평범한 탭(0.08~0.12초)으로 날갯짓</th></tr></thead>
+    <tbody>
+      <tr><td>x1</td><td>0.18 s</td><td>0.18 s</td><td>180 ms</td><td>가능</td></tr>
+      <tr><td>x2</td><td>0.18 s</td><td>0.09 s</td><td>90 ms</td><td>가능</td></tr>
+      <tr><td>x4</td><td>0.18 s</td><td>0.045 s</td><td>45 ms</td><td>사실상 어려움</td></tr>
+      <tr><td>x8</td><td>0.18 s</td><td>0.0225 s</td><td>22 ms</td><td>사실상 어려움</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="tap">3. 왜 x8의 탭이 급강하가 되는가</h2>
+  <p>조작 코드를 순서대로 보면 이렇습니다.</p>
+  <ol>
+    <li>손가락을 대면(pointerdown): 누르는 중 표시(xe=true)와 누른 시간(ge=0)을 켭니다.</li>
+    <li>비행 계산 ku(dt)은 누르고 있는 동안 <code>ge += dt</code>를 더하고, <code>ge &gt; 0.18</code>이면 아래로 가속 −24를 더합니다.</li>
+    <li>손을 떼면(pointerup): <b>ge &lt; 0.18이면 날갯짓</b>, 아니면 아무 일도 일어나지 않습니다.</li>
+  </ol>
+  <p>배속 V는 2번의 dt를 V배로 키우는 것과 같습니다. 그래서 손가락을 떼는 순간의 ge는 실제 누른 시간 × V가 되고, x8에서는 <b>2~3프레임(약 33~50 ms)만 누르고 있어도 ge가 0.27~0.4가 되어 급강하</b>가 됩니다. x2(기준 0.09초)까지는 짧게 탭하면 날갯짓이 나가고, x4(0.045초)부터는 탭이 아슬아슬합니다.</p>
+
+  <h2 id="same">4. 그대로인 것과 달라지는 것</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>항목</th><th>배속</th><th>설명</th></tr></thead>
+    <tbody>
+      <tr><td>양력·중력·저항·속도 상한</td><td>그대로</td><td>매번 같은 dt로 계산하므로 궤적은 x1과 동일</td></tr>
+      <tr><td>180초 상한</td><td>비행 시간 그대로 / 실제 시간 달라짐</td><td>x1 180초, x2 90초, x4 45초, x8 22.5초</td></tr>
+      <tr><td>코인·왕코인·돌풍 고리·새 판정</td><td>그대로</td><td>가로 판정에 “이번 프레임 이동 거리”를 더해 빨라도 건너뛰지 않음</td></tr>
+      <tr><td>일일 미션 진행</td><td>비행 시간 기준</td><td>거리·완벽 돌풍·하늘 코인·던지기 횟수 모두 결과 값 기준</td></tr>
+      <tr><td>일시정지 없음</td><td>—</td><td>비행 중 속도는 x8까지만, 그 이상은 없음</td></tr>
+      <tr><td>급강하 판정(0.18초)</td><td>실제 시간 1/V</td><td>x8 0.0225초 — 탭이 급강하로 바뀜</td></tr>
+      <tr><td>날갯짓 쿨다운(0.25초)</td><td>실제 시간 1/V</td><td>x8 0.031초 — 연타해도 쿨다운에 거의 안 걸림</td></tr>
+      <tr><td>화면 흔들림·파티클·궤적 점</td><td>비행 시간 기준</td><td>같은 속도로 짧은 실제 시간에 지나감</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="use">5. 그래서 배속은 언제 쓰나</h2>
+  <ol>
+    <li><b>x8 — 조작 없이 흘려보낼 때:</b> 방향과 높이가 이미 잡혀 있어 활공만 하면 되는 구간에서 결과 화면까지 빨리 도달합니다. 180초짜리 비행이 22.5초로 끝납니다.</li>
+    <li><b>x2 — 날갯짓이 필요한 구간:</b> 기준선 0.09초라 짧은 탭이면 날갯짓이 나갑니다. 고리·새를 피할 때는 x1이나 x2.</li>
+    <li><b>x4·x8에서는 날갯짓을 포기:</b> 탭하면 급강하가 되므로, 높이를 올려야 하면 배속을 먼저 x1로 내린 뒤 탭하세요.</li>
+    <li><b>던지기 전 조준은 항상 x1:</b> 게이지 왕복 1.43초와 각도 조절은 배속과 무관합니다.</li>
+  </ol>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>배속은 최대 몇까지 있나요?</b><br>x8까지입니다. 버튼은 x1 → x2 → x4 → x8 → x1로 돌고, 비행 중에만 보이며 새로 던지면 x1로 돌아갑니다.</p>
+  <p><b>x8에서 왜 날갯짓이 안 나가나요?</b><br>급강하 판정이 비행 시간 0.18초인데 x8에서는 실제 0.0225초입니다. 33~50 ms만 눌러도 급강하로 처리됩니다.</p>
+  <p><b>배속을 올리면 점수가 달라지나요?</b><br>물리와 판정 규칙은 그대로라, 같은 비행 시간·같은 조작이라면 결과는 같습니다. 대신 실제 조작 시간(탭 길이)이 1/V로 줄어 손이 어려워집니다.</p>
+  <p><b>180초는 어떤 180초인가요?</b><br>비행 시간 기준입니다. x1에서 실제 180초, x8에서는 실제 22.5초에 해당합니다.</p>
+  <p><b>프레임이 느리면 어떻게 되나요?</b><br>dt가 최대 0.033초로 막혀 있어, 한 프레임이 33 ms보다 길어지면 비행 시간도 실제보다 느리게 흐릅니다. x8은 한 프레임에 최대 0.264초를 처리합니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-controls.html">비행 조작 가이드</a> · <a href="skywing-ko-mistakes.html">초반 실수 TOP 5</a> · <a href="skywing-ko-hud.html">HUD 읽는 법</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 배속 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값과 같은 공식으로 계산한 값이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 30일</span>
+  </div>
+</div>
+</body>
+</html>

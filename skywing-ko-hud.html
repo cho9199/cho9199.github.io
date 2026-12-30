@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 HUD 읽는 법 — 거리 m→km, 속도·고도, ◆◇ 날갯짓 아이콘, 지역 진행 바, 100 m 표지판 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) HUD 분석: 거리 표시는 10,000 m부터 (거리÷1000).toFixed(2) km, 코인은 10,000부터 K·M·B, 속도·고도는 정수 m/s·m, ◆◇ 날갯짓 칸 = min(20, 3+날갯짓 횟수), “완벽 xN 연속!”은 2연속부터, 지역 진행 바 = (A−F)÷(N−F), 지면 100 m 표지판과 “최고” 깃발, 고도에 따라 세로 배율 (캔버스−70)÷max(50, 고도+25). 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-hud.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-hud.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 HUD 읽는 법 — 거리 m→km, 속도·고도, ◆◇ 날갯짓 아이콘, 지역 진행 바">
+  <meta property="og:description" content="10,000 m부터 km · 코인 K/M/B 표기 · 날갯짓 칸 min(20, 3+합계) · 완벽 xN 2연속부터 · 진행 바 · 100 m 표지판 · 최고 깃발 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-hud.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "거리 표시는 언제 km로 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "10,000 m부터입니다. 9,999.9 m는 “9999.9 m”, 10,000 m는 “10.00 km”, 12,345.6 m는 “12.35 km”로 표시됩니다."}}, {"@type": "Question", "name": "완벽 xN 연속 문구는 언제 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "완벽 돌풍을 2번 연속으로 성공했을 때부터입니다. 고리를 반지름 밖으로 지나가면 연속이 0으로 돌아가 사라집니다."}}, {"@type": "Question", "name": "날갯짓 아이콘은 최대 몇 칸인가요?", "acceptedAnswer": {"@type": "Answer", "text": "min(20, 3 + 날갯짓 횟수 합계)입니다. 처음 3칸이고, 날갯짓 횟수 항목 6종을 모두 최대로 올려도 20칸에서 잘립니다."}}, {"@type": "Question", "name": "“최고” 깃발은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "이전 최고 기록이 있는 위치에 서는 지면 깃발입니다. 그 지점을 넘으면 결과 화면 거리에 “신기록!”이 붙습니다."}}, {"@type": "Question", "name": "코인 합계의 K·M·B는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "10,000 이상은 K(천), 100만 이상은 M(백만), 10억 이상은 B(십억)로 줄여 보여 줍니다. 9,999 이하는 쉼표 그대로입니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 HUD 읽는 법: 거리 m→km, ◆◇ 날갯짓 아이콘, 지역 진행 바, 100 m 표지판<span class="sub">거리 10,000 m부터 “10.00 km”로 바뀜 · 코인은 10,000부터 10.0K·1.0M·1.0B · 날갯짓 칸은 min(20, 3+날갯짓 횟수) · “완벽 xN 연속!”은 2연속부터 · 진행 바 = (거리−지역 시작)÷(다음 지역−지역 시작) · 지면 100 m 표지판과 “최고” 깃발 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>비행 중 화면에는 점수처럼 보이는 숫자와 아이콘이 여러 개 떠 있습니다. 어느 것이 거리이고 어느 것이 속도·고도이며, ◆와 ◇가 왜 개수가 바뀌는지, 위쪽 진행 막대가 무엇을 가리키는지 — 앱 번들 1.0의 HUD 코드에서 하나씩 확인했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#hud">HUD 구성 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="hud">1. 화면 구석구석에 무엇이 있나</h2>
+  <ul>
+    <li><b>왼쪽 위:</b> 모은 코인 합계(hc) · “지금 지역 → 다음 지역”(hz) · 다음 지역까지의 진행 막대(zbu).</li>
+    <li><b>가운데:</b> 비행 거리(hd, 큰 글씨) · “속도 m/s · 고도 m”(hs) · “완벽 xN 연속!”(hch).</li>
+    <li><b>오른쪽 위:</b> 남은 날갯짓 아이콘(◆)과 쓴 날갯짓(◇).</li>
+    <li><b>아래:</b> 안내 문구. 조준 중 “길게 눌러 게이지가 금색일 때 놓기 · 누른 채 위아래로 끌면 각도”, 비행 중 “탭: 날갯짓 · 누르고 있기: 급강하 · 고리를 통과하면 돌풍!”, 새 지역에 들어가면 2.5초 동안 “새 지역: 이름”.</li>
+    <li><b>오른쪽 아래 x1 버튼:</b> 비행 중에만 보이고 x1 → x2 → x4 → x8로 돕니다(배속).</li>
+    <li><b>지면:</b> 100 m마다 거리 표지판, 이전 최고 기록 위치에 “최고” 깃발.</li>
+  </ul>
+
+  <h2 id="dist">2. 거리 표시는 10,000 m에서 단위가 바뀐다</h2>
+  <p>가운데 큰 숫자는 <code>거리 ≥ 10,000 ? (거리÷1000).toFixed(2)+" km" : 거리.toFixed(1)+" m"</code>입니다. 9,999.9 m는 “9999.9 m”로 쉼표 없이, 10,000 m부터는 “10.00 km”로 바뀝니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>비행 거리 (m)</th><th>가운데 거리 표시</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>0.0 m</td></tr>
+      <tr><td>112.4</td><td>112.4 m</td></tr>
+      <tr><td>999.94</td><td>999.9 m</td></tr>
+      <tr><td>9999.9</td><td>9999.9 m</td></tr>
+      <tr><td>10000</td><td>10.00 km</td></tr>
+      <tr><td>12345.6</td><td>12.35 km</td></tr>
+      <tr><td>400000</td><td>400.00 km</td></tr>
+      <tr><td>400001</td><td>400.00 km</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>왼쪽 위 <b>코인 합계</b>는 10,000 미만이면 쉼표만(9,999), 그 이상은 <code>10.0K · 1.0M · 1.0B</code>처럼 10^3·10^6·10^9 단위로 줄여 씁니다. 999,999처럼 경계 직전 값은 “1000.0K”로 보일 수 있습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>코드 값 (코인)</th><th>화면 표시</th></tr></thead>
+    <tbody>
+      <tr><td>999</td><td>999</td></tr>
+      <tr><td>9,999</td><td>9,999</td></tr>
+      <tr><td>10,000</td><td>10.0K</td></tr>
+      <tr><td>12,345</td><td>12.3K</td></tr>
+      <tr><td>999,999</td><td>1000.0K</td></tr>
+      <tr><td>1,000,000</td><td>1.0M</td></tr>
+      <tr><td>1,234,567</td><td>1.2M</td></tr>
+      <tr><td>1,000,000,000</td><td>1.0B</td></tr>
+      <tr><td>1,234,567,890</td><td>1.2B</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="speed">3. 속도·고도와 “완벽 xN 연속!”</h2>
+  <ul>
+    <li><b>속도·고도:</b> <code>속도.toFixed(0) + " m/s · 고도 " + 고도.toFixed(0) + " m"</code> — 소수점 없는 정수 표시입니다. 속도는 앞으로 나가는 속도 B(m/s), 고도는 지면에서의 높이 O(m)입니다.</li>
+    <li><b>완벽 연속:</b> 돌풍 고리의 가운데 45% 안을 통과해 “완벽 돌풍”이 나면 연속 수(Oe)가 1 늘고, <b>2연속부터</b> “완벽 x2 연속!”처럼 표시됩니다. 고리를 반지름 밖으로 지나가면 0으로 돌아가 문구가 사라집니다.</li>
+    <li><b>참고:</b> 완벽 돌풍의 연속 보너스는 결과 화면의 완벽 돌풍 점수 <code>10×(1+콤보)×min(연속,5)</code>에 반영되고, 5연속에서 잘립니다.</li>
+  </ul>
+
+  <h2 id="flap">4. ◆◇ 날갯짓 아이콘은 왜 개수가 바뀌나</h2>
+  <div class="note"><b>칸 수 = min(20, 3 + floor(날갯짓 횟수 합계))</b> · 채워진 칸(◆) = 지금 남은 날갯짓(ee) · 빈 칸(◇) = 이미 쓴 날갯짓</div>
+  <p>처음에는 칸이 <b>3개</b>(◆◆◆)이고, 날갯짓 횟수를 올리는 항목(날갯짓 연습 · 긴 날갯짓 · 은빛 깃털 · 황금 깃털 · 불사조 깃털 · 천둥 날갯짓)은 각각 3단계라 최대 +18칸을 더합니다. 3+18=21이지만 코드가 <b>20칸에서 자릅니다</b>. 날갯짓을 한 번 쓸 때마다 ◆가 하나 ◇로 바뀝니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>날갯짓 횟수 업그레이드 합계 (f.flap)</th><th>화면의 아이콘 칸 수 = min(20, 3+합계)</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>3</td></tr>
+      <tr><td>1</td><td>4</td></tr>
+      <tr><td>3</td><td>6</td></tr>
+      <tr><td>8</td><td>11</td></tr>
+      <tr><td>17</td><td>20</td></tr>
+      <tr><td>18</td><td>20</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>날갯짓 1회는 위쪽 속도를 <code>max(위쪽 속도, 0) + 8×(1+날갯짓 힘)</code>만큼 올리고 앞으로 나가는 속도를 <code>+5×(1+날갯짓 힘)</code>만큼 더합니다. 연속 사용은 비행 시간 0.25초 제한입니다.</p>
+
+  <h2 id="bar">5. 지역 진행 바와 지면 표지</h2>
+  <p>왼쪽 위 막대는 <b>현재 지역 시작 거리 F에서 다음 지역 거리 N까지</b>를 0~100%로 나타냅니다: <code>width = clamp((A − F) ÷ (N − F), 0, 1)</code>. 마지막 지역(은하 끝, 400,000 m)에서는 항상 100%입니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>거리 A (m)</th><th>현재 지역</th><th>다음 지역</th><th>진행 바 채움</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>옥상 골목</td><td>동네 지붕</td><td>0.0%</td></tr>
+      <tr><td>150</td><td>옥상 골목</td><td>동네 지붕</td><td>50.0%</td></tr>
+      <tr><td>299.9</td><td>옥상 골목</td><td>동네 지붕</td><td>100.0%</td></tr>
+      <tr><td>300</td><td>동네 지붕</td><td>논밭</td><td>0.0%</td></tr>
+      <tr><td>650</td><td>동네 지붕</td><td>논밭</td><td>70.0%</td></tr>
+      <tr><td>800</td><td>논밭</td><td>강변</td><td>0.0%</td></tr>
+      <tr><td>900</td><td>논밭</td><td>강변</td><td>14.3%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><b>100 m 표지판:</b> 지면 위에 100·200·300… 마다 “100” 같은 숫자가 적힌 작은 판이 서 있습니다. 비행기가 40 m 지나간 표지판부터 220 m 앞까지 그려집니다.</li>
+    <li><b>“최고” 깃발:</b> 최고 기록이 1 m 이상이면, 지면의 그 위치에 28 px 높이의 작은 깃발과 “최고” 글씨가 서 있습니다. 화면에 들어오면 “여기서 넘으면 신기록”이라는 표시입니다.</li>
+    <li><b>궤적 점:</b> 비행기가 지나간 자리는 0.05초(비행 시간)마다 점을 찍어 최대 16개를 남깁니다.</li>
+  </ul>
+
+  <h2 id="scale">6. 고도가 올라가면 화면 세로 비율이 바뀐다</h2>
+  <p>화면은 가로 고정(캔버스 높이 220 px, 폭 = 220 × 가로세로비)이고, 비행기는 화면 폭의 28% 지점에 있습니다. 세로 배율은 <code>(캔버스 높이 − 70) ÷ max(50, 고도 + 25)</code> px/m라서, <b>고도가 높아질수록 1 m가 화면에서 작게 그려집니다</b>. 높이 오르면 시야가 넓어지고, 낮게 날면 지면 가까이가 크게 보입니다.</p>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>거리 표시는 언제 km로 바뀌나요?</b><br>10,000 m부터입니다. 9,999.9 m는 “9999.9 m”, 10,000 m는 “10.00 km”, 12,345.6 m는 “12.35 km”로 표시됩니다.</p>
+  <p><b>완벽 xN 연속 문구는 언제 나오나요?</b><br>완벽 돌풍을 2번 연속으로 성공했을 때부터입니다. 고리를 반지름 밖으로 지나가면 연속이 0으로 돌아가 사라집니다.</p>
+  <p><b>날갯짓 아이콘은 최대 몇 칸인가요?</b><br>min(20, 3 + 날갯짓 횟수 합계)입니다. 처음 3칸이고, 날갯짓 횟수 항목 6종을 모두 최대로 올려도 20칸에서 잘립니다.</p>
+  <p><b>“최고” 깃발은 무엇인가요?</b><br>이전 최고 기록이 있는 위치에 서는 지면 깃발입니다. 그 지점을 넘으면 결과 화면 거리에 “신기록!”이 붙습니다.</p>
+  <p><b>코인 합계의 K·M·B는 무엇인가요?</b><br>10,000 이상은 K(천), 100만 이상은 M(백만), 10억 이상은 B(십억)로 줄여 보여 줍니다. 9,999 이하는 쉼표 그대로입니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-controls.html">비행 조작 가이드</a> · <a href="skywing-ko-results.html">비행 결과 읽기</a> · <a href="skywing-ko-timescale.html">배속 x1~x8 분석</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 HUD 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값과 같은 공식으로 계산한 예시이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 30일</span>
+  </div>
+</div>
+</body>
+</html>

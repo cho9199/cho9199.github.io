@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 업그레이드 가격 공식 — round(기본가×성장률^레벨), 성장률 1.50~1.72 12칸 규칙 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 업그레이드 가격 공식 분석: 168개 항목 전부 price = round(base × gr^lv), gr = 1.50 + 0.02×(탭 안 칸 0~11) — 14개 탭 공통. 이전 가격에 곱하면 어긋남(힘찬 팔 lv4 공식 101 vs 연속 곱 102). 12칸 성장률 표, 던지기 탭 12항목 가격 사다리, 힘찬 팔·용돈·행운의 클로버·코인 자석·새 쫓는 방울·날갯짓 연습 사다리, 탭별 1번째·12번째 항목. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-pricing.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-pricing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 업그레이드 가격 공식 — round(기본가×성장률^레벨), 성장률 1.50~1.72 12칸 규칙">
+  <meta property="og:description" content="price = round(base × gr^lv) · gr = 1.50 + 0.02×칸(0~11) · 14탭 공통 · 반올림 함정 101 vs 102 · 12칸 성장률 표 · 최대 2·3·6·8·10단계 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-pricing.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "업그레이드 가격은 어떻게 정해지나요?", "acceptedAnswer": {"@type": "Answer", "text": "price = round(기본가 × 성장률^현재 레벨)입니다. 성장률은 그 항목이 탭에서 몇 번째 칸인지로 정해지며 1.50 + 0.02×(칸−1)입니다."}}, {"@type": "Question", "name": "성장률은 항목마다 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 14개 탭 모두 1번째 칸 1.50, 2번째 1.52, … 12번째 1.72로 같습니다."}}, {"@type": "Question", "name": "이전 가격에 성장률을 곱하면 다음 가격인가요?", "acceptedAnswer": {"@type": "Answer", "text": "거의 맞지만 1코인씩 어긋날 수 있습니다. 가격은 매번 기본가에서 다시 계산합니다(힘찬 팔 lv4: 공식 101, 연속 곱 102)."}}, {"@type": "Question", "name": "최대 단계는 몇 단계인가요?", "acceptedAnswer": {"@type": "Answer", "text": "항목마다 2·3·6·8·10단계로 다릅니다. 최대 단계에서는 버튼에 “최대”가 표시됩니다."}}, {"@type": "Question", "name": "가격이 K·M으로 줄어 보이는 기준은?", "acceptedAnswer": {"@type": "Answer", "text": "10,000 이상은 K, 100만 이상은 M, 10억 이상은 B로 표시합니다(예: 1,238 → “1,238”, 12,345 → “12.3K”)."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 업그레이드 가격 공식: round(기본가 × 성장률^레벨), 성장률은 1.50부터 0.02씩<span class="sub">168개 업그레이드 전부 price = round(base × gr^lv) · 성장률 gr = 1.50 + 0.02 × (탭 안 칸 번호 0~11) — 14개 탭이 모두 같은 12칸 패턴 · 이전 가격에 성장률을 곱해 반올림하는 방식이 아님(힘찬 팔 lv4: 공식 101 vs 연속 곱 102) · 최대 단계 2·3·6·8·10단계 (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>작업대 버튼 옆에 붙는 가격은 “다음 단계”의 가격이고, 앱 번들 1.0의 168개 항목 전부가 <b>기본가(base) × 성장률(gr)의 현재 레벨 제곱</b>을 반올림한 값입니다. 게다가 성장률은 항목마다 따로 정해진 것이 아니라 <b>탭 안 칸 번호(1~12번째)가 같으면 14개 탭에서 모두 같습니다</b>. 이 페이지는 그 규칙과 “다음 가격을 미리 계산하는 법”을 정리했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#slots">12칸 성장률 표 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="formula">1. 가격 공식</h2>
+  <div class="note"><b>가격 = Math.round(base × gr^lv)</b><br>lv은 지금까지 올린 단계(0부터), base는 그 항목의 첫 단계 가격, gr은 성장률입니다. <b>gr = 1.50 + 0.02 × (i % 12)</b> — i는 작업대 168개 항목의 번호이고 탭 안에서 0~11입니다.</div>
+  <p>번들 1.0의 168개 항목 × 모든 레벨을 같은 식으로 다시 계산해 <b>전부 일치</b>했습니다(오차 0건). 최대 단계는 항목에 따라 2·3·6·8·10단계로 다르고, 최대에 닿으면 버튼이 “최대”로 바뀌며 가격이 비활성화됩니다. 코인이 가격보다 적어도 버튼이 비활성화됩니다.</p>
+
+  <h2 id="slots">2. 12칸 성장률 표 — 모든 탭이 같은 패턴</h2>
+  <p>아래 예시는 <b>던지기</b> 탭의 12개 항목입니다. 칸 번호만 보면 다른 탭도 성장률이 똑같습니다(1번째 1.50, 2번째 1.52, … 12번째 1.72).</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>칸 (탭 안 순번)</th><th>성장률 gr</th><th>던지기 탭 항목 (예)</th><th>기본가</th><th>최대 단계</th><th>가격 사다리 (코인)</th><th>최대까지 합계</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>1.50</td><td>힘찬 팔</td><td>20</td><td>6</td><td>20 → 30 → 45 … 152</td><td>416</td></tr>
+      <tr><td>2</td><td>1.52</td><td>황금 구간</td><td>52</td><td>8</td><td>52 → 79 → 120 … 975</td><td>2,750</td></tr>
+      <tr><td>3</td><td>1.54</td><td>높은 창문</td><td>135</td><td>10</td><td>135 → 208 → 320 … 6,577</td><td>18,506</td></tr>
+      <tr><td>4</td><td>1.56</td><td>도움닫기</td><td>352</td><td>6</td><td>352 → 549 → 857 … 3,252</td><td>8,431</td></tr>
+      <tr><td>5</td><td>1.58</td><td>침착한 손</td><td>914</td><td>8</td><td>914 → 1,444 → 2,282 … 22,467</td><td>59,628</td></tr>
+      <tr><td>6</td><td>1.60</td><td>옥상 개조</td><td>2,376</td><td>10</td><td>2,376 → 3,802 → 6,083 … 163,277</td><td>431,446</td></tr>
+      <tr><td>7</td><td>1.62</td><td>근력 훈련</td><td>6,178</td><td>6</td><td>6,178 → 10,008 → 16,214 … 68,932</td><td>170,149</td></tr>
+      <tr><td>8</td><td>1.64</td><td>정밀 조준</td><td>16,064</td><td>8</td><td>16,064 → 26,345 → 43,206 … 512,579</td><td>1,288,383</td></tr>
+      <tr><td>9</td><td>1.66</td><td>발판 설치</td><td>41,765</td><td>10</td><td>41,765 → 69,330 → 115,088 … 3,997,471</td><td>9,990,965</td></tr>
+      <tr><td>10</td><td>1.68</td><td>전망대</td><td>108,590</td><td>6</td><td>108,590 → 182,431 → 306,484 … 1,453,236</td><td>3,430,657</td></tr>
+      <tr><td>11</td><td>1.70</td><td>투석기</td><td>282,334</td><td>8</td><td>282,334 → 479,968 → 815,945 … 11,585,256</td><td>27,732,287</td></tr>
+      <tr><td>12</td><td>1.72</td><td>대포 팔</td><td>734,069</td><td>10</td><td>734,069 → 1,262,599 → 2,171,670 … 96,714,793</td><td>230,021,355</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>성장률이 1.50에서 1.72까지 0.02씩 커지므로, <b>같은 기본가라면 뒤 칸의 항목이 훨씬 빨리 비싸집니다</b>. 기본가 20코인을 가정하면 lv 9(10단계)의 가격은 1.50칸 769코인, 1.72칸 2,620코인으로 <b>3.4배</b> 차이입니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>칸</th><th>성장률</th><th>lv 1 배수</th><th>lv 4 배수 (gr^3)</th><th>lv 6 배수 (gr^5)</th><th>lv 10 배수 (gr^9)</th><th>lv 10 배수 / 1.50칸</th><th>기본가 20일 때 lv 9 가격 (코인)</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>1.50</td><td>1.50</td><td>3.4</td><td>7.6</td><td>38.4</td><td>×1.00</td><td>769</td></tr>
+      <tr><td>2</td><td>1.52</td><td>1.52</td><td>3.5</td><td>8.1</td><td>43.3</td><td>×1.13</td><td>866</td></tr>
+      <tr><td>3</td><td>1.54</td><td>1.54</td><td>3.7</td><td>8.7</td><td>48.7</td><td>×1.27</td><td>974</td></tr>
+      <tr><td>4</td><td>1.56</td><td>1.56</td><td>3.8</td><td>9.2</td><td>54.7</td><td>×1.42</td><td>1,094</td></tr>
+      <tr><td>5</td><td>1.58</td><td>1.58</td><td>3.9</td><td>9.8</td><td>61.4</td><td>×1.60</td><td>1,227</td></tr>
+      <tr><td>6</td><td>1.60</td><td>1.60</td><td>4.1</td><td>10.5</td><td>68.7</td><td>×1.79</td><td>1,374</td></tr>
+      <tr><td>7</td><td>1.62</td><td>1.62</td><td>4.3</td><td>11.2</td><td>76.8</td><td>×2.00</td><td>1,537</td></tr>
+      <tr><td>8</td><td>1.64</td><td>1.64</td><td>4.4</td><td>11.9</td><td>85.8</td><td>×2.23</td><td>1,716</td></tr>
+      <tr><td>9</td><td>1.66</td><td>1.66</td><td>4.6</td><td>12.6</td><td>95.7</td><td>×2.49</td><td>1,914</td></tr>
+      <tr><td>10</td><td>1.68</td><td>1.68</td><td>4.7</td><td>13.4</td><td>106.6</td><td>×2.77</td><td>2,132</td></tr>
+      <tr><td>11</td><td>1.70</td><td>1.70</td><td>4.9</td><td>14.2</td><td>118.6</td><td>×3.08</td><td>2,372</td></tr>
+      <tr><td>12</td><td>1.72</td><td>1.72</td><td>5.1</td><td>15.1</td><td>131.8</td><td>×3.43</td><td>2,635</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="round">3. 반올림 함정 — 이전 가격에 곱하면 안 된다</h2>
+  <p>가격은 <b>매번 기본가에서</b> 계산합니다. “지금 가격 × 성장률을 반올림”하는 방식과는 어긋나는 레벨이 생깁니다. 던지기 탭 첫 항목 <b>힘찬 팔</b>(기본가 20, 성장률 1.5, 최대 6단계)로 비교하면:</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>현재 레벨 lv</th><th>공식 round(20×1.5^lv)</th><th>이전 가격×1.5 반올림</th><th>실제 가격</th><th>실제 = 공식</th><th>차이</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>20</td><td>20</td><td>20</td><td>일치</td><td>—</td></tr>
+      <tr><td>1</td><td>30</td><td>30</td><td>30</td><td>일치</td><td>—</td></tr>
+      <tr><td>2</td><td>45</td><td>45</td><td>45</td><td>일치</td><td>—</td></tr>
+      <tr><td>3</td><td>68</td><td>68</td><td>68</td><td>일치</td><td>—</td></tr>
+      <tr><td>4</td><td>101</td><td>102</td><td>101</td><td>일치</td><td>+1 차이</td></tr>
+      <tr><td>5</td><td>152</td><td>153</td><td>152</td><td>일치</td><td>+1 차이</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>lv 4에서 공식은 <code>20×1.5^4 = 101.25 → 101</code>인데, 실제 가격 68에 1.5를 곱해 반올림하면 102가 됩니다. 실제 가격은 <b>101</b>입니다. 즉 “다음 가격 ≈ 지금 가격 × 성장률”로 예측하면 가끔 1코인씩 틀리고, 정확히 하려면 기본가와 레벨로 다시 계산해야 합니다.</p>
+
+  <h2 id="samples">4. 자주 보는 항목의 가격 사다리</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>항목</th><th>기본가</th><th>성장률</th><th>최대 단계</th><th>가격 사다리 (코인)</th><th>합계</th></tr></thead>
+    <tbody>
+      <tr><td>힘찬 팔</td><td>20</td><td>1.50</td><td>6</td><td>20 → 30 → 45 → 68 → 101 → 152</td><td>416</td></tr>
+      <tr><td>용돈</td><td>25</td><td>1.50</td><td>6</td><td>25 → 38 → 56 → 84 → 127 → 190</td><td>520</td></tr>
+      <tr><td>행운의 클로버</td><td>70</td><td>1.50</td><td>6</td><td>70 → 105 → 158 → 236 → 354 → 532</td><td>1,455</td></tr>
+      <tr><td>코인 자석</td><td>65</td><td>1.52</td><td>8</td><td>65 → 99 → 150 → 228 → 347 → 527 → 802 → 1,218</td><td>3,436</td></tr>
+      <tr><td>새 쫓는 방울</td><td>50</td><td>1.50</td><td>6</td><td>50 → 75 → 113 → 169 → 253 → 380</td><td>1,040</td></tr>
+      <tr><td>날갯짓 연습</td><td>60</td><td>1.50</td><td>3</td><td>60 → 90 → 135</td><td>285</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>초반 첫 항목들은 대부분 1.50칸(성장률 1.5)이라 6단계에서 끝나고, 합계도 힘찬 팔 416 · 용돈 520 · 행운의 클로버 1,455 · 날갯짓 연습 285코인으로 작습니다. 반면 4번째 칸 코인 자석(1.52, 8단계)은 합계 3,436코인, 5번째 칸 새 쫓는 방울(1.50, 6단계)은 1,040코인입니다.</p>
+
+  <h2 id="tabs">5. 탭별 첫 항목과 12번째 항목</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>탭</th><th>1번 항목</th><th>기본가</th><th>12번째 항목</th><th>기본가</th><th>탭 전체 최대 합계 (코인)</th></tr></thead>
+    <tbody>
+      <tr><td>던지기</td><td>힘찬 팔</td><td>20</td><td>대포 팔</td><td>734,069</td><td>273,154,973</td></tr>
+      <tr><td>날개</td><td>넓은 날개</td><td>30</td><td>용의 날개</td><td>1,101,103</td><td>409,732,385</td></tr>
+      <tr><td>날갯짓</td><td>날갯짓 연습</td><td>60</td><td>신의 깃털</td><td>2,202,207</td><td>711,075,842</td></tr>
+      <tr><td>바람</td><td>돌풍 감각</td><td>40</td><td>대기 공명</td><td>1,468,138</td><td>546,310,288</td></tr>
+      <tr><td>코인</td><td>용돈</td><td>25</td><td>금광</td><td>917,586</td><td>341,443,872</td></tr>
+      <tr><td>안전</td><td>새 쫓는 방울</td><td>50</td><td>수호 방울</td><td>1,835,172</td><td>109,692,586</td></tr>
+      <tr><td>속도</td><td>매끈한 표면</td><td>80</td><td>마하 날개</td><td>2,936,276</td><td>1,092,620,599</td></tr>
+      <tr><td>행운</td><td>행운의 클로버</td><td>70</td><td>행운의 별</td><td>2,569,241</td><td>956,042,849</td></tr>
+      <tr><td>고도</td><td>높이 날기</td><td>500</td><td>궤도 진입</td><td>18,351,722</td><td>6,828,877,380</td></tr>
+      <tr><td>부스터</td><td>종이 로켓</td><td>300</td><td>특이점 엔진</td><td>11,011,033</td><td>4,097,326,260</td></tr>
+      <tr><td>연구소</td><td>비행 연구</td><td>1,500</td><td>만물 이론</td><td>55,055,167</td><td>20,486,632,442</td></tr>
+      <tr><td>전설</td><td>전설의 접기</td><td>5,000</td><td>창조주의 접기</td><td>183,517,224</td><td>68,288,774,737</td></tr>
+      <tr><td>우주</td><td>대기권 탈출</td><td>20,000</td><td>은하 항로</td><td>734,068,897</td><td>273,155,099,300</td></tr>
+      <tr><td>신화</td><td>신화의 시작</td><td>100,000</td><td>종이비행기 신</td><td>3,670,344,487</td><td>1,365,775,497,549</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>탭의 1번 항목은 모두 1.50칸, 12번째 항목은 모두 1.72칸입니다. 그래서 <b>탭의 마지막 항목(12번째)은 기본가가 같은 조건에서 가장 가파르게 오릅니다</b>. 예를 들어 신화 탭 12번째 “종이비행기 신”은 기본가 3,670,344,487코인, 성장률 1.72, 10단계로 최대까지 합계가 1,365,775,497,549코인입니다.</p>
+
+  <h2 id="use">6. 이 공식을 쓰는 법</h2>
+  <ol>
+    <li><b>다음 단계가 얼마인지 미리 계산:</b> <code>round(기본가 × 성장률^현재레벨)</code>. 예: 용돈(25, 1.5)을 3단계까지 올렸다면 다음(4단계)은 <code>round(25×1.5^3)=84</code>코인입니다.</li>
+    <li><b>탭 안에서 뒤 칸일수록 비싼 이유:</b> 성장률 자체가 1.50 → 1.72로 커지기 때문입니다. “같은 수치를 올리는데 왜 다음 단계가 더 비싸지?”라는 의문은 칸 번호로 설명됩니다.</li>
+    <li><b>같은 성장률끼리 비교:</b> 1번째 칸 항목들(힘찬 팔·용돈·돌풍 감각·새 쫓는 방울·우주 등)은 모두 1.50이라, 기본가가 낮은 항목이 무조건 먼저 사기 좋습니다.</li>
+  </ol>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>업그레이드 가격은 어떻게 정해지나요?</b><br>price = round(기본가 × 성장률^현재 레벨)입니다. 성장률은 그 항목이 탭에서 몇 번째 칸인지로 정해지며 1.50 + 0.02×(칸−1)입니다.</p>
+  <p><b>성장률은 항목마다 다른가요?</b><br>아니요. 14개 탭 모두 1번째 칸 1.50, 2번째 1.52, … 12번째 1.72로 같습니다.</p>
+  <p><b>이전 가격에 성장률을 곱하면 다음 가격인가요?</b><br>거의 맞지만 1코인씩 어긋날 수 있습니다. 가격은 매번 기본가에서 다시 계산합니다(힘찬 팔 lv4: 공식 101, 연속 곱 102).</p>
+  <p><b>최대 단계는 몇 단계인가요?</b><br>항목마다 2·3·6·8·10단계로 다릅니다. 최대 단계에서는 버튼에 “최대”가 표시됩니다.</p>
+  <p><b>가격이 K·M으로 줄어 보이는 기준은?</b><br>10,000 이상은 K, 100만 이상은 M, 10억 이상은 B로 표시합니다(예: 1,238 → “1,238”, 12,345 → “12.3K”).</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-value.html">가성비 순위</a> · <a href="skywing-ko-unlock-chain.html">14탭 잠금 체인</a> · <a href="skywing-ko-hud.html">HUD 읽는 법</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 업그레이드 가격 공식 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값(168개 항목·모든 레벨 재계산 일치)이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 30일</span>
+  </div>
+</div>
+</body>
+</html>

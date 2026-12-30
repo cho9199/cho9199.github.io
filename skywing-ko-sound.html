@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이비행기 날리기 소리 구조 — 효과음 9종 합성 주파수와 바람 소리, 효과음 끄기는 저장되지 않는다 (무료 Android)</title>
+  <meta name="description" content="종이비행기 날리기(Paper Plane Flight) 소리 분석: 오디오 파일 없이 Web Audio 오실레이터로 합성하는 효과음 9종(launch 200→600 Hz sawtooth, flap 300→600 triangle, coin 880+min(합계,200)×4 square, gust 420→924 sine, perfect 660→990 + 90ms 뒤 990+연속×60, hit 160→64, bounce 240→480, ui 520→624, win 523·659·784·1047). 바람 소리는 흰색 잡음 → 밴드패스 700 Hz, 게인 min(0.12, 속도÷600), 72 m/s 상한. 효과음 끄기는 저장되지 않아 앱 재시작 시 켜짐. 무료, 회원가입 없음. 대한민국 Google Play 스토어 단독 출시.">
+  <link rel="canonical" href="https://cho9199.github.io/skywing-ko-sound.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/skywing-ko-sound.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="종이비행기 날리기 소리 구조 — 효과음 9종 합성 주파수와 바람 소리, 효과음 끄기는 저장되지 않는다">
+  <meta property="og:description" content="효과음 파일 0 · Web Audio 합성 9종 · 코인 880+min(합계,200)×4 Hz · 바람 밴드패스 700 Hz·세기 min(0.12, 속도÷600) · 끄기는 저장 안 됨 · 무료 Android · 대한민국 단독 출시">
+  <meta property="og:url" content="https://cho9199.github.io/skywing-ko-sound.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "효과음 파일은 어떻게 들어 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "파일이 아니라 코드가 직접 합성합니다. Web Audio 오실레이터(파형·주파수·세기·길이)로 9종을 만들고, 바람 소리는 흰색 잡음에 700 Hz 밴드패스 필터를 씌웁니다."}}, {"@type": "Question", "name": "효과음을 끄면 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 끄기 상태는 코인·레벨과 함께 저장되지 않아, 앱을 다시 켜면 기본값 “켜짐”으로 돌아옵니다."}}, {"@type": "Question", "name": "바람 소리는 얼마나 크게 나나요?", "acceptedAnswer": {"@type": "Answer", "text": "세기가 min(0.12, 속도÷600)입니다. 속도 60 m/s에서 0.10, 72 m/s 이상에서는 0.12로 더 커지지 않습니다."}}, {"@type": "Question", "name": "하늘 코인 소리는 왜 점점 높아지나요?", "acceptedAnswer": {"@type": "Answer", "text": "시작 주파수가 880 + min(하늘 코인 누적 합계, 200)×4 Hz라, 합계 200에서 1,680 Hz로 포화됩니다."}}, {"@type": "Question", "name": "소리를 꺼도 기록에 영향이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "없습니다. 비행 계산·점수·보상은 소리와 분리되어 있습니다."}}, {"@type": "Question", "name": "어느 나라에서 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← 모든 앱 보기</a>
+    <span>조봉기 · Android 앱</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">무료 · Android · 대한민국 스토어 단독 출시 · 회원가입·로그인 없음 · 레트로 픽셀</span>
+    <h1>종이비행기 날리기 소리 구조: 효과음 9종은 코드가 직접 합성하고, 바람 소리는 속도에 비례한다<span class="sub">효과음 파일(오디오 에셋) 없이 Web Audio 오실레이터로 합성 · 첫 터치(pointerdown) 때 AudioContext 생성 · 효과음 9종: 던지기·날갯짓·코인·돌풍·완벽 돌풍·새 충돌·두번째 바람·버튼·새 지역/미션 · 바람 소리 = 흰색 잡음 → 밴드패스 700 Hz, 세기 min(0.12, 속도÷600) (72 m/s면 최대) · <b>효과음 끄기 버튼은 저장되지 않아 앱을 다시 켜면 켜짐</b> (Paper Plane Flight, 무료 Android)</span></h1>
+    <p>이 앱은 효과음 파일을 넣지 않았습니다. 번들 1.0의 소리 코드는 전부 <b>Web Audio 오실레이터로 그 자리에서 파형을 만들어</b> 냅니다. 덤으로 “효과음 끄기”가 어디까지 유지되는지, 바람 소리의 세기가 속도와 어떻게 묶여 있는지도 코드에서 확인했습니다.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cho.skywing">Google Play에서 열기</a>
+      <a class="btn ghost" href="#sounds">효과음 9종 표 보기</a>
+    </p>
+    <p class="muted">무료 · 광고 포함(보지 않아도 진행에 문제 없음) · 회원가입·로그인 없음 · 기록은 기기 저장(앱 삭제 시 함께 삭제) · 대한민국 Google Play 스토어 단독 출시</p>
+  </div>
+
+  <h2 id="how">1. 소리 파일이 없다 — 첫 터치 때 오디오를 켠다</h2>
+  <ul>
+    <li>번들 코드에 <code>.mp3 · .ogg · .wav</code> 참조가 없고, 모든 소리는 <code>OscillatorNode</code>(파형·주파수·세기·지속 시간)로 합성합니다.</li>
+    <li>오디오 컨텍스트(AudioContext)는 <b>첫 <code>pointerdown</code></b>에서 만듭니다. 화면을 처음 누를 때 오디오가 열리는 구조라, 앱을 켜자마자 소리가 나거나 오류가 나지 않습니다.</li>
+    <li>바람 소리는 주파수가 아니라 <b>1초짜리 흰색 잡음 버퍼를 반복 재생</b>하고 700 Hz 밴드패스 필터를 통과시켜 만듭니다(아래 4절).</li>
+  </ul>
+
+  <h2 id="sounds">2. 효과음 9종 — 언제, 어떤 파형으로</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>이벤트</th><th>울리는 순간</th><th>시작 주파수 → 끝 주파수</th><th>파형</th><th>길이</th><th>세기(게인)</th></tr></thead>
+    <tbody>
+      <tr><td>launch</td><td>던지기 (손 떼는 순간)</td><td>200 Hz → 600 Hz (×3)</td><td>sawtooth</td><td>0.3 s</td><td>0.12</td></tr>
+      <tr><td>flap</td><td>날갯짓 1회</td><td>300 Hz → 600 Hz (×2)</td><td>triangle</td><td>0.12 s</td><td>0.15</td></tr>
+      <tr><td>coin</td><td>하늘 코인 획득</td><td>880 + min(코인 합계, 200)×4 Hz → ×1.5</td><td>square</td><td>0.1 s</td><td>0.06</td></tr>
+      <tr><td>gust</td><td>돌풍 고리 통과</td><td>420 Hz → 924 Hz (×2.2)</td><td>sine</td><td>0.25 s</td><td>0.2</td></tr>
+      <tr><td>perfect</td><td>완벽 돌풍 (연속 1 증가)</td><td>660 Hz → 990 Hz, 90 ms 뒤 990 + 연속×60 Hz → ×1.3</td><td>square</td><td>0.15 s + 0.25 s</td><td>0.09</td></tr>
+      <tr><td>hit</td><td>새 충돌</td><td>160 Hz → 64 Hz (×0.4)</td><td>sawtooth</td><td>0.25 s</td><td>0.2</td></tr>
+      <tr><td>bounce</td><td>두번째 바람 (바닥 튕김)</td><td>240 Hz → 480 Hz (×2)</td><td>sine</td><td>0.15 s</td><td>0.2</td></tr>
+      <tr><td>ui</td><td>화면의 버튼을 누를 때</td><td>520 Hz → 624 Hz (×1.2)</td><td>square</td><td>0.08 s</td><td>0.07</td></tr>
+      <tr><td>win</td><td>새 지역 진입 · 일일 미션 완료</td><td>523 → 659 → 784 → 1,047 Hz (100 ms 간격 4음)</td><td>square</td><td>0.2 s × 4</td><td>0.08</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>표의 “끝 주파수”는 소리 길이 동안 주파수가 지수적으로 올라가거나(내려가는) 값입니다. 예를 들어 던지기 소리는 200 Hz 사각파에서 시작해 0.3초 동안 600 Hz로 올라가 “휙” 하는 느낌을 냅니다.</p>
+
+  <h2 id="pitch">3. 두 소리는 진행에 따라 음이 높아진다</h2>
+  <ul>
+    <li><b>하늘 코인 소리:</b> <code>880 + min(하늘 코인 누적 합계, 200) × 4</code> Hz. 모은 코인이 늘수록 음이 올라가고, 합계 200에서 <b>1,680 Hz로 포화</b>됩니다. 지역 배수(1.9^지역) 때문에 먼 지역에서는 몇 개만 먹어도 금방 200을 넘겨 음이 고정됩니다.</li>
+    <li><b>완벽 돌풍 소리:</b> 기본음 660 Hz 뒤에 90 ms 늦게 <code>990 + 연속 수 × 60</code> Hz가 울립니다. 연속 x2 → 1,110 Hz, x3 → 1,170 Hz, x5 → 1,290 Hz로, 연속이 길어질수록 두 번째 음이 높아집니다.</li>
+    <li><b>새 지역·일일 미션 완료:</b> 523 · 659 · 784 · 1,047 Hz를 100 ms 간격으로 울리는 4음 상승음(도–미–솔–도)입니다. 새 지역에 들어갈 때와, 비행이 끝난 정산에서 미션을 하나라도 완료했을 때 납니다.</li>
+  </ul>
+
+  <h2 id="wind">4. 바람 소리는 속도에 비례한다</h2>
+  <p>흰색 잡음(1초 버퍼를 loop) → <b>밴드패스 700 Hz</b> → 게인. 게인은 <code>비행 중이고 소리가 켜져 있을 때만 min(0.12, 속도 ÷ 600)</code>, 그 밖의 화면에서는 0입니다. 그래서 메뉴·작업대·결과 화면에서는 바람 소리가 나지 않습니다.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>비행 속도 B</th><th>바람 소리 세기 = min(0.12, B ÷ 600)</th><th>최대 대비</th></tr></thead>
+    <tbody>
+      <tr><td>10 m/s</td><td>0.0167</td><td>13.9%</td></tr>
+      <tr><td>30 m/s</td><td>0.0500</td><td>41.7%</td></tr>
+      <tr><td>60 m/s</td><td>0.1000</td><td>83.3%</td></tr>
+      <tr><td>72 m/s</td><td>0.1200</td><td>100.0%</td></tr>
+      <tr><td>100 m/s</td><td>0.1200</td><td>100.0%</td></tr>
+      <tr><td>300 m/s</td><td>0.1200</td><td>100.0%</td></tr>
+      <tr><td>720 m/s</td><td>0.1200</td><td>100.0%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>속도 60 m/s에서 최대의 83%(0.10), <b>72 m/s에서 0.12로 상한</b>입니다. 그 이상 빠르게 날아도 바람 소리는 더 커지지 않습니다.</p>
+
+  <h2 id="toggle">5. 효과음 끄기 — 저장되지 않는다</h2>
+  <div class="note">메뉴 화면의 <b>[효과음 켜짐]</b> 버튼을 누르면 <b>[효과음 꺼짐]</b>으로 바뀌고, 효과음 9종과 바람 소리가 모두 꺼집니다. 다만 이 설정은 코인·레벨·별·최고 기록과 함께 저장되는 데이터에 들어 있지 않아서, <b>앱을 다시 켜면 기본값 “켜짐”으로 돌아옵니다</b>.</div>
+  <ul>
+    <li>소리를 꺼도 <b>비행 물리·점수·보상·일일 미션은 똑같습니다</b>. 소리 코드는 플레이 계산과 분리되어 있습니다.</li>
+    <li>버튼을 누를 때 나는 “틱”(520 Hz) 소리는 그 버튼 클릭에도 똑같이 적용되어, 끄면 버튼 소리도 들리지 않습니다.</li>
+    <li>조용히 하고 싶다면 메뉴에서 한 번 끄면 그 실행 동안은 유지됩니다(앱을 다시 열기 전까지).</li>
+  </ul>
+
+  <h2 id="etc">6. 놓치기 쉬운 소리 규칙</h2>
+  <ol>
+    <li><b>화면의 모든 버튼에 “틱”</b> — 시작하기·작업대·던지러 가기·광고 버튼 등 버튼을 누를 때마다 520 Hz 짧은 소리가 납니다.</li>
+    <li><b>새 충돌과 두번째 바람은 방향이 반대</b> — 충돌은 160 → 64 Hz로 내려가고, 바닥 튕김은 240 → 480 Hz로 올라갑니다.</li>
+    <li><b>완벽 돌풍은 두 번 울린다</b> — 660 Hz(0.15초) 뒤 90 ms 만에 더 높은 음이 겹칩니다. 연속이 쌓이면 두 번째 음이 점점 높아집니다.</li>
+  </ol>
+
+  <h2>자주 묻는 질문</h2>
+  <p><b>효과음 파일은 어떻게 들어 있나요?</b><br>파일이 아니라 코드가 직접 합성합니다. Web Audio 오실레이터(파형·주파수·세기·길이)로 9종을 만들고, 바람 소리는 흰색 잡음에 700 Hz 밴드패스 필터를 씌웁니다.</p>
+  <p><b>효과음을 끄면 저장되나요?</b><br>아니요. 끄기 상태는 코인·레벨과 함께 저장되지 않아, 앱을 다시 켜면 기본값 “켜짐”으로 돌아옵니다.</p>
+  <p><b>바람 소리는 얼마나 크게 나나요?</b><br>세기가 min(0.12, 속도÷600)입니다. 속도 60 m/s에서 0.10, 72 m/s 이상에서는 0.12로 더 커지지 않습니다.</p>
+  <p><b>하늘 코인 소리는 왜 점점 높아지나요?</b><br>시작 주파수가 880 + min(하늘 코인 누적 합계, 200)×4 Hz라, 합계 200에서 1,680 Hz로 포화됩니다.</p>
+  <p><b>소리를 꺼도 기록에 영향이 있나요?</b><br>없습니다. 비행 계산·점수·보상은 소리와 분리되어 있습니다.</p>
+  <p><b>어느 나라에서 받을 수 있나요?</b><br>대한민국 Google Play 스토어에 단독 출시된 한국어 앱입니다. 무료이고 회원가입·로그인이 없습니다.</p>
+  <p>공식 페이지: <a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (대한민국 스토어)</a> · 함께 보기: <a href="skywing-ko.html">기본 가이드</a> · <a href="skywing-ko-hud.html">HUD 읽는 법</a> · <a href="skywing-ko-commute.html">출퇴근길 시간때우기</a> · <a href="skywing-ko-gust-ring.html">돌풍 고리 분석</a></p>
+
+  <div class="note">
+    이 페이지는 무료 Android 앱 <b>종이비행기 날리기</b>(Paper Plane Flight, 패키지 com.cho.skywing)의 소리 구조 분석입니다. 수치는 앱 번들 1.0 코드에서 확인한 값이며 업데이트에 따라 달라질 수 있습니다. 기록과 코인은 기기에 저장되고 앱을 삭제하면 함께 삭제되며, 회원가입이나 로그인은 없습니다. 대한민국 Google Play 스토어 단독 출시 기준입니다.<br><span class="muted">2026년 12월 30일</span>
+  </div>
+</div>
+</body>
+</html>
