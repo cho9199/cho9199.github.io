@@ -89,7 +89,7 @@ The back-button exit path is the same plus `removeBanner()` and `App.exitApp()`:
 
 ## What this means for a one-purpose camera app
 
-- **"We don't store your photos" is verifiable from the code**: one 15-character localStorage value, no file API, no network call in the component.
+- **"We don't store your photos" is verifiable from the code**: one 23-character localStorage key holding `'1'`, no file API, no network call in the component.
 - **A freeze button does not need a screenshot pipeline.** `drawImage` + `video.pause()` is enough, and it is free of storage permissions.
 - **If you want the frozen frame to stay zoomed/flipped/bright**, put the transforms on a wrapper element rather than baking them into the canvas.
 - **Guard `video.videoWidth === 0`** before drawing; on Android WebView the first frames can arrive before dimensions are known.
