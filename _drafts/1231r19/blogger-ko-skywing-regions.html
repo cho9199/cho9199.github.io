@@ -1,0 +1,56 @@
+<div style="text-align:left">
+<p>종이비행기 날리기의 배경은 그림 파일이 아니라 <b>코드가 그때그때 칠하는 색</b>입니다. 앱 번들 1.0 코드에는 12개 지역마다 <b>6색 팔레트</b>가 들어 있고, 하늘 그라데이션 3색, 산 두 겹 2색, 바닥 1색을 그대로 씁니다. 이 글은 그 팔레트와 별·구름·바닥 소품이 나타나는 거리를 숫자로 정리했습니다.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.cho.skywing">종이비행기 날리기 — Google Play (무료, Android · 대한민국 스토어 단독 출시)</a></p>
+<div style="background:#fff8ec;border:1px solid #f3dcc0;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14.5px"><b>먼저 알아 둘 것:</b> 무료이고 인앱 결제가 없으며 회원가입·로그인이 없습니다. 아래 색상값과 거리는 앱 번들 1.0의 그리기 코드에서 확인한 값입니다.</div>
+<h2>1. 지역 12곳의 6색 팔레트</h2>
+<p>하늘은 위(0%) → 55% → 지평선의 3색 그라데이션, 산은 먼 줄기와 가까운 줄기 2색, 바닥은 1색입니다. 색은 RGB로 보간되므로 두 지역 사이를 지날 때 자연스럽게 섞입니다.</p>
+<div style="overflow-x:auto">
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;font-size:11px">
+<thead><tr><th>#</th><th>지역</th><th>해금</th><th>하늘 위</th><th>하늘 55%</th><th>지평선</th><th>먼 산</th><th>가까운 산</th><th>바닥</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>옥상 골목</td><td>0 m</td><td>#2a2468</td><td>#b04f86</td><td>#ffb36b</td><td>#6a4a8a</td><td>#4d3a78</td><td>#3d6b58</td></tr>
+<tr><td>1</td><td>동네 지붕</td><td>300 m</td><td>#33256e</td><td>#d0607a</td><td>#ffc17a</td><td>#8a5a7a</td><td>#6a4060</td><td>#4a6a50</td></tr>
+<tr><td>2</td><td>논밭</td><td>800 m</td><td>#3b4a8a</td><td>#e89a6a</td><td>#ffe08a</td><td>#8fa86a</td><td>#6c9060</td><td>#5f8f4a</td></tr>
+<tr><td>3</td><td>강변</td><td>1,500 m</td><td>#1f4a7a</td><td>#4aa0b8</td><td>#bfeadf</td><td>#4f8f8a</td><td>#3a7378</td><td>#2f6f9f</td></tr>
+<tr><td>4</td><td>숲</td><td>3,000 m</td><td>#1e3a4a</td><td>#3f7f6a</td><td>#a8d88a</td><td>#2f6a4a</td><td>#1f5038</td><td>#2a5a3a</td></tr>
+<tr><td>5</td><td>산자락</td><td>6,000 m</td><td>#2a2a5a</td><td>#6a6aa8</td><td>#d0c0e8</td><td>#5a5a8f</td><td>#44447a</td><td>#4a4a6a</td></tr>
+<tr><td>6</td><td>구름바다</td><td>12,000 m</td><td>#5a6ab8</td><td>#f0a0c8</td><td>#fff0e0</td><td>#e8c0e0</td><td>#d0a0d0</td><td>#f0d8f0</td></tr>
+<tr><td>7</td><td>별빛 하늘</td><td>24,000 m</td><td>#07061a</td><td>#1a1850</td><td>#4a3a8a</td><td>#2a2a6a</td><td>#1a1a50</td><td>#14143a</td></tr>
+<tr><td>8</td><td>달빛 바다</td><td>50,000 m</td><td>#050514</td><td>#14305a</td><td>#2a6a8a</td><td>#2a4a7a</td><td>#1a3560</td><td>#102a50</td></tr>
+<tr><td>9</td><td>오로라</td><td>100,000 m</td><td>#06121a</td><td>#0e6a5a</td><td>#7af0b8</td><td>#1a6a5a</td><td>#104a48</td><td>#0c3a3a</td></tr>
+<tr><td>10</td><td>성운</td><td>200,000 m</td><td>#12041e</td><td>#6a1a6a</td><td>#e060a8</td><td>#4a1a5a</td><td>#2a0f45</td><td>#1a0a30</td></tr>
+<tr><td>11</td><td>은하 끝</td><td>400,000 m</td><td>#000000</td><td>#1a0a3a</td><td>#5a2aa0</td><td>#2a1060</td><td>#1a0a45</td><td>#0a0520</td></tr>
+</tbody>
+</table>
+</div>
+<p>첫 지역 <b>옥상 골목</b>은 짙은 남보라(#2a2468)에서 분홍(#b04f86), 주황(#ffb36b)으로 가는 노을이고, 마지막 <b>은하 끝</b>은 검정(#000000)에서 보라(#5a2aa0)로 끝나는 하늘입니다. 중간의 <b>강변</b>만 유난히 밝은 청록(#bfeadf) 지평선을 쓰고, <b>오로라</b>는 초록(#7af0b8)이 지평선입니다.</p>
+<h2>2. 지역 경계를 넘으면 150 m 동안 색이 번진다</h2>
+<p>코드는 현재 거리로 지역 번호를 정하고, 새 지역에 들어온 뒤 <b>150 m</b>까지는 이전 지역 색과 새 지역 색을 섞습니다. 비율은 <code>(거리 − 지역 시작 거리) ÷ 150</code>을 0~1로 자른 값이라, 경계를 넘자마자 확 바뀌지 않고 150 m에 걸쳐 서서히 바뀝니다. 첫 지역(0 m)은 섞을 이전 색이 없어 처음부터 100%입니다.</p>
+<h2>3. 별·구름·산·물결은 지역마다 다르게 켜진다</h2>
+<ul>
+<li><b>별:</b> 흰 점 40개를 하늘에 흩뿌리는데, 지역 0~4(옥상 골목~숲)는 0(없음), <b>산자락(6,000 m) 0.3</b>, <b>구름바다(12,000 m) 0.5</b>, <b>별빛 하늘(24,000 m)부터는 1.0</b>으로 켜집니다. 점 크기는 1~2픽셀입니다.</li>
+<li><b>구름:</b> 흰 사각형 7덩어리가 늘 떠 있고, 투명도는 0.2입니다. <b>구름바다 지역만 0.5</b>로 진해집니다.</li>
+<li><b>산:</b> 두 겹의 사인 곡선 능선이 각각 화면 이동의 0.3배·0.6배 속도로 흐릅니다(먼 산이 느립니다). <b>산자락 지역만</b> 능선에 날카로운 봉우리가 더해집니다.</li>
+<li><b>물결:</b> <b>강변 지역만</b> 바닥 아래에 흰 물결 줄 14개가 흐릅니다.</li>
+</ul>
+<h2>4. 바닥 소품은 45 m마다, 약 56% 확률로</h2>
+<p>45 m 간격마다 위치를 하나 잡고, 해시 값이 55 이하일 때만 소품을 그립니다. 지역마다 소품이 다릅니다.</p>
+<div style="overflow-x:auto">
+<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;font-size:11px">
+<thead><tr><th>지역</th><th>바닥에 그려지는 것</th><th>색</th></tr></thead>
+<tbody>
+<tr><td>0 옥상 골목, 1 동네 지붕</td><td>작은 집 (벽 11×9, 지붕 13×3, 창 3×3)</td><td>#e4cfa8 · #a8573f · #ffd15c</td></tr>
+<tr><td>2 논밭</td><td>노란 줄기 4개 (1×6)</td><td>#d8c060</td></tr>
+<tr><td>3 강변</td><td>갈대 줄기 (1×7, 1×9)</td><td>#4a6a3a</td></tr>
+<tr><td>4 숲</td><td>나무 (높이 15)</td><td>줄기 #5a3a2a · 잎 #2f7a4a</td></tr>
+<tr><td>5 산자락</td><td>키 큰 나무 (높이 24)</td><td>줄기 #5a3a2a · 잎 #3a5a6a</td></tr>
+<tr><td>6 구름바다 ~ 11 은하 끝</td><td>흰 발판 2겹 (14×5, 8×3)</td><td>#ffffff</td></tr>
+</tbody>
+</table>
+</div>
+<h2>5. 빠를 때만 켜지는 속도선</h2>
+<p>비행 중 속도가 <b>38 m/s를 넘으면</b> 흰 선 9개가 화면 곳곳에 그려집니다. 투명도 0.25, 길이는 속도 × 0.4픽셀이라 빨라질수록 길어집니다. 새나 장애물에 부딪히는 순간에는 화면이 잠깐 흔들립니다.</p>
+<h2>6. 정리: 지역이 바뀌는 거리</h2>
+<p>지역은 0 m 옥상 골목, 300 m 동네 지붕, 800 m 논밭, 1,500 m 강변, 3,000 m 숲, 6,000 m 산자락, 12,000 m 구름바다, 24,000 m 별빛 하늘, 50,000 m 달빛 바다, 100,000 m 오로라, 200,000 m 성운, 400,000 m 은하 끝 순서입니다. 처음에는 노을 한 장이지만, <b>산자락의 별(0.3)</b>을 지나 <b>별빛 하늘의 별(1.0)</b>에 닿으면 밤하늘로 완전히 바뀝니다.</p>
+<p><b>참고:</b> 이 글의 수치는 앱 번들 1.0의 코드에서 직접 확인했습니다. 무료, 회원가입 없음, 대한민국 Google Play 스토어 단독 출시입니다.</p>
+</div>
