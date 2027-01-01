@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="el" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoRead (포토리드): φωτογραφία → OCR → μετάφραση → φωνή — 4 βήματα σε 4 γλώσσες, χωρίς αποστολή σε διακομιστή (δωρεάν, Android)</title>
+  <meta name="description" content="PhotoRead (포토리드): αναγνωρίζει κείμενο (OCR) από μία φωτογραφία, το μεταφράζει και το διαβάζει δυνατά. 4 γλώσσες (κορεατικά, αγγλικά, κινεζικά, ιαπωνικά), επεξεργασία μόνο στη συσκευή, η πρώτη λήψη κάθε αρχείου γλώσσας θέλει internet, χαμηλότερη αναγνώριση σε θολές φωτογραφίες ή χειρόγραφα, διαφημίσεις. Δωρεάν, Android.">
+  <link rel="canonical" href="https://cho9199.github.io/photoread-el.html">
+  <link rel="alternate" hreflang="el" href="https://cho9199.github.io/photoread-el.html">
+  <link rel="alternate" hreflang="ko" href="https://cho9199.github.io/photoread-ko.html">
+  <link rel="alternate" hreflang="en" href="https://cho9199.github.io/photoread-en-bank.html">
+  <link rel="alternate" hreflang="ja" href="https://cho9199.github.io/photoread-ja.html">
+  <link rel="alternate" hreflang="sk" href="https://cho9199.github.io/photoread-sk-menu.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PhotoRead (포토리드): φωτογραφία → OCR → μετάφραση → φωνή — 4 βήματα σε 4 γλώσσες">
+  <meta property="og:description" content="Φωτογραφία → OCR → μετάφραση → φωνή · 4 γλώσσες · επεξεργασία μόνο στη συσκευή · πρώτη λήψη με internet · θολά/χειρόγραφα χαμηλότερα · διαφημίσεις (Photo read, δωρεάν Android)">
+  <meta property="og:url" content="https://cho9199.github.io/photoread-el.html">
+  <meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#161b22; --muted:#5b6672; --line:#e3e8ef;
+  --accent:#1f6feb; --accent-soft:#eaf1fe; --radius:16px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px; line-height:1.8; overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:840px; margin:0 auto; padding:28px 20px 72px}
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 22px; box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.10)}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); background:var(--accent-soft); border-radius:999px; padding:3px 10px; margin-bottom:14px}
+h1{margin:0 0 6px; font-size:27px; line-height:1.35; letter-spacing:-.01em}
+h1 .sub{display:block; font-size:17px; font-weight:600; color:var(--muted); letter-spacing:0; margin-top:8px}
+h2{margin:34px 0 10px; font-size:21px; line-height:1.4}
+h3{margin:22px 0 8px; font-size:17px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:22px}
+li{margin:4px 0}
+table{width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px}
+th,td{border:1px solid var(--line); padding:7px 9px; text-align:left}
+th{background:#f7f9fc; font-size:13px; letter-spacing:.03em; color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+.btn{display:inline-block; background:var(--accent); color:#fff; font-weight:700; border-radius:10px;
+  padding:11px 18px; margin:6px 10px 6px 0}
+.btn:hover{text-decoration:none; opacity:.92}
+.btn.ghost{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+.muted{color:var(--muted); font-size:14.5px}
+.top{display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:space-between; font-size:14px; color:var(--muted); margin-bottom:18px}
+.note{background:#f7f9fc; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.warn{background:#fff8ec; border:1px solid #f3dcc0; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:14.5px}
+.scroll{overflow-x:auto}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Είναι δωρεάν;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, είναι δωρεάν και περιέχει διαφημίσεις. Η φωνητική ανάγνωση ακολουθεί μια σύντομη διαφήμιση."}}, {"@type": "Question", "name": "Ποιες γλώσσες υποστηρίζει;", "acceptedAnswer": {"@type": "Answer", "text": "Τέσσερις: κορεατικά, αγγλικά, κινεζικά και ιαπωνικά."}}, {"@type": "Question", "name": "Χρειάζεται internet;", "acceptedAnswer": {"@type": "Answer", "text": "Για την πρώτη λήψη κάθε αρχείου γλώσσας ναι. Οι φωτογραφίες και το κείμενο που αναγνωρίζεται επεξεργάζονται μόνο στη συσκευή και δεν μεταδίδονται σε διακομιστή."}}, {"@type": "Question", "name": "Γιατί δεν διαβάζει καλά ένα κείμενο;", "acceptedAnswer": {"@type": "Answer", "text": "Τα ποσοστά αναγνώρισης ενδέχεται να είναι χαμηλότερα για θολές φωτογραφίες ή χειρόγραφα. Τραβήξτε ξανά με το κείμενο μεγαλύτερο και καθαρό."}}, {"@type": "Question", "name": "Δεν ακούγεται φωνή — τι να κάνω;", "acceptedAnswer": {"@type": "Answer", "text": "Σε ορισμένες συσκευές χρειάζεται να εγκαταστήσετε τα δεδομένα φωνής για τη γλώσσα από τις ρυθμίσεις της συσκευής."}}, {"@type": "Question", "name": "Από πού κατεβάζω την εφαρμογή;", "acceptedAnswer": {"@type": "Answer", "text": "Google Play: PhotoRead (포토리드)."}}]}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← Όλες οι εφαρμογές</a>
+    <span>조봉기 · Εφαρμογές Android</span>
+  </div>
+  <div class="card">
+    <span class="eyebrow">Δωρεάν · Android · φωτογραφία → OCR → μετάφραση → φωνή · 4 γλώσσες (κορεατικά · αγγλικά · κινεζικά · ιαπωνικά) · επεξεργασία μόνο στη συσκευή · περιέχει διαφημίσεις</span>
+    <h1>PhotoRead (포토리드): φωτογραφία → OCR → μετάφραση → φωνή — 4 βήματα σε 4 γλώσσες, χωρίς αποστολή σε διακομιστή<span class="sub">Μικρά γράμματα σε πακέτα φαρμάκων, οδηγίες, μενού, πινακίδες και αποδείξεις · μία φωτογραφία και το κείμενο μεταφράζεται και διαβάζεται δυνατά · η πρώτη λήψη κάθε αρχείου γλώσσας θέλει internet · θολές φωτογραφίες και χειρόγραφα έχουν χαμηλότερη αναγνώριση · η εφαρμογή περιέχει διαφημίσεις</span></h1>
+    <p>Είχατε ποτέ πρόβλημα στην ανάγνωση πακέτων φαρμάκων, οδηγιών ή μενού και ειδοποιήσεων γραμμένων σε ξένες γλώσσες λόγω μικρών γραμμάτων; Το <b>PhotoRead (포토리드)</b> είναι μια εφαρμογή μετάφρασης κάμερας και φωνητικής καθοδήγησης: αναγνωρίζει αυτόματα κείμενο (OCR) από μια φωτογραφία, το μεταφράζει στη γλώσσα που θέλετε και το διαβάζει δυνατά. Η σελίδα περιγράφει όσα λέει η ελληνική καταχώριση της εφαρμογής στο Google Play.</p>
+    <p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.cho.photo_read&amp;hl=el&amp;gl=GR">Άνοιγμα στο Google Play</a>
+      <a class="btn ghost" href="#steps">Τα 4 βήματα</a>
+    </p>
+    <p class="muted">Δωρεάν · Android · περιέχει διαφημίσεις · μόνο 4 γλώσσες (κορεατικά, αγγλικά, κινεζικά, ιαπωνικά) · επεξεργασία αποκλειστικά στη συσκευή σας — καμία αποστολή σε διακομιστή · η πρώτη λήψη κάθε αρχείου γλώσσας απαιτεί σύνδεση στο διαδίκτυο</p>
+  </div>
+
+  <h2 id="when">Πότε είναι ιδιαίτερα βολικό</h2>
+  <ul>
+    <li><b>Μικρά γράμματα:</b> συσκευασίες φαρμάκων, εγχειρίδια προϊόντων ή λίστες συστατικών συμπληρωμάτων διατροφής</li>
+    <li><b>Ακούστε αντί να διαβάζετε:</b> λογαριασμοί ή ειδοποιήσεις που θέλετε να ακούσετε</li>
+    <li><b>Στο εξωτερικό:</b> μενού, πινακίδες ή αποδείξεις που θέλετε να ελέγξετε άμεσα</li>
+    <li><b>Προϊόντα από το εξωτερικό:</b> κείμενα σε ξένη γλώσσα που θέλετε να κατανοήσετε γρήγορα</li>
+  </ul>
+
+  <h2 id="steps">Τα 4 βήματα, όπως τα περιγράφει η εφαρμογή</h2>
+  <ol>
+    <li><b>Επιλέξτε τη γλώσσα που θέλετε να διαβάσετε.</b> Οι διαθέσιμες γλώσσες είναι τέσσερις: κορεατικά, αγγλικά, κινεζικά, ιαπωνικά.</li>
+    <li><b>Τραβήξτε μια φωτογραφία</b> του αντικειμένου που περιέχει το κείμενο. Η αναγνώριση γίνεται αυτόματα από τη φωτογραφία (Photo OCR).</li>
+    <li><b>Ελέγξτε το αποτέλεσμα της μετάφρασης και πατήστε [Επιβεβαίωση].</b></li>
+    <li><b>Μετά από μια σύντομη διαφήμιση, το μεταφρασμένο περιεχόμενο διαβάζεται δυνατά</b> (μετατροπή κειμένου σε ομιλία, TTS).</li>
+  </ol>
+  <div class="note"><b>Τι χρειάζεται internet:</b> η <b>πρώτη λήψη κάθε αρχείου γλώσσας</b> απαιτεί σύνδεση στο διαδίκτυο. Μετά τη λήψη, οι φωτογραφίες που τραβάτε και το κείμενο που αναγνωρίζεται <b>επεξεργάζονται μόνο μέσα στη συσκευή σας και δεν μεταδίδονται σε διακομιστή</b>. Σε ορισμένες συσκευές μπορεί να χρειαστεί να εγκαταστήσετε τα δεδομένα φωνής για τη γλώσσα από τις ρυθμίσεις.</div>
+
+  <h2 id="langs">Οι 4 γλώσσες με μια ματιά</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Γλώσσα</th><th>Κείμενο που διαβάζει (OCR)</th><th>Μετάφραση</th><th>Φωνή</th></tr></thead>
+    <tbody>
+      <tr><td>Κορεατικά</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Αγγλικά</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Κινεζικά</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Ιαπωνικά</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Άλλες γλώσσες</td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Η εφαρμογή <b>υποστηρίζει 4 γλώσσες: κορεατικά, αγγλικά, κινεζικά και ιαπωνικά</b>. Το κείμενο μεταφράζεται στη γλώσσα που έχετε επιλέξει και διαβάζεται δυνατά. Η καταχώριση δεν αναφέρει άλλες γλώσσες αναγνώρισης ή μετάφρασης, οπότε δεν παρουσιάζονται εδώ.</p>
+
+  <h2 id="features">Βασικά χαρακτηριστικά</h2>
+  <ul>
+    <li>Αυτόματη αναγνώριση κειμένου απλώς με τη λήψη μιας φωτογραφίας (Photo OCR)</li>
+    <li>Άμεση μετάφραση και μετατροπή κειμένου σε ομιλία (TTS) στη γλώσσα που επιθυμείτε</li>
+    <li>Μεγάλα κουμπιά που μπορεί εύκολα να πατήσει ο καθένας και απλή διάταξη οθόνης</li>
+    <li>Μια φωτογραφία τη φορά: από μία λήψη προκύπτει ένα μεταφρασμένο κείμενο</li>
+  </ul>
+
+  <h2 id="limits">Τι να ξέρετε πριν τη χρησιμοποιήσετε</h2>
+  <ul>
+    <li><b>Διαφημίσεις:</b> η εφαρμογή περιέχει διαφημίσεις. Η φωνητική ανάγνωση ακολουθεί μια σύντομη διαφήμιση.</li>
+    <li><b>Ακρίβεια:</b> τα ποσοστά αναγνώρισης ενδέχεται να είναι <b>χαμηλότερα για θολές φωτογραφίες ή χειρόγραφα</b>.</li>
+    <li><b>Φωνή:</b> σε ορισμένες συσκευές μπορεί να χρειαστεί να εγκαταστήσετε τα δεδομένα φωνής (TTS) της γλώσσας από τις ρυθμίσεις.</li>
+    <li><b>Πρώτη χρήση:</b> απαιτείται σύνδεση στο διαδίκτυο για την πρώτη λήψη κάθε αρχείου γλώσσας.</li>
+  </ul>
+
+  <h2 id="privacy">Απόρρητο</h2>
+  <p>Οι φωτογραφίες που καταγράφονται και το αναγνωρισμένο κείμενο <b>υποβάλλονται σε επεξεργασία μόνο εντός της συσκευής σας και δεν μεταδίδονται σε διακομιστή</b>. Αυτό είναι το βασικό σημείο της καταχώρισης: η αναγνώριση και η μετάφραση γίνονται στη συσκευή, χωρίς λογαριασμό και χωρίς αποστολή της φωτογραφίας.</p>
+
+  <h2 id="faq">Συχνές ερωτήσεις</h2>
+  <p><b>Είναι δωρεάν;</b><br>Ναι, είναι δωρεάν και περιέχει διαφημίσεις. Η φωνητική ανάγνωση ακολουθεί μια σύντομη διαφήμιση.</p>
+  <p><b>Ποιες γλώσσες υποστηρίζει;</b><br>Τέσσερις: κορεατικά, αγγλικά, κινεζικά και ιαπωνικά.</p>
+  <p><b>Χρειάζεται internet;</b><br>Για την πρώτη λήψη κάθε αρχείου γλώσσας ναι. Οι φωτογραφίες και το κείμενο που αναγνωρίζεται επεξεργάζονται μόνο στη συσκευή και δεν μεταδίδονται σε διακομιστή.</p>
+  <p><b>Γιατί δεν διαβάζει καλά ένα κείμενο;</b><br>Τα ποσοστά αναγνώρισης ενδέχεται να είναι χαμηλότερα για θολές φωτογραφίες ή χειρόγραφα. Τραβήξτε ξανά με το κείμενο μεγαλύτερο και καθαρό.</p>
+  <p><b>Δεν ακούγεται φωνή — τι να κάνω;</b><br>Σε ορισμένες συσκευές χρειάζεται να εγκαταστήσετε τα δεδομένα φωνής για τη γλώσσα από τις ρυθμίσεις της συσκευής.</p>
+  <p><b>Από πού κατεβάζω την εφαρμογή;</b><br>Google Play: <a href="https://play.google.com/store/apps/details?id=io.cho.photo_read">PhotoRead (포토리드) — Google Play</a> · άλλες σελίδες: <a href="photoread-ko.html">포토리드 (한국어)</a> · <a href="photoread-en-bank.html">Photo Read (English)</a> · <a href="photoread-ja.html">Photo Read (日本語)</a> · <a href="photoread-sk-menu.html">PhotoRead (Slovenčina)</a></p>
+
+  <div class="note">
+    Αυτή η σελίδα είναι οδηγός για τη δωρεάν εφαρμογή Android <b>PhotoRead (포토리드)</b>. Περιγράφει μόνο όσα λέει η ελληνική καταχώριση της εφαρμογής στο Google Play: λήψη μίας φωτογραφίας, αυτόματη αναγνώριση κειμένου (OCR), μετάφραση στη γλώσσα που επιλέγετε και φωνητική ανάγνωση, σε 4 γλώσσες (κορεατικά, αγγλικά, κινεζικά, ιαπωνικά). Οι φωτογραφίες και το αναγνωρισμένο κείμενο επεξεργάζονται μόνο στη συσκευή και δεν μεταδίδονται σε διακομιστή. Η πρώτη λήψη κάθε αρχείου γλώσσας απαιτεί σύνδεση στο διαδίκτυο και η εφαρμογή περιέχει διαφημίσεις. Δεν αναφέρονται άλλες γλώσσες ή λειτουργίες.
+  </div>
+</div>
+</body>
+</html>
