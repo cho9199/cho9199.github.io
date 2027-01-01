@@ -80,7 +80,7 @@ export function gustVelocity(vx, s, quality, perfect) {
 }
 ```
 
-The call site passes `quality = perfect ? 1.8 + s.perf : 1`, so a clean pass through the ring centre is a 3.8 base multiplier (1.8 + 0.3) before the ×1.3 `perfect` bonus, and the gain scales with how fast you already are (`1 + vx/600`). At `vx = 60 m/s`, a perfect ring with no upgrades is `5 × 1.8 × 1.1 × 1.3 ≈ 12.9` m/s; the same ring clipped off-centre adds 5.5 m/s. Both are still clamped at 1.08× the cap.
+The call site passes `quality = perfect ? 1.8 + s.perf : 1`, so a clean pass through the ring centre starts at quality **1.8** (plus the 완벽 보너스 stat) and then gets the ×1.3 `perfect` bonus; a pass clipped off-centre is quality 1 with no bonus. In both cases the gain scales with how fast you already are (`1 + vx/600`). At `vx = 60 m/s`, a perfect ring with no upgrades is `5 × 1.8 × 1.1 × 1.3 ≈ 12.9` m/s; the same ring clipped off-centre adds 5.5 m/s. Both are still clamped at 1.08× the cap.
 
 ## distanceReward: why the /8 and the /5000
 
